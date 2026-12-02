@@ -1,0 +1,33 @@
+{
+  "branch": "main",
+  "remote": "origin",
+  "commands": [
+    {
+      "name": "Publish site/ to Cloudflare Pages (production)",
+      "run": "npx --yes wrangler@4.136.1 pages deploy site --project-name mancave-productions --branch main"
+    }
+  ],
+  "live": [
+    {
+      "url": "https://mancave.chainlensnft.info/",
+      "contains": "ManCave Productions"
+    },
+    {
+      "url": "https://mancave-productions.pages.dev/",
+      "contains": "ManCave Productions"
+    }
+  ],
+  "waitSeconds": 60,
+  "notes": [
+    "Static site: only the site/ folder is published. There is no build step, no package.json and no CI workflow.",
+    "Cloudflare Pages direct-upload project: pushing to GitHub does NOT deploy. The wrangler command must be run after pushing.",
+    "Run the command from the repository root. It needs network access to the npm registry and Cloudflare.",
+    "Cloudflare login must exist on this PC (run 'npx wrangler login' interactively once, for the intended Cloudflare account). No tokens are stored in the repo.",
+    "Wrangler auth pitfall (DEPLOYMENT.md): if C:\\Users\\<user>\\.wrangler\\ exists, Wrangler ignores the stored login in %APPDATA%\\xdg.config\\.wrangler\\config\\default.toml and fails non-interactively. Workaround: for that process only, point USERPROFILE and HOME at an empty temporary directory; do not touch credentials.",
+    "Wrangler prints a deployment ID and a per-deployment URL (https://<id>.mancave-productions.pages.dev). Record it in DEPLOYMENT.md if the project keeps doing so.",
+    "The site is a single-page app with hash views (#home etc.); the live checks use the root page, whose static HTML always contains 'ManCave Productions'.",
+    "No server state: a deploy does not interrupt users beyond needing a page reload.",
+    "waitSeconds is an estimate: DEPLOYMENT.md does not record propagation time; Pages direct uploads are usually live within about a minute.",
+    "The local repo also has a 'master' branch, but origin only has 'main' and origin/HEAD points to main."
+  ]
+}
