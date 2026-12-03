@@ -13,4 +13,8 @@ All of these are in `assets/logos/`. They are the user's real logos. Never redra
 
 There is no ChainLens Arcade logo. Set the name "ChainLens Arcade" as styled text, using the ChainLens mark and game logos beside it. Don't invent a logo for it.
 
+## Nebula wordmark provenance
+
+Ryan supplied the original `nebula-wordmark.png` from the Gemma Harness project. It is a transparent 414 × 112 PNG, copied without modification to `site/assets/logos/nebula-wordmark.png`. The original and site copy have SHA-256 `0d2c24edcbdfa0cb4897102a6b647950ce113e6d6ff866c321a98f7a72fb5d4c`. Use the actual artwork at its intrinsic aspect ratio on a dark field; do not redraw, recolour or replace it. The artwork says Nebula; the full product name is Gemma Nebula.
+
 Allowed: trimming the empty margin from `mancave.png`, and making its white background transparent, saved as a new file with the original kept. Sample the exact blue from the logo instead of guessing it.

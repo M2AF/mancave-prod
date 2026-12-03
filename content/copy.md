@@ -11,15 +11,17 @@ Blocks marked `[LINK]` or `[BUTTON]` are for the developer. Text outside those b
 
 **Approved by the user. Use it on Home.**
 
-> One company. Four products.
+> One company. Five products.
+
+The current site has five projects and six views, including Home. Agent Office is built into Nebula and has no separate project entry.
 
 ### Navigation labels
 
-Home · ChainLens · Magic Money · AfterGlow · ChainLens Arcade
+Home · ChainLens · Magic Money · AfterGlow · ChainLens Arcade · Nebula
 
 ### Footer line
 
-ManCave Productions is the parent company of ChainLens, Magic Money, AfterGlow and ChainLens Arcade.
+ManCave Productions is the parent company of ChainLens, Magic Money, AfterGlow, ChainLens Arcade and Nebula.
 
 [LINK] "Join the ManCave Productions Discord" -> https://discord.gg/26uxjad8uT
 
@@ -30,19 +32,19 @@ ManCave Productions is the parent company of ChainLens, Magic Money, AfterGlow a
 ## 1. HOME
 
 ### Page title
-ManCave Productions | ChainLens, Magic Money, AfterGlow and ChainLens Arcade
+ManCave Productions | ChainLens, Magic Money, AfterGlow, ChainLens Arcade and Nebula
 
 ### Meta description
-ManCave Productions is the parent company of ChainLens, Magic Money, AfterGlow and ChainLens Arcade: tools for exploring crypto, a wallet, an NFT studio and browser games.
+Explore ManCave Productions: ChainLens, Magic Money, AfterGlow, ChainLens Arcade and Gemma Nebula, a local-first AI workspace for Windows.
 
 ### Headline
 ManCave Productions
 
 ### Subheadline
-The company behind ChainLens, Magic Money, AfterGlow and ChainLens Arcade.
+The company behind ChainLens, Magic Money, AfterGlow, ChainLens Arcade and Nebula.
 
 ### Intro
-ManCave Productions is the parent company of four products. It sits above them in the same way Microsoft or Alphabet sits above its own products. Each product has its own page on this site.
+ManCave Productions is the parent company of five products. It sits above them in the same way Microsoft or Alphabet sits above its own products. Each product has its own page on this site.
 
 ManCave Productions also has a Discord community.
 
@@ -64,6 +66,10 @@ Create, curate, generate, publish and manage NFT collections in a local or priva
 Free multiplayer games in your browser. Play with friends or bots.
 [NOTE FOR DEVELOPER] The game artwork in this entry carries the HTML labels "DUO" and "Swarm".
 [BUTTON] "Explore ChainLens Arcade" -> ChainLens Arcade tab
+
+**Nebula**
+Turn local AI chat into useful project work. Gemma Nebula brings files, memory, browsing and reusable workflows into one Windows workspace.
+[BUTTON] "Explore Nebula" -> Nebula tab (#nebula)
 
 ### Community
 The ManCave Productions community is on Discord.
@@ -252,6 +258,73 @@ An open-world adventure. Explore, fight monsters, loot, trade and quest with fri
 [BUTTON] "Play ChainLens Arcade" -> https://duo.magicmoney.dev
 Note beside the button: ChainLens Arcade is the new name. The game site still shows its old name, "DUO Arcade", while the rename finishes.
 [NOTE FOR DEVELOPER] This is the only place on the site the old name appears: exactly once, directly beside this button, so visitors aren't surprised on arrival. Titles, meta descriptions and alt text use "ChainLens Arcade".
+
+---
+
+## 6. NEBULA
+
+Full name: Gemma Nebula. Public tab and short name: Nebula.
+
+### Home product entry
+Turn local AI chat into useful project work. Gemma Nebula brings files, memory, browsing and reusable workflows into one Windows workspace.
+[BUTTON] "Explore Nebula" -> #nebula
+
+### Page title
+Nebula | Local-first AI workspace for Windows
+
+### Meta description
+Gemma Nebula brings local Gemma 4 chat, project memory, file tools, browsing and reusable workflows into one Windows desktop workspace, with built-in Agent Office coordination.
+
+### Panel copy
+Gemma Nebula · Windows desktop workspace
+
+### Put local AI to work on your projects.
+
+Chat, work with files and build on what you learned last time, in one place.
+
+Nebula runs Gemma 4 through Ollama on your PC. Choose a Fast model for everyday questions or a Smart model for more involved work, with your project folder and memory close at hand.
+
+#### From a question to work you can check.
+
+#### Pick up where you left off
+
+Keep separate chats for different tasks. Local project memory recalls useful notes and past task summaries, so you can return to a project with its context ready.
+
+#### Work with your actual files
+
+Choose a workspace, find the relevant code or documents, and ask Gemma to make changes. File edits and PowerShell commands come with approval controls so you can review what runs.
+
+#### Research beside your work
+
+Use the built-in browser to search, read pages and follow links alongside your chat. Bring what you find back into the task without moving between separate windows.
+
+#### Reuse a process that works
+
+Save instructions as skills. For repeatable jobs, checkable workflows split the work into focused steps, check each result and retry a step when it needs fixing.
+
+#### Talk through an idea
+
+Dictate a request and let Gemma transcribe it locally. Review the text in the message box before sending it.
+
+#### Make images locally
+
+Connect optional local ComfyUI to generate images from a brief. Keep the conversation and the resulting images together while you refine an idea.
+
+Built into Nebula · Agent Office
+
+#### Bring other agents into the project.
+
+Coordinate local Gemma and other agents with a task board, logs, reports and review branches.
+
+Agent Office is built into Nebula. When you want outside help, configure Claude or Codex, DeepSeek through its own integration, or Gemini Neon through OpenRouter. Review proposed changes on a branch before accepting them.
+
+External providers can use account quota or paid credits and send selected task context off-device. They need their own setup.
+
+#### Local-first, with connections you choose.
+
+Core chat and project memory run locally through Ollama. Image generation needs optional ComfyUI and its models. Web browsing, downloads and external agents need a connection; where your task runs depends on the tools and providers you choose.
+
+No public download or external CTA. Provider names identify configuration options, not endorsements or partnerships.
 
 ---
 

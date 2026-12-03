@@ -4,13 +4,13 @@ Design proposal for the first HTML/CSS/JS site. Product statements must come exc
 
 ## The company comes first
 
-Use a light, editorial company shell: clear typography, deliberate whitespace, strong alignment, a small blue company mark and a compact product navigation. ManCave Productions is the parent; the four products are peers in the navigation. Keep the company name and header constant across all five views. Home introduces that relationship and provides four product entries; it is not a wallet dashboard or game lobby.
+Use a light, editorial company shell: clear typography, deliberate whitespace, strong alignment, a small blue company mark and a compact product navigation. ManCave Productions is the parent; the five projects are peers in the navigation. Keep the company name and header constant across all six views. Home introduces that relationship and provides five product entries; it is not a wallet dashboard or game lobby.
 
 Prefer a single strong heading, a short factual description and one relevant action per product. Use broad sections and thin rules rather than piles of rounded cards. Avoid decorative dashboards, fictitious screenshots, badges, testimonials, stock people, invented metrics and animated coin fields. Treat the supplied logos as the expressive artwork. Shared composition, typography and navigation provide the family resemblance.
 
 ## Measured palette
 
-`node design/sample-logos.cjs` uses the existing Playwright installation at `C:/Users/balla/Documents/agent-office/node_modules/playwright`, starts a loopback server and decodes every supplied PNG and SVG in Chromium. It draws each image at its natural dimensions into an sRGB canvas, reads RGBA pixels, and counts exact RGB triplets for alpha >= 250. The chromatic histogram excludes pixels where max(R,G,B) - min(R,G,B) <= 60, removing the white matte and neutral colours. No resizing or colour quantisation is used. Counts, dimensions, SHA-256 hashes and extra hue samples are in `logo-samples.json`.
+`node design/sample-logos.cjs` uses the existing Playwright installation from Agent Office, starts a loopback server and decodes every supplied PNG and SVG in Chromium. It draws each image at its natural dimensions into an sRGB canvas, reads RGBA pixels, and counts exact RGB triplets for alpha >= 250. The chromatic histogram excludes pixels where max(R,G,B) - min(R,G,B) <= 60, removing the white matte and neutral colours. No resizing or colour quantisation is used. Counts, dimensions, SHA-256 hashes and extra hue samples are in `logo-samples.json`.
 
 **Exact ManCave blue: `#0033B9` (RGB 0, 51, 185), 29,357 qualifying pixels.** It is the most frequent chromatic RGB triplet in the 1254 × 1254 source. The logo has several nearby blues; this is a measured representative token, not a claim that its artwork is flat colour. Keep those variations in the raster. Do not replace the logo with a CSS drawing.
 
@@ -91,9 +91,9 @@ Company mark target height: 36px phone / 44px desktop with a readable HTML compa
 
 ## Navigation, selected state and focus
 
-Five labels, in order: **Home, ChainLens, Magic Money, AfterGlow, ChainLens Arcade**. The same labels and positions persist across views. Use page links and `aria-current="page"` if each view is a document; for genuine in-page tabs use buttons with `role="tab"`, a labelled tablist, `aria-selected`, `aria-controls` and one roving tab stop. Implement Left/Right, Home/End and Enter/Space consistently. Do not apply tab roles to ordinary page links. Unselected panels must be hidden from keyboard and accessibility navigation.
+Six labels, in order: **Home, ChainLens, Magic Money, AfterGlow, ChainLens Arcade, Nebula**. The same labels and positions persist across views. Use page links and `aria-current="page"` if each view is a document; for genuine in-page tabs use buttons with `role="tab"`, a labelled tablist, `aria-selected`, `aria-controls` and one roving tab stop. Implement Left/Right, Home/End and Enter/Space consistently. Do not apply tab roles to ordinary page links. Unselected panels must be hidden from keyboard and accessibility navigation.
 
-White header, ink default labels; hover mist background and blue text. Selected tab has blue text, semibold weight and a 3px blue bottom rule, so colour alone does not identify it. Keep the header brand distinct from the product identity. On phones place all five labels in a separate wrapping nav below the company row (two or three rows as needed), with each target at least 44 × 44px and no clipped labels or horizontal scrolling. On desktop use one row when it fits, otherwise wrap before squeezing text. Avoid a sticky header in v1; it can obscure focused controls and costs phone space.
+White header, ink default labels; hover mist background and blue text. Selected tab has blue text, semibold weight and a 3px blue bottom rule, so colour alone does not identify it. Keep the header brand distinct from the product identity. On phones place all six labels in a separate wrapping nav below the company row (two or three rows as needed), with each target at least 44 × 44px and no clipped labels or horizontal scrolling. On desktop use one row when it fits, otherwise wrap before squeezing text. Avoid a sticky header in v1; it can obscure focused controls and costs phone space.
 
 Primary action: white on company blue; secondary: blue on white with a visible edge. Underline body links. On dark product surfaces, use white body copy and mint/cyan for links, with underlines. Never put company-blue small text on dark. Do not use gold or pastel accents for small text on white. Essential control outlines use `#7A8799`; `#DFE5ED` is only a decorative rule.
 
@@ -209,3 +209,7 @@ The saved cutout was decoded again and its alpha checked: 339,898 fully transpar
 - `design/review-1440.png`, `design/review-768.png`, `design/review-390.png`, `design/review-320.png` — final review screenshots.
 
 No original logo was edited. No changes were made to `site/`, `content/`, `HANDOFF.md` or `HANDOFF_LOG.md`. No commit, push, publication or deployment was performed.
+
+## Nebula within the shared shell
+
+Gemma Nebula is the fifth project; Nebula is its tab label. Home plus five projects make six views. Agent Office is built into Nebula, not a separate product or navigation entry. Keep existing system type, hero and feature grids. Use the original psychedelic wordmark on contained violet/teal dark fields, with scoped styles. The skip target `main` needs the same light cyan focus colour as the Nebula panel while it is visible, with system Highlight in forced colours.

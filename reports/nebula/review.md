@@ -19,16 +19,24 @@ Read the local Gemma Harness `README.md`, plus relevant excerpts from `workflow.
 
 Run `node reports/nebula/run-tests.cjs` using the existing Agent Office Playwright installation; no dependency installation. The fixture binds an ephemeral loopback port, serves only this review branch's `site/` directory, blocks external browser requests and launches headless Chromium.
 
-Final result: **215 assertions passed, zero failures**. `node --check` also passes for the harness and `site/main.js`.
+Final expanded run: **451 assertions passed, zero failures** at 320/390/768/1440. `node --check` also passes for the harness and `site/main.js`.
 
-Checks cover all six views at 1440 and 390 CSS pixels: direct hash loads, selected-tab and visible-panel state, reciprocal ARIA labels, title/description updates, arrows and wraparound, Home/End, Enter/Space, keyboard tab order, hidden-panel exclusion, browser history, image loading, horizontal overflow, focus outlines, touch targets, reduced motion, and console/network errors. No-JavaScript checks cover direct `#nebula`, the Home Explore link and all six fallback navigation links. Original four product panel contents are compared with the starting commit.
+Checks cover all six views at 320, 390, 768 and 1440 CSS pixels: direct hash loads, selected-tab and visible-panel state, reciprocal ARIA labels, title/description updates, arrows and wraparound, Home/End, Enter/Space, keyboard tab order, hidden-panel exclusion, browser history, image loading, horizontal overflow, focus outlines, touch targets, reduced motion, and console/network errors. No-JavaScript checks cover direct `#nebula`, the Home Explore link and all six fallback navigation links. Original four product panel contents are compared with the starting commit.
 
-Evidence: `.local-artifacts/nebula/test-pass.md`, `results.json`, `requests.json`, `environment.json`, and full-page/focus screenshots. Nebula and Home full-page headless captures were visually inspected at both requested widths for spacing, typography, logo presentation, clipping and navigation wrapping.
+Evidence: `.local-artifacts/nebula/test-pass.md`, `results.json`, `requests.json`, `environment.json`, and full-page/focus screenshots. Nebula and Home full-page headless captures were visually inspected at all four requested widths for spacing, typography, logo presentation, clipping and navigation wrapping.
 
 `git diff --check` passes. No actual main working-tree files, release/settings/credential files, or existing report artifacts were changed. No merge, push, deployment or release command was run.
 
 ## Limits
 
-The implementation remains uncommitted on the review branch. The sandbox rejected `git add` and `git commit` because it cannot create `C:/Users/balla/Documents/mancave-productions/.git/worktrees/review-fdfd0d/index.lock`. No workaround or permission escalation was attempted.
+Agent Office manages committing this review worktree. No Git staging or commit is attempted during this revision.
 
 Chromium only; no Firefox/WebKit, physical device or screen-reader session. Local content and portfolio navigation were tested, not the Nebula application runtime or external provider availability. External links were inspected but not followed. No formal contrast audit was performed.
+
+## Independent review corrections
+
+Updated `brief/FACTS.md`, `brief/LOGOS.md`, `design/direction.md` and `content/copy.md` to establish five projects/six views, full and short naming, original wordmark provenance and built-in Agent Office. Confirmed provider routing from the bundled Agent Office README: DeepSeek uses its own integration; Gemini Neon uses OpenRouter. Product names describe integrations without suggesting endorsement.
+
+Added Nebula-scoped main skip-target focus colour and forced-colours Highlight override. The new harness asserts the actual `main` outline after keyboard skip activation, including computed background/gradient-stop contrast and forced-colours behavior; it preserves the prior colours on other views. `PLAYWRIGHT_MODULE` selects an installed module; otherwise normal module resolution and the existing Agent Office install are tried. Historical harnesses remain unchanged. The script ends with one newline.
+
+Expanded Chromium run passed all 451 assertions, including 24 main skip-target focus assertions and four Nebula forced-colours assertions. Nebula's cyan ring has a conservative minimum 5.60:1 contrast against all computed opaque background colours and gradient stops in its panel (3:1 required). This bounds the CSS backgrounds; it is not a full-page contrast audit. The run explicitly selected the existing install with `PLAYWRIGHT_MODULE`. The Home copy list and metadata were reconciled with the rendered site after the browser run; no site code changed after that run.

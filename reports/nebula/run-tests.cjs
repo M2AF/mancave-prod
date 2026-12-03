@@ -2,13 +2,18 @@ const fs = require('fs');
 const path = require('path');
 const http = require('http');
 const crypto = require('crypto');
-const { chromium } = require('C:/Users/balla/Documents/agent-office/node_modules/playwright');
+const playwrightModule = process.env.PLAYWRIGHT_MODULE || (() => {
+  try { return require.resolve('playwright'); }
+  catch { return path.join(require('os').homedir(), 'Documents', 'agent-office', 'node_modules', 'playwright'); }
+})();
+const { chromium } = require(playwrightModule);
+const playwrightVersion = JSON.parse(fs.readFileSync(path.join(path.dirname(require.resolve(playwrightModule)), 'package.json'), 'utf8')).version;
 const root = path.resolve(__dirname, '../../site');
 const out = path.resolve(__dirname, '../../.local-artifacts/nebula');
 fs.mkdirSync(out, {recursive:true});
 process.chdir(out); // Keep Chromium process diagnostics in the authorized artifact directory.
 const ids = ['home','chainlens','magic-money','afterglow','arcade','nebula'];
-const widths = [1440,390];
+const widths = [320,390,768,1440];
 const results = [];
 const requests = [];
 const snapshots = [];
@@ -45,7 +50,7 @@ async function fresh(page,id) { await page.goto(base+'/?test='+(++loadIndex)+'#'
 (async()=>{
  await new Promise(r=>server.listen(0,'127.0.0.1',r));base='http://127.0.0.1:'+server.address().port;
  const browser=await chromium.launch({headless:true});
- fs.writeFileSync(path.join(out,'environment.json'),JSON.stringify({time:new Date().toISOString(),browser:browser.version(),playwright:require('C:/Users/balla/Documents/agent-office/node_modules/playwright/package.json').version,base,height:900},null,2));
+ fs.writeFileSync(path.join(out,'environment.json'),JSON.stringify({time:new Date().toISOString(),browser:browser.version(),playwright:playwrightVersion,base,height:900},null,2));
  for(const width of widths){
   const context=await browser.newContext({viewport:{width,height:900}});
   await context.route('**/*',route=>{const url=route.request().url();if(new URL(url).origin!==base){requests.push({width,url,blocked:true});return route.abort();}return route.continue();});
@@ -76,6 +81,26 @@ async function fresh(page,id) { await page.goto(base+'/?test='+(++loadIndex)+'#'
    await page.screenshot({path:path.join(out,`${width}-${id}-skip-focus.png`)});
    if(skip.href==='#main') await page.keyboard.press('Enter');
    check(width,id,'Skip link',skip.href==='#main'&&skip.visible&&await page.evaluate(()=>document.activeElement.id==='main'),skip);
+   const mainFocus=await page.locator('#main').evaluate(e=>{
+    const s=getComputedStyle(e);
+    const luminance=rgb=>rgb.map(v=>v/255).map(v=>v<=0.04045?v/12.92:((v+0.055)/1.055)**2.4).reduce((n,v,i)=>n+v*[0.2126,0.7152,0.0722][i],0);
+    const ring=s.outlineColor.match(/[\d.]+/g).slice(0,3).map(Number);
+    // Include every opaque Nebula background and gradient stop: a conservative
+    // bound for the inset ring along the panel's outer edges, without image pixels.
+    const backgrounds=[...document.querySelectorAll('#nebula, #nebula *')].flatMap(el=>{const c=getComputedStyle(el);return [c.backgroundColor,...(c.backgroundImage.match(/rgba?\([^)]+\)/g)||[])];}).map(c=>c.match(/[\d.]+/g)?.map(Number)).filter(c=>c&&c.length>=3&&(c.length===3||c[3]===1));
+    const contrasts=backgrounds.map(c=>{const a=luminance(ring),b=luminance(c.slice(0,3));return (Math.max(a,b)+0.05)/(Math.min(a,b)+0.05);});
+    return {focused:document.activeElement===e,focusVisible:e.matches(':focus-visible'),style:s.outlineStyle,width:parseFloat(s.outlineWidth),offset:s.outlineOffset,color:s.outlineColor,minNebulaContrast:Math.min(...contrasts),backgroundSamples:backgrounds.length};
+   });
+   const expectedMainColor=id==='nebula'?'rgb(154, 241, 224)':(['magic-money','arcade'].includes(id)?'rgb(255, 206, 102)':'rgb(0, 51, 185)');
+   check(width,id,'Main skip-target focus ring',mainFocus.focused&&mainFocus.focusVisible&&mainFocus.style==='solid'&&mainFocus.width>=3&&mainFocus.offset==='-3px'&&mainFocus.color===expectedMainColor&&(id!=='nebula'||(mainFocus.backgroundSamples>0&&mainFocus.minNebulaContrast>=3)),mainFocus);
+   await page.screenshot({path:path.join(out,`${width}-${id}-main-focus.png`)});
+   if(id==='nebula'){
+    await page.emulateMedia({forcedColors:'active'});
+    const forced=await page.locator('#main').evaluate(e=>{const probe=document.createElement('span');probe.style.color='Highlight';document.body.append(probe);const expected=getComputedStyle(probe).color,s=getComputedStyle(e);const result={focused:document.activeElement===e,color:s.outlineColor,expected,style:s.outlineStyle,width:parseFloat(s.outlineWidth)};probe.remove();return result;});
+    check(width,id,'Main focus ring in forced colors',forced.focused&&forced.color===forced.expected&&forced.style==='solid'&&forced.width>=3,forced);
+    await page.screenshot({path:path.join(out,`${width}-nebula-main-forced-colors.png`)});
+    await page.emulateMedia({forcedColors:'none'});
+   }
    await fresh(page,id);await settleImages(page);
    // All interactive elements, including non-tabstop tabs, receive keyboard focus mode.
    await page.keyboard.press('Tab');const focusDetails=[];
@@ -144,11 +169,8 @@ async function fresh(page,id) { await page.goto(base+'/?test='+(++loadIndex)+'#'
  const after=manifest();check('all','all','Protected files unchanged',JSON.stringify(before)===JSON.stringify(after),{before,after});
  fs.writeFileSync(path.join(out,'results.json'),JSON.stringify(results,null,2));fs.writeFileSync(path.join(out,'requests.json'),JSON.stringify(requests,null,2));
  const names=[...new Set(results.map(r=>r.check))];
- const lines=['# Static site test pass','',`Run: ${new Date().toISOString()}. Chromium headless; widths 1440, 390 CSS px, viewport height 900. Existing Playwright installation only. Loopback server: ${base}.`,'','## Check summary','','| Check | Result | Cases |','|---|---|---|',...names.map(n=>{const rs=results.filter(r=>r.check===n);return `| ${n} | ${rs.every(r=>r.status==='PASS')?'PASS':'FAIL'} | ${rs.filter(r=>r.status==='PASS').length}/${rs.length} |`;}),'','## Per-view / width matrix','','| View | Width | Result | Failures |','|---|---:|---|---|',...widths.flatMap(w=>ids.map(id=>{const rs=results.filter(r=>r.width===w&&r.view===id),fails=rs.filter(r=>r.status==='FAIL');return `| ${id} | ${w} | ${fails.length?'FAIL':'PASS'} | ${fails.map(r=>r.check).join('; ')||'None'} |`;})),'','## Failures','',...results.filter(r=>r.status==='FAIL').map(r=>`- **${r.width} / ${r.view} / ${r.check}**: ${JSON.stringify(r.evidence)}`),'','## Evidence and scope','','- Detailed assertions and measured evidence: [results.json](results.json). HTTP response log: [requests.json](requests.json). Browser/version/time: [environment.json](environment.json). Re-run with `node reports/nebula/run-tests.cjs`.','- Full-page screenshots: `<width>-<view>.png`; skip-focus and action-focus screenshots also saved for every applicable combination. No-JavaScript full-page screenshots: `<width>-no-javascript.png`.','- Tabs tested with real key events, automatic selection, both wrap directions, Home/End, Enter/Space; actual Tab traversal confirms one tab stop. CDP accessibility inspection confirms inactive panels are ignored; focus attempts into hidden panels fail.','- All visible links/buttons measured and checked in keyboard focus mode for a >=2px non-none focus outline. View panels and main use the same global focus rule; focus screenshots require visual review.','- All six panels render together without JavaScript. Every fallback header link tested at each width. Lazy images scrolled into view before checking load completion. Reduced-motion computed styles checked including pseudo-elements, plus running animation inspection after hover/focus.','- Outbound URLs inspected only; never followed. A route guard blocks unexpected external requests and records them as failures.','- No dependencies installed. Protected folder file hashes compared before/after.','', '## Not tested / limitations','','- Chromium only: Firefox, WebKit, physical touch devices, operating-system assistive technology and manual screen-reader output were not tested. Accessibility-tree results are Chromium CDP evidence.','- Target-size measurements use CSS pixels at device scale factor 1. Focus checks combine computed outlines with screenshot review; they are not a formal contrast audit. External site availability intentionally not tested.','- History tested by clicking tabs then Back/Forward for every starting view and width. No browser-extension or production-host behavior is implied.'];
+ const lines=['# Static site test pass','',`Run: ${new Date().toISOString()}. Chromium headless; widths 320, 390, 768, 1440 CSS px, viewport height 900. Existing Playwright installation only. Loopback server: ${base}.`,'','## Check summary','','| Check | Result | Cases |','|---|---|---|',...names.map(n=>{const rs=results.filter(r=>r.check===n);return `| ${n} | ${rs.every(r=>r.status==='PASS')?'PASS':'FAIL'} | ${rs.filter(r=>r.status==='PASS').length}/${rs.length} |`;}),'','## Per-view / width matrix','','| View | Width | Result | Failures |','|---|---:|---|---|',...widths.flatMap(w=>ids.map(id=>{const rs=results.filter(r=>r.width===w&&r.view===id),fails=rs.filter(r=>r.status==='FAIL');return `| ${id} | ${w} | ${fails.length?'FAIL':'PASS'} | ${fails.map(r=>r.check).join('; ')||'None'} |`;})),'','## Failures','',...results.filter(r=>r.status==='FAIL').map(r=>`- **${r.width} / ${r.view} / ${r.check}**: ${JSON.stringify(r.evidence)}`),'','## Evidence and scope','','- Detailed assertions and measured evidence: [results.json](results.json). HTTP response log: [requests.json](requests.json). Browser/version/time: [environment.json](environment.json). Re-run with `node reports/nebula/run-tests.cjs`.','- Full-page screenshots: `<width>-<view>.png`; skip-focus and action-focus screenshots also saved for every applicable combination. No-JavaScript full-page screenshots: `<width>-no-javascript.png`.','- Tabs tested with real key events, automatic selection, both wrap directions, Home/End, Enter/Space; actual Tab traversal confirms one tab stop. CDP accessibility inspection confirms inactive panels are ignored; focus attempts into hidden panels fail.','- All visible links/buttons measured and checked in keyboard focus mode for a >=2px non-none focus outline. The main skip target is asserted after Enter: focus-visible, outline width/offset, preserved per-view colour, and >=3:1 contrast against computed Nebula backgrounds including gradient stops. Nebula main is also checked with forced colours.','- All six panels render together without JavaScript. Every fallback header link tested at each width. Lazy images scrolled into view before checking load completion. Reduced-motion computed styles checked including pseudo-elements, plus running animation inspection after hover/focus.','- Outbound URLs inspected only; never followed. A route guard blocks unexpected external requests and records them as failures.','- No dependencies installed. Protected folder file hashes compared before/after.','', '## Not tested / limitations','','- Chromium only: Firefox, WebKit, physical touch devices, operating-system assistive technology and manual screen-reader output were not tested. Accessibility-tree results are Chromium CDP evidence.','- Target-size measurements use CSS pixels at device scale factor 1. Focus checks combine computed outlines with screenshot review; they are not a formal contrast audit. External site availability intentionally not tested.','- History tested by clicking tabs then Back/Forward for every starting view and width. No browser-extension or production-host behavior is implied.'];
  fs.writeFileSync(path.join(out,'test-pass.md'),lines.join('\n')+'\n');
  if(results.some(r=>r.status==='FAIL'))process.exitCode=1;
  console.log(JSON.stringify({assertions:results.length,failures:results.filter(r=>r.status==='FAIL').map(({width,view,check,evidence})=>({width,view,check,evidence}))},null,2));
 })().catch(e=>{console.error(e);fs.writeFileSync(path.join(out,'run-error.txt'),e.stack||String(e));server.close();process.exit(1);});
-
-
-
