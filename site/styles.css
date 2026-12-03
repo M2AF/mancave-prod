@@ -286,6 +286,8 @@ main:has(> .surface-dark:not([hidden])):focus-visible { outline-color: var(--amb
   object-fit: contain;
 }
 .logo-panel--chainlens { background: var(--black); }
+.logo-panel--chainlens-wordmark { background: var(--mist); border: 1px solid var(--rule); }
+.logo-panel--chainlens-wordmark img { width: min(100%, 37.5rem); height: auto; }
 .logo-panel--magic-money, .logo-panel--arcade { background: var(--dark); }
 .logo-panel--afterglow, .logo-panel--poker, .logo-panel--world { background: var(--violet-pale); }
 .logo-panel--hero { min-height: 16rem; --logo-h: 22rem; padding: 2rem; }

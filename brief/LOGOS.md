@@ -5,7 +5,9 @@ All of these are in `assets/logos/`. They are the user's real logos. Never redra
 | File | Use for | What to know |
 |---|---|---|
 | `mancave.png` | ManCave Productions | Blue house and doorway mark on solid white, 1254 x 1254, with a lot of empty margin. This logo sets the site's look. |
-| `chainlens.png` | ChainLens | White link and magnifier in a circle on solid black, 1000 x 1000. |
+| `chainlens-wordmark.png` | ChainLens tab | Original 600 x 300 transparent wordmark supplied by Ryan. Use a light background. |
+| `chainlens-home.jpg` | ChainLens Home card | Original 1024 x 1024 metallic ChainLens artwork supplied by Ryan. |
+| `chainlens.png` | ChainLens Arcade inset | Existing white link and magnifier in a circle on solid black, 1000 x 1000. |
 | `magic-money.png` | Magic Money | Coin and wand mark with a white wordmark on a transparent background. The wordmark disappears on light backgrounds, so it needs a dark one. |
 | `magic-money-icon.svg` | Magic Money | Icon only. Use where the wordmark would be too small. |
 | `afterglow.png` | AfterGlow | Transparent logo. |
