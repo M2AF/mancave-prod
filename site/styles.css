@@ -479,8 +479,10 @@ main:has(> .surface-dark:not([hidden])):focus-visible { outline-color: var(--amb
 }
 .nebula__local { border-top: 1px solid #615679; }
 .nebula:focus-visible { outline-color: #9af1e0; }
+main:has(> .nebula:not([hidden])):focus-visible { outline-color: #9af1e0; }
 @media (forced-colors: active) {
-  .nebula:focus-visible { outline-color: Highlight; }
+  .nebula:focus-visible,
+  main:has(> .nebula:not([hidden])):focus-visible { outline-color: Highlight; }
 }
 
 /* Footer */
