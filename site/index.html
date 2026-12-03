@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="color-scheme" content="light">
-  <title>ManCave Productions | ChainLens, Magic Money, AfterGlow and ChainLens Arcade</title>
-  <meta name="description" content="ManCave Productions is the parent company of ChainLens, Magic Money, AfterGlow and ChainLens Arcade: tools for exploring crypto, a wallet, an NFT studio and browser games.">
+  <title>ManCave Productions | ChainLens, Magic Money, AfterGlow, ChainLens Arcade and Nebula</title>
+  <meta name="description" content="Explore ManCave Productions: ChainLens, Magic Money, AfterGlow, ChainLens Arcade and Gemma Nebula, a local-first AI workspace for Windows.">
   <link rel="icon" type="image/png" href="assets/mancave-trimmed-transparent.png">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -28,6 +28,7 @@
           <li><a class="site-nav__item" href="#magic-money">Magic Money</a></li>
           <li><a class="site-nav__item" href="#afterglow">AfterGlow</a></li>
           <li><a class="site-nav__item" href="#arcade">ChainLens Arcade</a></li>
+          <li><a class="site-nav__item" href="#nebula">Nebula</a></li>
         </ul>
       </nav>
 
@@ -37,6 +38,7 @@
         <button class="site-nav__item" type="button" role="tab" id="tab-magic-money" aria-controls="magic-money" aria-selected="false" tabindex="-1">Magic Money</button>
         <button class="site-nav__item" type="button" role="tab" id="tab-afterglow" aria-controls="afterglow" aria-selected="false" tabindex="-1">AfterGlow</button>
         <button class="site-nav__item" type="button" role="tab" id="tab-arcade" aria-controls="arcade" aria-selected="false" tabindex="-1">ChainLens Arcade</button>
+        <button class="site-nav__item" type="button" role="tab" id="tab-nebula" aria-controls="nebula" aria-selected="false" tabindex="-1">Nebula</button>
       </div>
     </div>
   </header>
@@ -45,15 +47,15 @@
 
     <!-- HOME -->
     <section class="view" id="home" data-view
-      data-title="ManCave Productions | ChainLens, Magic Money, AfterGlow and ChainLens Arcade"
-      data-description="ManCave Productions is the parent company of ChainLens, Magic Money, AfterGlow and ChainLens Arcade: tools for exploring crypto, a wallet, an NFT studio and browser games.">
+      data-title="ManCave Productions | ChainLens, Magic Money, AfterGlow, ChainLens Arcade and Nebula"
+      data-description="Explore ManCave Productions: ChainLens, Magic Money, AfterGlow, ChainLens Arcade and Gemma Nebula, a local-first AI workspace for Windows.">
       <div class="home-hero">
         <div class="container">
           <div class="home-hero__copy">
             <h1 class="display">ManCave Productions</h1>
-            <p class="tagline">One company. Four products.</p>
-            <p class="lead">The company behind ChainLens, Magic Money, AfterGlow and ChainLens Arcade.</p>
-            <p>ManCave Productions is the parent company of four products. It sits above them in the same way Microsoft or Alphabet sits above its own products. Each product has its own page on this site.</p>
+            <p class="tagline">One company. Five products.</p>
+            <p class="lead">The company behind ChainLens, Magic Money, AfterGlow, ChainLens Arcade and Nebula.</p>
+            <p>ManCave Productions is the parent company of five products. It sits above them in the same way Microsoft or Alphabet sits above its own products. Each product has its own page on this site.</p>
             <p>ManCave Productions also has a Discord community.</p>
           </div>
         </div>
@@ -120,6 +122,14 @@
               <h3 class="item-title">ChainLens Arcade</h3>
               <p>Free multiplayer games in your browser. Play with friends or bots.</p>
               <a class="btn btn--primary" href="#arcade" data-view-link="arcade">Explore ChainLens Arcade</a>
+            </article>
+            <article class="product-entry">
+              <div class="logo-panel logo-panel--nebula product-entry__media">
+                <img src="assets/logos/nebula-wordmark.png" width="414" height="112" alt="" loading="lazy" decoding="async">
+              </div>
+              <h3 class="item-title">Nebula</h3>
+              <p>Turn local AI chat into useful project work. Gemma Nebula brings files, memory, browsing and reusable workflows into one Windows workspace.</p>
+              <a class="btn btn--primary" href="#nebula" data-view-link="nebula">Explore Nebula</a>
             </article>
           </div>
         </div>
@@ -414,11 +424,82 @@
         </div>
       </div>
     </section>
+    <!-- NEBULA -->
+    <section class="view nebula" id="nebula" data-view
+      data-title="Nebula | Local-first AI workspace for Windows"
+      data-description="Gemma Nebula brings local Gemma 4 chat, project memory, file tools, browsing and reusable workflows into one Windows desktop workspace, with optional Agent Office coordination.">
+      <div class="section nebula__hero">
+        <div class="container hero">
+          <div class="hero__copy">
+            <p class="eyebrow">Gemma Nebula · Windows desktop workspace</p>
+            <h1 class="display">Put local AI to work on your projects.</h1>
+            <p class="lead">Chat, work with files and build on what you learned last time, in one place.</p>
+            <p>Nebula runs Gemma 4 through Ollama on your PC. Choose a Fast model for everyday questions or a Smart model for more involved work, with your project folder and memory close at hand.</p>
+          </div>
+          <div class="hero__media logo-panel logo-panel--nebula logo-panel--hero">
+            <img src="assets/logos/nebula-wordmark.png" width="414" height="112" alt="Nebula" decoding="async">
+          </div>
+        </div>
+      </div>
+
+      <div class="section nebula__workflows">
+        <div class="container split">
+          <h2 class="section-title">From a question to work you can check.</h2>
+          <div class="feature-list">
+            <div class="feature">
+              <h3 class="item-title">Pick up where you left off</h3>
+              <p>Keep separate chats for different tasks. Local project memory recalls useful notes and past task summaries, so you can return to a project with its context ready.</p>
+            </div>
+            <div class="feature">
+              <h3 class="item-title">Work with your actual files</h3>
+              <p>Choose a workspace, find the relevant code or documents, and ask Gemma to make changes. File edits and PowerShell commands come with approval controls so you can review what runs.</p>
+            </div>
+            <div class="feature">
+              <h3 class="item-title">Research beside your work</h3>
+              <p>Use the built-in browser to search, read pages and follow links alongside your chat. Bring what you find back into the task without moving between separate windows.</p>
+            </div>
+            <div class="feature">
+              <h3 class="item-title">Reuse a process that works</h3>
+              <p>Save instructions as skills. For repeatable jobs, checkable workflows split the work into focused steps, check each result and retry a step when it needs fixing.</p>
+            </div>
+            <div class="feature">
+              <h3 class="item-title">Talk through an idea</h3>
+              <p>Dictate a request and let Gemma transcribe it locally. Review the text in the message box before sending it.</p>
+            </div>
+            <div class="feature">
+              <h3 class="item-title">Make images locally</h3>
+              <p>Connect optional local ComfyUI to generate images from a brief. Keep the conversation and the resulting images together while you refine an idea.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section nebula__office">
+        <div class="container split">
+          <div>
+            <p class="eyebrow">Optional · Agent Office</p>
+            <h2 class="section-title">Bring other agents into the project.</h2>
+          </div>
+          <div>
+            <p class="lead">Coordinate local Gemma and other agents with a task board, logs, reports and review branches.</p>
+            <p>Agent Office can bring Claude and Codex into the work, alongside separately configured DeepSeek or Gemini Neon through OpenRouter. Review proposed changes on a branch before accepting them.</p>
+            <p>External providers can use account quota or paid credits and send selected task context off-device. They need their own setup.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="section section--compact nebula__local">
+        <div class="container split">
+          <h2 class="item-title">Local-first, with connections you choose.</h2>
+          <p>Core chat and project memory run locally through Ollama. Image generation needs optional ComfyUI and its models. Web browsing, downloads and external agents need a connection; where your task runs depends on the tools and providers you choose.</p>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="container site-footer__inner">
-      <p class="caption">ManCave Productions is the parent company of ChainLens, Magic Money, AfterGlow and ChainLens Arcade.</p>
+      <p class="caption">ManCave Productions is the parent company of ChainLens, Magic Money, AfterGlow, ChainLens Arcade and Nebula.</p>
       <p class="caption"><a href="https://discord.gg/26uxjad8uT">Join the ManCave Productions Discord</a></p>
     </div>
   </footer>

@@ -453,6 +453,36 @@ main:has(> .surface-dark:not([hidden])):focus-visible { outline-color: var(--amb
 @media (min-width: 1024px) { .game-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4rem 3rem; } }
 @media (min-width: 1024px) and (max-width: 1439px) { .product-index, .game-grid { row-gap: 3rem; } }
 
+/* Nebula: existing site grids and type, with its own space-inspired palette. */
+.logo-panel--nebula {
+  background:
+    radial-gradient(ellipse at 12% 18%, #6543a0 0, transparent 60%),
+    radial-gradient(ellipse at 92% 85%, #17495a 0, transparent 65%),
+    #15162e;
+}
+.logo-panel--nebula img { width: min(100%, 32rem); }
+.nebula { background: #111426; color: #f5f2ff; }
+.nebula .eyebrow { color: #c6b7f4; }
+.nebula .feature { border-color: #615679; }
+.nebula .feature p, .nebula__office p:not(.eyebrow), .nebula__local p { color: #d5d5e7; }
+.nebula__hero {
+  background:
+    radial-gradient(ellipse at 96% 0, #38285b 0, transparent 65%),
+    radial-gradient(ellipse at 0 100%, #173640 0, transparent 60%);
+}
+.nebula__hero .logo-panel { border: 1px solid #73619b; }
+.nebula__workflows { background: #181a30; }
+.nebula__office {
+  background:
+    radial-gradient(ellipse at 0 100%, #432351 0, transparent 65%),
+    #15182c;
+}
+.nebula__local { border-top: 1px solid #615679; }
+.nebula:focus-visible { outline-color: #9af1e0; }
+@media (forced-colors: active) {
+  .nebula:focus-visible { outline-color: Highlight; }
+}
+
 /* Footer */
 .site-footer { background: var(--paper); border-top: 1px solid var(--rule); padding-block: 2rem; }
 .site-footer__inner {

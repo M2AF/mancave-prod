@@ -1,4 +1,4 @@
-// Turns the five views into tabs. Without this script every view stays visible in
+// Turns the project views into tabs. Without this script every view stays visible in
 // page order and the header shows plain anchor links.
 (function () {
   "use strict";
