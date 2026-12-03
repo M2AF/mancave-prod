@@ -248,6 +248,19 @@ main:has(> .surface-dark:not([hidden])):focus-visible { outline-color: var(--amb
 .hero { display: grid; gap: 1.5rem; }
 .hero__copy .display:last-child { margin-bottom: 0; }
 
+/* Wordmarks sit directly on the hero surface, above the copy. */
+.hero-brand { width: min(100%, var(--brand-width, 31rem)); margin-block-end: clamp(1.25rem, 3vw, 2.25rem); }
+.hero-brand img { display: block; width: 100%; height: auto; }
+.hero-brand--chainlens, .hero-brand--magic-money {
+  /* Frame only transparent padding; keep the original artwork and aspect ratio. */
+  aspect-ratio: var(--brand-frame); display: grid; place-items: center;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr); overflow: hidden;
+}
+.hero-brand--chainlens { --brand-width: 32rem; --brand-frame: 4.8; }
+.hero-brand--magic-money { --brand-width: 31rem; --brand-frame: 5.4; }
+.hero-brand--magic-money img { width: 138%; max-width: none; justify-self: start; margin-inline-start: -17%; }
+.hero-brand--nebula { --brand-width: 27rem; }
+
 .split { display: grid; gap: 0; }
 .feature-list { display: grid; gap: 1.5rem; }
 .feature { padding-top: 1rem; border-top: 1px solid var(--rule); }
@@ -258,15 +271,16 @@ main:has(> .surface-dark:not([hidden])):focus-visible { outline-color: var(--amb
   .hero--stacked { align-items: end; }
   .feature-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; }
 }
-/* Magic Money tablet: one column, so the identity and heading read before the intro. */
+/* Logo-first heroes keep the headline before the intro on tablet. */
 @media (min-width: 768px) and (max-width: 1023px) {
-  #magic-money .hero--stacked { grid-template-columns: minmax(0, 1fr); }
+  .hero--brand-copy { grid-template-columns: minmax(0, 1fr); }
 }
 @media (min-width: 1024px) {
   .hero { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 3rem; }
   .hero > .hero__copy { grid-column: span 5; }
   .hero > .hero__media { grid-column: span 7; }
   .hero--stacked > .hero__copy:first-child { grid-column: span 7; }
+  .hero--brand-copy { align-items: start; }
   .split { grid-template-columns: 4fr 8fr; gap: 3rem; }
   .split > .section-title { margin-bottom: 0; }
 }
@@ -286,8 +300,6 @@ main:has(> .surface-dark:not([hidden])):focus-visible { outline-color: var(--amb
   object-fit: contain;
 }
 .logo-panel--chainlens { background: var(--black); }
-.logo-panel--chainlens-wordmark { background: var(--mist); border: 1px solid var(--rule); }
-.logo-panel--chainlens-wordmark img { width: min(100%, 37.5rem); height: auto; }
 .logo-panel--magic-money, .logo-panel--arcade { background: var(--dark); }
 .logo-panel--afterglow, .logo-panel--poker, .logo-panel--world { background: var(--violet-pale); }
 .logo-panel--hero { min-height: 16rem; --logo-h: 22rem; padding: 2rem; }
@@ -401,32 +413,6 @@ main:has(> .surface-dark:not([hidden])):focus-visible { outline-color: var(--amb
 .surface-dark .btn--secondary { background: transparent; border-color: var(--edge); color: var(--paper); }
 .surface-dark .btn--secondary:hover { background: rgba(255, 255, 255, .08); }
 
-/* Compact identity up through tablet; the full wordmark needs a wide hero to stay legible. */
-.product-identity__icon { display: none; }
-.wordmark { display: none; }
-@media (max-width: 1023px) {
-  .surface-dark .product-identity {
-    display: flex;
-    align-items: center;
-    gap: .75rem;
-    margin-bottom: 1.5rem;
-    color: var(--paper);
-    font-family: var(--font-heading);
-    font-size: 1.5rem;
-    font-weight: 600;
-    line-height: 1.25;
-    letter-spacing: -.015em;
-  }
-  .product-identity__icon { display: block; flex: none; width: 3.5rem; height: 3.5rem; }
-}
-@media (min-width: 1024px) {
-  .wordmark { display: flow-root; width: min(100%, 1000px); margin: 3rem auto 0; }
-  /* The PNG is 38% transparent above and below its artwork. It stays uncropped; these
-     margins only let the section close some of that gap. Percentages follow the width. */
-  /* The negative top margin pulls the image over the hero buttons; let clicks through. */
-  .wordmark img { width: 100%; margin-block: -10%; pointer-events: none; }
-}
-
 .notes { margin: 0; padding: 0; list-style: none; max-width: 66ch; }
 .notes li { padding-block: 1rem; border-top: 1px solid rgba(255, 255, 255, .16); }
 .notes li:last-child { padding-bottom: 0; }
@@ -472,7 +458,6 @@ main:has(> .surface-dark:not([hidden])):focus-visible { outline-color: var(--amb
     radial-gradient(ellipse at 96% 0, #38285b 0, transparent 65%),
     radial-gradient(ellipse at 0 100%, #173640 0, transparent 60%);
 }
-.nebula__hero .logo-panel { border: 1px solid #73619b; }
 .nebula__workflows { background: #181a30; }
 .nebula__office {
   background:
