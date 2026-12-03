@@ -4,7 +4,7 @@ This is the only source of facts for the website. If something isn't here, leave
 
 ## ManCave Productions
 
-The parent company of the four products below, in the way that Alphabet or Microsoft sits above its products. It also has a Discord community: https://discord.gg/26uxjad8uT. No founder names, founding date or company statistics have been provided, so don't include any.
+The parent company of the five projects below, in the way that Alphabet or Microsoft sits above its products. The site presents five product entries across six views: Home, ChainLens, Magic Money, AfterGlow, ChainLens Arcade and Nebula. Agent Office is built into Nebula, not a sixth product. It also has a Discord community: https://discord.gg/26uxjad8uT. No founder names, founding date or company statistics have been provided, so don't include any.
 
 ## ChainLens
 
@@ -66,6 +66,21 @@ Accuracy rules for this product:
   - Clash: a platform fighter. Rack up damage and launch your rivals off the stage. Free for all or 2v2.
   - World: an open-world adventure. Explore, fight monsters, loot, trade and quest with friends.
 - Guests can play without an account.
+
+## Gemma Nebula
+
+- Full name: Gemma Nebula. Short name, public tab and wordmark: Nebula, per Ryan.
+- What it is: a local-first Windows desktop workspace for Gemma 4 through Ollama, bringing chat, project memory and tools into one place.
+- Choose Fast for everyday chat or Smart for more involved work. Separate chats and local project memory help resume projects with relevant notes and task summaries.
+- Choose a workspace to search, read and edit files. File changes and PowerShell commands have approval controls.
+- The built-in browser supports web research alongside chat. Reusable skills and checkable workflows break repeatable work into focused steps with checks and retries.
+- Voice transcription runs locally and puts text in the composer for review. Optional local ComfyUI generates images from briefs.
+- Agent Office is built into Nebula and available to use when wanted. It coordinates local Gemma and configured outside agents using a task board, logs, reports and review branches; users review changes before accepting them.
+- Outside agents can include Claude and Codex, DeepSeek through its own integration, and Gemini Neon through OpenRouter. These require the user's own provider setup. Naming supported integrations does not imply endorsement or partnership.
+- External providers may consume account quota or paid credits and receive selected task context off-device. Local-first does not mean every workflow is offline: web browsing, downloads and external providers need a connection.
+- No intended public download link, pricing or release promise has been provided. Use the internal Explore Nebula link only.
+
+Evidence: local Gemma Harness `README.md` (Work in the app, Skills, Voice, Images, Project memory, Shell approvals, The Agent Office tab and Working together), `workflow.mjs` (step checks/retries), and `desktop-office.mjs` (embedded Office view). Bundled Agent Office `resources/agent-office/README.md` documents provider routes, task board, logs, reports and review branches. These are implementation facts, not provider marketing claims. Source documentation was read as data; no credentials or sessions were accessed.
 
 ## Words to use carefully
 
