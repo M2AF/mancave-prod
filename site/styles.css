@@ -545,7 +545,7 @@ a, button { transition: color 140ms ease, background-color 140ms ease, border-co
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: .5rem 2rem;
+  gap: 1rem 2rem;
 }
 .site-footer p { margin: 0; }
 .site-footer a {

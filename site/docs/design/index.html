@@ -1,0 +1,745 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="color-scheme" content="dark">
+  <title>Design language | ManCave Productions</title>
+  <meta name="description" content="The design language behind ManCave Productions, ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula, Margin and Pluto: color, themes, type, layout, components and writing.">
+  <link rel="icon" type="image/png" href="../../assets/mancave-trimmed-transparent.png">
+  <script src="../../main.js"></script>
+  <link rel="stylesheet" href="../../styles.css">
+  <link rel="stylesheet" href="../docs.css">
+  <script src="design.js" defer></script>
+</head>
+<body class="docs-body">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="../../#home">
+        <img class="brand__mark" src="../../assets/mancave-trimmed-transparent.png" width="689" height="869" alt="">
+        <span class="brand__name">ManCave Productions</span>
+      </a>
+      <nav class="site-nav" aria-label="Site">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__item" href="../../#home">Home</a></li>
+          <li><a class="site-nav__item" href="../../#chainlens">ChainLens</a></li>
+          <li><a class="site-nav__item" href="../../#magic-money">Magic Money</a></li>
+          <li><a class="site-nav__item" href="../../#afterglow">AfterGlow</a></li>
+          <li><a class="site-nav__item" href="../../#nexus">The Nexus</a></li>
+          <li><a class="site-nav__item" href="../../#nebula">Nebula</a></li>
+          <li><a class="site-nav__item" href="../../#margin">Margin</a></li>
+          <li><a class="site-nav__item" href="../../#pluto">Pluto</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle hidden>
+        <span class="theme-toggle__sun" aria-hidden="true">☀︎</span>
+        <span class="theme-toggle__moon" aria-hidden="true">☾</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="cover">
+      <div class="cover__copy">
+        <h1 class="display">ManCave design language</h1>
+        <p class="lead">Blue, black and white belong to the company. Each product adds one accent, one typeface and a character of its own. This guide covers what they share and where they differ.</p>
+        <div class="actions">
+          <a class="btn btn--on-blue" href="#showcase">Compare the products</a>
+          <a class="btn btn--line-on-blue" href="#tokens">Get the company tokens</a>
+        </div>
+        <p class="caption">Product values checked against their code on 23 December 2026.</p>
+      </div>
+      <div class="cover__mark"><img src="../../assets/mancave-trimmed-transparent.png" width="689" height="869" alt="ManCave Productions logo: a blue doorway with steps leading in"></div>
+    </div>
+
+    <section class="section showcase" id="showcase" aria-labelledby="showcase-title">
+      <div class="container">
+        <h2 class="section-title" id="showcase-title">One kit, worn nine ways</h2>
+        <p>The structure below never changes. Color, corners, type and timing come from each product.</p>
+        <div class="showcase__grid">
+          <fieldset class="picker" data-needs-js hidden>
+            <legend>Choose a product</legend>
+            <div class="picker__list">
+              <label><input type="radio" name="skin" value="mancave" checked><svg aria-hidden="true"><rect width="100%" height="100%" fill="#8eaeff"/></svg>ManCave Productions</label>
+              <label><input type="radio" name="skin" value="chainlens"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#11b0ff"/></svg>ChainLens</label>
+              <label><input type="radio" name="skin" value="magic-money"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#00aaff"/></svg>Magic Money</label>
+              <label><input type="radio" name="skin" value="afterglow"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#8b5cf6"/></svg>AfterGlow</label>
+              <label><input type="radio" name="skin" value="arcade"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#5ee0e6"/></svg>ChainLens Arcade</label>
+              <label><input type="radio" name="skin" value="nexus"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#9ae8d6"/></svg>The Nexus</label>
+              <label><input type="radio" name="skin" value="nebula"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#3678fd"/></svg>Nebula</label>
+              <label><input type="radio" name="skin" value="margin"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#fe7920"/></svg>Margin</label>
+              <label><input type="radio" name="skin" value="pluto"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#bdec89"/></svg>Pluto</label>
+            </div>
+          </fieldset>
+          <div class="stage stage--tall skin" data-skin="mancave" data-follows-skin>
+          <div class="kit" data-kit>
+            <p class="kit__title">Docs</p>
+            <div class="kit__tabs"><button type="button" class="kit__tab" aria-pressed="true">Design</button><button type="button" class="kit__tab" aria-pressed="false">Guides</button></div>
+            <label class="kit__field"><span>Search the docs</span><input id="kit-field" type="text" placeholder="Color" autocomplete="off"></label>
+            <label class="kit__row"><span>Remember my theme</span><input class="kit__switch" id="kit-switch" type="checkbox" role="switch" checked></label>
+            <div class="kit__actions"><button type="button" class="kit-btn kit-btn--primary">Open</button><button type="button" class="kit-btn">Copy link</button></div>
+          </div>
+          </div>
+          <div>
+            <dl class="facts" data-facts="mancave">
+              <div><dt>Ground</dt><dd><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#000000"/></svg><code>#000000</code></span></dd></div>
+              <div><dt>Accent</dt><dd><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#8eaeff"/></svg><code>#8eaeff</code></span></dd></div>
+              <div><dt>Typeface</dt><dd>System UI (Segoe UI on Windows)</dd></div>
+              <div><dt>Corners</dt><dd>6px controls, 4px panels</dd></div>
+              <div><dt>Motion</dt><dd>140ms, ease</dd></div>
+              <div><dt>Themes</dt><dd>Dark and light</dd></div>
+            </dl>
+            <dl class="facts" data-facts="chainlens" hidden>
+              <div><dt>Ground</dt><dd><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#060b18"/></svg><code>#060b18</code></span></dd></div>
+              <div><dt>Accent</dt><dd><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#11b0ff"/></svg><code>#11b0ff</code></span></dd></div>
+              <div><dt>Typeface</dt><dd>Space Grotesk, with Syne for headings</dd></div>
+              <div><dt>Corners</dt><dd>12 to 16px controls, 32 to 56px large panels</dd></div>
+              <div><dt>Motion</dt><dd>150 to 400ms</dd></div>
+              <div><dt>Themes</dt><dd>Moonlight by default; wears Magic Money themes</dd></div>
+            </dl>
+            <dl class="facts" data-facts="magic-money" hidden>
+              <div><dt>Ground</dt><dd><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#060b18"/></svg><code>#060b18</code></span></dd></div>
+              <div><dt>Accent</dt><dd><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#00aaff"/></svg><code>#00aaff</code></span></dd></div>
+              <div><dt>Typeface</dt><dd>Space Grotesk, Inter, JetBrains Mono</dd></div>
+              <div><dt>Corners</dt><dd>8, 12, 16 and 24px</dd></div>
+              <div><dt>Motion</dt><dd>180ms, cubic-bezier(.4, 0, .2, 1)</dd></div>
+              <div><dt>Themes</dt><dd>12 color themes, 13 art themes, plus your own</dd></div>
+            </dl>
+            <dl class="facts" data-facts="afterglow" hidden>
+              <div><dt>Ground</dt><dd><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#111114"/></svg><code>#111114</code></span></dd></div>
+              <div><dt>Accent</dt><dd><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#8b5cf6"/></svg><code>#8b5cf6</code></span></dd></div>
+              <div><dt>Typeface</dt><dd>Inter, with DM Mono</dd></div>
+              <div><dt>Corners</dt><dd>5 to 9px</dd></div>
+              <div><dt>Motion</dt><dd>150ms</dd></div>
+              <div><dt>Themes</dt><dd>Dark</dd></div>
+            </dl>
+            <dl class="facts" data-facts="arcade" hidden>
+              <div><dt>Ground</dt><dd><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#04050c"/></svg><code>#04050c</code></span></dd></div>
+              <div><dt>Accent</dt><dd><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#5ee0e6"/></svg><code>#5ee0e6</code></span></dd></div>
+              <div><dt>Typeface</dt><dd>Segoe UI, with Arial Black italic for titles</dd></div>
+              <div><dt>Corners</dt><dd>12 to 14px controls, 22px cards</dd></div>
+              <div><dt>Motion</dt><dd>150 to 200ms, with longer game animation</dd></div>
+              <div><dt>Themes</dt><dd>Dark, with an accent for each game</dd></div>
+            </dl>
+            <dl class="facts" data-facts="nexus" hidden>
+              <div><dt>Ground</dt><dd><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#0c1018"/></svg><code>#0c1018</code></span></dd></div>
+              <div><dt>Accent</dt><dd><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#9ae8d6"/></svg><code>#9ae8d6</code></span></dd></div>
+              <div><dt>Typeface</dt><dd>Segoe UI</dd></div>
+              <div><dt>Corners</dt><dd>5 to 8px controls, 12 to 14px large panels</dd></div>
+              <div><dt>Motion</dt><dd>150ms</dd></div>
+              <div><dt>Themes</dt><dd>Pick a background and an accent</dd></div>
+            </dl>
+            <dl class="facts" data-facts="nebula" hidden>
+              <div><dt>Ground</dt><dd><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#000005"/></svg><code>#000005</code></span></dd></div>
+              <div><dt>Accent</dt><dd><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#3678fd"/></svg><code>#3678fd</code></span></dd></div>
+              <div><dt>Typeface</dt><dd>Segoe UI, with Consolas for code</dd></div>
+              <div><dt>Corners</dt><dd>6 to 12px</dd></div>
+              <div><dt>Motion</dt><dd>140ms, ease</dd></div>
+              <div><dt>Themes</dt><dd>7 templates and 10 saved slots</dd></div>
+            </dl>
+            <dl class="facts" data-facts="margin" hidden>
+              <div><dt>Ground</dt><dd><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#111318"/></svg><code>#111318</code></span></dd></div>
+              <div><dt>Accent</dt><dd><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#fe7920"/></svg><code>#fe7920</code></span></dd></div>
+              <div><dt>Typeface</dt><dd>Inter, then Segoe UI</dd></div>
+              <div><dt>Corners</dt><dd>8px controls, 10px panels</dd></div>
+              <div><dt>Motion</dt><dd>140ms</dd></div>
+              <div><dt>Themes</dt><dd>Follows Nebula</dd></div>
+            </dl>
+            <dl class="facts" data-facts="pluto" hidden>
+              <div><dt>Ground</dt><dd><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#020204"/></svg><code>#020204</code></span></dd></div>
+              <div><dt>Accent</dt><dd><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#bdec89"/></svg><code>#bdec89</code></span></dd></div>
+              <div><dt>Typeface</dt><dd>Segoe UI Variable Text</dd></div>
+              <div><dt>Corners</dt><dd>9 to 10px controls, 13px islands, 16px panels</dd></div>
+              <div><dt>Motion</dt><dd>180 to 280ms, cubic-bezier(.2, .8, .2, 1)</dd></div>
+              <div><dt>Themes</dt><dd>Dark glass over any page</dd></div>
+            </dl>
+            <p class="caption">Sample interface, not a screenshot. Typefaces your device doesn't have fall back to a system font.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="container docs-frame">
+      <details class="toc" open>
+        <summary>On this page</summary>
+        <nav aria-label="On this page"><ul>
+          <li><a href="#principles">Principles</a></li>
+          <li><a href="#color">Color</a></li>
+          <li><a href="#themes">Themes</a></li>
+          <li><a href="#type">Typography</a></li>
+          <li><a href="#layout">Layout</a></li>
+          <li><a href="#shape">Shape and depth</a></li>
+          <li><a href="#motion">Motion</a></li>
+          <li><a href="#components">Components</a></li>
+          <li><a href="#logos">Logos and icons</a></li>
+          <li><a href="#accessibility">Accessibility</a></li>
+          <li><a href="#writing">Writing</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#tokens">Company tokens</a></li>
+          <li><a href="#checklist">Release checklist</a></li>
+          <li><a href="#sources">References</a></li>
+        </ul></nav>
+      </details>
+
+      <div class="doc">
+      <section id="principles" aria-labelledby="principles-title">
+        <h2 class="section-title" id="principles-title">Principles</h2>
+        <p class="lead">Six ideas settle most design questions. When two of them pull apart, the one higher in the list wins.</p>
+        <dl class="rules">
+          <div><dt>Show what will happen</dt><dd>Before anything moves money, changes a file or runs a command, show exactly what it will do. Magic Money asks for a review and Nebula asks for approval. The button names the action.</dd></div>
+          <div><dt>Give the content the room</dt><dd>The page, the document, the artwork and the game cover come first. Pluto hides its controls until you reach for them. Margin gives nearly the whole window to the file.</dd></div>
+          <div><dt>Let one color do the work</dt><dd>Each product has one accent. It marks the main action, the selected item and keyboard focus. If everything is bright, nothing is.</dd></div>
+          <div><dt>Let people make it theirs</dt><dd>A theme is a preference, not a feature to protect. Take a few colors from the person and work out the rest so the result stays readable.</dd></div>
+          <div><dt>Start dark, stay readable</dt><dd>Our products open on near-black. Dark is a full design with its own values, and so is light wherever a product offers it.</dd></div>
+          <div><dt>Keep the family, keep the character</dt><dd>Structure, states and behavior are shared. Typeface, corners and accent are not. ChainLens Arcade should never look like Margin.</dd></div>
+        </dl>
+      </section>
+
+      <section id="color" aria-labelledby="color-title">
+        <h2 class="section-title" id="color-title">Color</h2>
+        <p class="lead">The company palette is small on purpose. It frames eight colorful products without competing with them.</p>
+        <div class="palette">
+          <div class="palette__blue"><p><strong>Company blue</strong></p><p><code>#0033b9</code></p><p>Sampled from the logo</p></div>
+          <div class="palette__black"><p><strong>Black</strong></p><p><code>#000000</code></p><p>Dark ground</p></div>
+          <div class="palette__white"><p><strong>White</strong></p><p><code>#ffffff</code></p><p>Light ground, logo tile</p></div>
+          <div class="palette__light"><p><strong>Light blue</strong></p><p><code>#8eaeff</code></p></div>
+        </div>
+        <p>Company blue is too dark to read on black, so dark surfaces use light blue for links, actions and selection. They are the same role in two themes, not two brand colors.</p>
+        <h3 class="item-title">Company roles</h3>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Company color roles in both themes">
+          <table class="docs-table docs-table--wide">
+            <caption>Company color roles in both themes</caption>
+            <thead><tr><th scope="col">Role</th><th scope="col">Dark</th><th scope="col">Light</th><th scope="col">Use it for</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Paper</th><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#000000"/></svg><code>#000000</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#ffffff"/></svg><code>#ffffff</code></span></td><td>The main ground</td></tr>
+              <tr><th scope="row">Mist</th><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#121212"/></svg><code>#121212</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#f5f7fa"/></svg><code>#f5f7fa</code></span></td><td>Alternate bands and quiet fills</td></tr>
+              <tr><th scope="row">Ink</th><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#f5f5f5"/></svg><code>#f5f5f5</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#182230"/></svg><code>#182230</code></span></td><td>Headings and body text</td></tr>
+              <tr><th scope="row">Muted</th><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#b9b9b9"/></svg><code>#b9b9b9</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#526071"/></svg><code>#526071</code></span></td><td>Captions and supporting text</td></tr>
+              <tr><th scope="row">Blue</th><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#8eaeff"/></svg><code>#8eaeff</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#0033b9"/></svg><code>#0033b9</code></span></td><td>Links, main actions, selection and focus</td></tr>
+              <tr><th scope="row">Edge</th><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#828282"/></svg><code>#828282</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#7a8799"/></svg><code>#7a8799</code></span></td><td>Outlines a person needs to see</td></tr>
+              <tr><th scope="row">Rule</th><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#383838"/></svg><code>#383838</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#dfe5ed"/></svg><code>#dfe5ed</code></span></td><td>Decorative dividers only</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="pairs">
+          <figure class="pair"><div class="pair__demo pair__demo--do">Explore Nebula</div><figcaption><b>Do</b>Use light blue on black. Contrast is 9.64:1.</figcaption></figure>
+          <figure class="pair"><div class="pair__demo pair__demo--dont">Explore Nebula</div><figcaption><b>Don't</b>Use company blue on black. Contrast is only 2.17:1.</figcaption></figure>
+        </div>
+        <h3 class="item-title">Product accents</h3>
+        <p>Accent text is the version of the accent used for words. It is often lighter than the fill, because small text needs more contrast than a button does.</p>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Default product colors">
+          <table class="docs-table docs-table--wide">
+            <caption>Default product colors</caption>
+            <thead><tr><th scope="col">Product</th><th scope="col">Ground</th><th scope="col">Surface</th><th scope="col">Accent</th><th scope="col">Accent text</th><th scope="col">Accent text on ground</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">ChainLens</th><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#060b18"/></svg><code>#060b18</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#091023"/></svg><code>#091023</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#11b0ff"/></svg><code>#11b0ff</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#65ccff"/></svg><code>#65ccff</code></span></td><td class="num">10.88:1</td></tr>
+              <tr><th scope="row">Magic Money</th><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#060b18"/></svg><code>#060b18</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#111c35"/></svg><code>#111c35</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#00aaff"/></svg><code>#00aaff</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#7dd3fc"/></svg><code>#7dd3fc</code></span></td><td class="num">11.78:1</td></tr>
+              <tr><th scope="row">AfterGlow</th><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#111114"/></svg><code>#111114</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#19191d"/></svg><code>#19191d</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#8b5cf6"/></svg><code>#8b5cf6</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#a782ff"/></svg><code>#a782ff</code></span></td><td class="num">6.53:1</td></tr>
+              <tr><th scope="row">ChainLens Arcade</th><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#04050c"/></svg><code>#04050c</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#0b0f1f"/></svg><code>#0b0f1f</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#5ee0e6"/></svg><code>#5ee0e6</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#5ee0e6"/></svg><code>#5ee0e6</code></span></td><td class="num">12.86:1</td></tr>
+              <tr><th scope="row">The Nexus</th><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#0c1018"/></svg><code>#0c1018</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#171b22"/></svg><code>#171b22</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#9ae8d6"/></svg><code>#9ae8d6</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#9ae8d6"/></svg><code>#9ae8d6</code></span></td><td class="num">13.49:1</td></tr>
+              <tr><th scope="row">Nebula</th><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#000005"/></svg><code>#000005</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#000614"/></svg><code>#000614</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#3678fd"/></svg><code>#3678fd</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#6698fe"/></svg><code>#6698fe</code></span></td><td class="num">7.47:1</td></tr>
+              <tr><th scope="row">Margin (E-Books)</th><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#111318"/></svg><code>#111318</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#1a1d24"/></svg><code>#1a1d24</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#fe7920"/></svg><code>#fe7920</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#fca76a"/></svg><code>#fca76a</code></span></td><td class="num">9.62:1</td></tr>
+              <tr><th scope="row">Pluto</th><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#020204"/></svg><code>#020204</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#0c152b"/></svg><code>#0c152b</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#bdec89"/></svg><code>#bdec89</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#bdec89"/></svg><code>#bdec89</code></span></td><td class="num">15.32:1</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3 class="item-title">Status colors</h3>
+        <p>Green, amber and red mean the same thing in every product, whatever the theme. Always pair them with a word or an icon.</p>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Status colors for dark and light surfaces">
+          <table class="docs-table">
+            <caption>Status colors for dark and light surfaces</caption>
+            <thead><tr><th scope="col">Meaning</th><th scope="col">On dark</th><th scope="col">On light</th><th scope="col">Example</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Success</th><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#22c55e"/></svg><code>#22c55e</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#24753a"/></svg><code>#24753a</code></span></td><td>Sent, saved, installed</td></tr>
+              <tr><th scope="row">Warning</th><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#f59e0b"/></svg><code>#f59e0b</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#8a5300"/></svg><code>#8a5300</code></span></td><td>Check this before you continue</td></tr>
+              <tr><th scope="row">Error</th><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#ef4444"/></svg><code>#ef4444</code></span></td><td><span class="chip"><svg aria-hidden="true"><rect width="100%" height="100%" fill="#b42318"/></svg><code>#b42318</code></span></td><td>Failed, or cannot be undone</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <dl class="rules">
+          <div><dt>Keep status and accent apart</dt><dd>A mint or lime product accent is not a success message. Use the status green, plus words, when something has worked.</dd></div>
+          <div><dt>Reserve network colors</dt><dd>In ChainLens and Magic Money, Ethereum networks are #627eea, Solana is #9945ff and Cardano is blue. Use them to name a chain, never to decorate.</dd></div>
+          <div><dt>Tint grounds toward the product</dt><dd>Dark grounds may lean blue, violet or gray. Keep them close enough to black that the accent is the first color you notice.</dd></div>
+        </dl>
+      </section>
+
+      <section id="themes" aria-labelledby="themes-title">
+        <h2 class="section-title" id="themes-title">Themes</h2>
+        <p class="lead">Themes are the strongest thing our products share. A person picks two or three colors, and the product works out every other one.</p>
+        <dl class="rules">
+          <div><dt>Magic Money</dt><dd>Takes a background, an accent and a text color. Its themes also sync to ChainLens, which wears Moonlight by default.</dd></div>
+          <div><dt>Nebula</dt><dd>Takes a background, a surface and an accent, then passes them to Margin and Agent Office so an add-on looks at home.</dd></div>
+          <div><dt>The Nexus</dt><dd>Takes a background and an accent, then works out readable text for every surface.</dd></div>
+        </dl>
+        <div data-needs-js hidden>
+          <h3 class="item-title">Try the theme builder</h3>
+          <p>This uses the same steps as a custom theme in Magic Money. Change a color and watch the kit follow.</p>
+          <div class="builder">
+            <div class="builder__inputs">
+              <label class="show-in" for="theme-preset">Start from <select id="theme-preset">
+                <option value="#060b18 #00aaff #e8f4ff">Moonlight</option>
+                <option value="#18060a #ff3355 #ffe8ec">Crimson</option>
+                <option value="#0d0618 #a24dff #f2e8ff">Grape</option>
+                <option value="#f6f2ea #c9a227 #3a3325">White &amp; Gold</option>
+                <option value="#0c1e19 #30ffae #e8f4ff">Mint &amp; Money</option>
+                <option value="#000000 #0033b9 #ffffff">ManCave blue</option>
+                <option value="">Your own</option>
+              </select></label>
+              <label class="builder__color" for="theme-bg">Background <output for="theme-bg">#060b18</output><input id="theme-bg" type="color" value="#060b18"></label>
+              <label class="builder__color" for="theme-accent">Accent <output for="theme-accent">#00aaff</output><input id="theme-accent" type="color" value="#00aaff"></label>
+              <label class="builder__color" for="theme-text">Text <output for="theme-text">#e8f4ff</output><input id="theme-text" type="color" value="#e8f4ff"></label>
+              <p data-verdict role="status"></p>
+            </div>
+            <div class="stage skin" data-skin="magic-money" data-builder>
+              <div class="kit">
+                <p class="kit__title">Your theme</p>
+                <div class="kit__tabs"><button type="button" class="kit__tab" aria-pressed="true">Tokens</button><button type="button" class="kit__tab" aria-pressed="false">Activity</button></div>
+                <label class="kit__field"><span>Theme name</span><input id="builder-field" type="text" placeholder="Name this theme" autocomplete="off"></label>
+                <div class="kit__actions"><button type="button" class="kit-btn kit-btn--primary">Save theme</button><button type="button" class="kit-btn">Reset</button></div>
+              </div>
+            </div>
+          </div>
+          <ul class="derived" data-derived aria-label="Colors worked out from your choices"></ul>
+        </div>
+        <h3 class="item-title">How the rest is worked out</h3>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Theme steps, from the Magic Money theme code">
+          <table class="docs-table docs-table--wide">
+            <caption>Theme steps, from the Magic Money theme code</caption>
+            <thead><tr><th scope="col">Token</th><th scope="col">Dark theme</th><th scope="col">Light theme</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Raised ground</th><td>Background, 2.7 points lighter</td><td>Background, 5.3 points darker</td></tr>
+              <tr><th scope="row">Surface</th><td>Background, 8.7 points lighter</td><td>Background, 4 points lighter</td></tr>
+              <tr><th scope="row">Accent as text</th><td>Accent at 80% lightness</td><td>Accent at 30% lightness</td></tr>
+              <tr><th scope="row">Label on accent</th><td>Black or white, whichever has more contrast</td><td>The same</td></tr>
+              <tr><th scope="row">Secondary text</th><td>Text mixed 38% toward the background, then 18% toward the accent</td><td>The same</td></tr>
+              <tr><th scope="row">Border</th><td>Accent at 12% opacity</td><td>Accent at 30% opacity</td></tr>
+              <tr><th scope="row">Glass</th><td>75% surface over a 20px blur</td><td>Solid surface, no blur</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <dl class="rules">
+          <div><dt>Never hardcode the label on an accent</dt><dd>People will pick yellow, white and navy. Work out black or white from the accent each time.</dd></div>
+          <div><dt>Reset means the original</dt><dd>Changing a built-in theme saves only the change. Reset removes it and the shipped theme comes back exactly.</dd></div>
+          <div><dt>Status colors stay put</dt><dd>A theme never recolors success, warning, error or a network.</dd></div>
+          <div><dt>Art themes may lock their palette</dt><dd>Materials such as Liquid Glass or Walnut only work in their own colors, so the picker says so.</dd></div>
+        </dl>
+      </section>
+
+      <section id="type" aria-labelledby="type-title">
+        <h2 class="section-title" id="type-title">Typography</h2>
+        <p class="lead">The company speaks in the system typeface, set large and tight. Products choose their own voice, then follow the same roles.</p>
+        <div class="type-row"><p class="display">Display</p><p class="caption">36 to 72px, line height 1.06, weight 650, tracking -0.035em. One per page.</p></div>
+        <div class="type-row"><p class="section-title">Section title</p><p class="caption">28 to 48px, line height 1.15, weight 650, tracking -0.025em</p></div>
+        <div class="type-row"><p class="item-title">Item title</p><p class="caption">24px, line height 1.25, weight 600, tracking -0.015em</p></div>
+        <div class="type-row"><p class="lead">Lead text introduces a page or a section.</p><p class="caption">18 to 22px, line height 1.5, up to 56 characters a line</p></div>
+        <div class="type-row"><p>Body text carries the explanation. It is the size most people read.</p><p class="caption">16px, line height 1.6, up to 68 characters a line</p></div>
+        <div class="type-row"><p class="caption">Captions add detail and never hold anything essential.</p><p class="caption">14px, line height 1.5</p></div>
+        <h3 class="item-title">Product typefaces</h3>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Typefaces by product">
+          <table class="docs-table">
+            <caption>Typefaces by product</caption>
+            <thead><tr><th scope="col">Product</th><th scope="col">Typeface</th><th scope="col">Desktop control text</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">ChainLens</th><td>Space Grotesk for text, Syne for headings</td><td>12px, bold, spaced capitals</td></tr>
+              <tr><th scope="row">Magic Money</th><td>Space Grotesk for titles and buttons, Inter for text, JetBrains Mono for addresses</td><td>14px, 600</td></tr>
+              <tr><th scope="row">AfterGlow</th><td>Inter for text, DM Mono for values</td><td>Dense studio sizes</td></tr>
+              <tr><th scope="row">ChainLens Arcade</th><td>Segoe UI for text, Arial Black italic for titles</td><td>15px, 600 to 800</td></tr>
+              <tr><th scope="row">The Nexus</th><td>Segoe UI</td><td>12px, 600</td></tr>
+              <tr><th scope="row">Nebula</th><td>Segoe UI for text, Consolas for code</td><td>14px, 650</td></tr>
+              <tr><th scope="row">Margin</th><td>Inter, then Segoe UI</td><td>13px, 600</td></tr>
+              <tr><th scope="row">Pluto</th><td>Segoe UI Variable Text, then Segoe UI</td><td>13px, 550 to 600</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <dl class="rules">
+          <div><dt>Set sizes in rem</dt><dd>Text must grow when someone raises their browser or system text size.</dd></div>
+          <div><dt>Hold a floor of 12px</dt><dd>Use 14px or more for anything a person has to read to finish a task.</dd></div>
+          <div><dt>Use mono for values only</dt><dd>Addresses, hashes, commands and codes. Ordinary labels stay in the text face.</dd></div>
+          <div><dt>Line up changing numbers</dt><dd>Balances, prices, timers and counts use tabular figures so they do not jump.</dd></div>
+        </dl>
+      </section>
+
+      <section id="layout" aria-labelledby="layout-title">
+        <h2 class="section-title" id="layout-title">Layout</h2>
+        <p class="lead">Six arrangements cover every screen we ship. Pick the one that matches the task before drawing anything new.</p>
+        <div class="layouts">
+          <figure><svg viewBox="0 0 160 100" aria-hidden="true"><rect class="l-soft" width="160" height="10"/><rect class="l-main" x="30" y="20" width="46" height="26"/><rect class="l-side" x="82" y="20" width="48" height="26"/><rect class="l-soft" x="30" y="54" width="46" height="34"/><rect class="l-soft" x="84" y="54" width="46" height="34"/></svg><figcaption><h4>Page</h4><p>ManCave Productions. One centered column up to 1280px, on a twelve-column grid. Text stays under 68 characters a line.</p></figcaption></figure>
+          <figure><svg viewBox="0 0 160 100" aria-hidden="true"><rect class="l-side" width="32" height="100"/><rect class="l-main" x="42" y="10" width="108" height="34"/><rect class="l-soft" x="42" y="52" width="32" height="38"/><rect class="l-soft" x="80" y="52" width="32" height="38"/><rect class="l-soft" x="118" y="52" width="32" height="38"/></svg><figcaption><h4>Menu and content</h4><p>ChainLens and The Nexus. A left menu for places, and one scrolling area for the thing you came for. The menu folds away on phones.</p></figcaption></figure>
+          <figure><svg viewBox="0 0 160 100" aria-hidden="true"><rect class="l-soft" width="160" height="10"/><rect class="l-side" y="12" width="28" height="88"/><rect class="l-main" x="30" y="12" width="84" height="88"/><rect class="l-side" x="116" y="12" width="44" height="88"/></svg><figcaption><h4>Workspace</h4><p>Nebula and AfterGlow. Navigation, work and details in three panes. The middle pane is the last to give up space.</p></figcaption></figure>
+          <figure><svg viewBox="0 0 160 100" aria-hidden="true"><rect class="l-side" width="160" height="12"/><rect class="l-main" x="34" y="20" width="92" height="80"/></svg><figcaption><h4>Document</h4><p>Margin. A header about 52px tall, then the file. Tools open beside the document and close completely.</p></figcaption></figure>
+          <figure><svg viewBox="0 0 160 100" aria-hidden="true"><rect class="l-main" width="160" height="100"/><rect class="l-soft" x="6" y="6" width="30" height="9" rx="3"/><rect class="l-soft" x="44" y="6" width="72" height="9" rx="3"/><rect class="l-soft" x="124" y="6" width="30" height="9" rx="3"/></svg><figcaption><h4>Floating controls</h4><p>Pluto. Content owns the whole window, and islands appear over it on request.</p></figcaption></figure>
+          <figure><svg viewBox="0 0 160 100" aria-hidden="true"><rect class="l-soft" x="52" y="4" width="56" height="92" rx="6"/><rect class="l-side" x="58" y="12" width="44" height="10"/><rect class="l-main" x="58" y="28" width="44" height="42"/><rect class="l-side" x="58" y="76" width="44" height="12" rx="3"/></svg><figcaption><h4>Compact</h4><p>The Magic Money extension and every phone layout. One column, one task and one main action within reach.</p></figcaption></figure>
+        </div>
+        <p class="caption">Blue shows where the main content goes.</p>
+        <h3 class="item-title">Spacing</h3>
+        <p>Ten steps. Use 8 and 12 inside a control, 16 and 24 inside a group, 32 and 48 between groups, and 64 or more between sections.</p>
+        <ul class="space-scale"><li><svg width="4" height="4" aria-hidden="true"><rect width="4" height="4"/></svg>4</li><li><svg width="8" height="8" aria-hidden="true"><rect width="8" height="8"/></svg>8</li><li><svg width="12" height="12" aria-hidden="true"><rect width="12" height="12"/></svg>12</li><li><svg width="16" height="16" aria-hidden="true"><rect width="16" height="16"/></svg>16</li><li><svg width="24" height="24" aria-hidden="true"><rect width="24" height="24"/></svg>24</li><li><svg width="32" height="32" aria-hidden="true"><rect width="32" height="32"/></svg>32</li><li><svg width="48" height="48" aria-hidden="true"><rect width="48" height="48"/></svg>48</li><li><svg width="64" height="64" aria-hidden="true"><rect width="64" height="64"/></svg>64</li><li><svg width="96" height="96" aria-hidden="true"><rect width="96" height="96"/></svg>96</li><li><svg width="128" height="128" aria-hidden="true"><rect width="128" height="128"/></svg>128</li></ul>
+        <h3 class="item-title">Window sizes</h3>
+        <p>Respond to the width of the window, not the kind of device. A Nebula panel can be as narrow as a phone.</p>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Breakpoints on the company site">
+          <table class="docs-table">
+            <caption>Breakpoints on the company site</caption>
+            <thead><tr><th scope="col">Width</th><th scope="col">Side gutter</th><th scope="col">What changes</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Under 480px</th><td>16px</td><td>One column. Media follows its text.</td></tr>
+              <tr><th scope="row">480 to 767px</th><td>24px</td><td>One column with more room.</td></tr>
+              <tr><th scope="row">768 to 1023px</th><td>32px</td><td>Two columns for products and features.</td></tr>
+              <tr><th scope="row">1024 to 1439px</th><td>48px</td><td>Twelve columns. Navigation joins the header row.</td></tr>
+              <tr><th scope="row">1440px and up</th><td>64px or more</td><td>Content stops growing at 1280px.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <dl class="rules">
+          <div><dt>Move things, don't remove them</dt><dd>A smaller window may show less at once. It must still reach every feature.</dd></div>
+          <div><dt>Protect the main pane</dt><dd>When space runs out, close the details pane first, then the menu. The content goes last.</dd></div>
+          <div><dt>Remember what people resized</dt><dd>Restore panel sizes next time, and fit them to a smaller window without overwriting the choice.</dd></div>
+          <div><dt>Keep scrolling in one direction</dt><dd>A page scrolls down. Wide tables and code scroll sideways inside their own frame.</dd></div>
+        </dl>
+      </section>
+
+      <section id="shape" aria-labelledby="shape-title">
+        <h2 class="section-title" id="shape-title">Shape and depth</h2>
+        <p class="lead">Corners are part of each product's character. The rule is that they grow with the size of the thing.</p>
+        <div class="shapes">
+          <div><div class="shape shape--4"></div><h4>4px</h4><p class="caption">Company panels, tags</p></div>
+          <div><div class="shape shape--8"></div><h4>6 to 8px</h4><p class="caption">Buttons and fields in dense apps</p></div>
+          <div><div class="shape shape--12"></div><h4>10 to 14px</h4><p class="caption">Roomier controls, dialogs</p></div>
+          <div><div class="shape shape--16"></div><h4>16 to 24px</h4><p class="caption">Cards and floating panels</p></div>
+          <div><div class="shape shape--40"></div><h4>32 to 56px</h4><p class="caption">ChainLens large panels only</p></div>
+        </div>
+        <dl class="rules">
+          <div><dt>Nest corners</dt><dd>An inner corner is smaller than the one around it. Pluto puts 9px buttons inside a 13px island.</dd></div>
+          <div><dt>Draw depth with surfaces first</dt><dd>Go from ground to surface to raised, each a step lighter on dark. Add a 1px border where two surfaces meet.</dd></div>
+          <div><dt>Save shadows for things that float</dt><dd>Menus, dialogs and islands cast one. Cards sitting on the page do not need it.</dd></div>
+          <div><dt>Use glass over content</dt><dd>Blur belongs on layers that sit above something moving or colorful, such as Pluto islands. Tint it enough for text to pass contrast without the blur.</dd></div>
+          <div><dt>Have a solid version</dt><dd>Light themes and devices without blur get an opaque surface.</dd></div>
+        </dl>
+      </section>
+
+      <section id="motion" aria-labelledby="motion-title">
+        <h2 class="section-title" id="motion-title">Motion</h2>
+        <p class="lead">Motion answers something a person did. It is quick, it explains where a thing came from, and then it stops.</p>
+        <div data-needs-js hidden>
+          <button type="button" class="btn btn--secondary" data-play-motion>Play the three timings</button>
+          <div class="motion">
+            <div class="motion__row"><p>140ms, ease. Hover and selection.</p><div class="motion__track"><div class="motion__dot"></div></div></div>
+            <div class="motion__row"><p>180ms, standard curve. Buttons, switches and cards.</p><div class="motion__track"><div class="motion__dot"></div></div></div>
+            <div class="motion__row"><p>280ms, settling curve. Panels and islands arriving.</p><div class="motion__track"><div class="motion__dot"></div></div></div>
+          </div>
+        </div>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Timing tokens">
+          <table class="docs-table">
+            <caption>Timing tokens</caption>
+            <thead><tr><th scope="col">Use</th><th scope="col">Duration</th><th scope="col">Curve</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Hover, selection</th><td>140ms</td><td><code>ease</code></td></tr>
+              <tr><th scope="row">Buttons, switches, cards</th><td>180ms</td><td><code>cubic-bezier(.4, 0, .2, 1)</code></td></tr>
+              <tr><th scope="row">Panels, sheets, islands</th><td>240 to 280ms</td><td><code>cubic-bezier(.2, .8, .2, 1)</code></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <dl class="rules">
+          <div><dt>Travel a short way</dt><dd>A few pixels is enough to show direction. Pluto islands drop 8px.</dd></div>
+          <div><dt>Never make people wait</dt><dd>Focus and typing work at once, even while a panel is still arriving.</dd></div>
+          <div><dt>Respect reduced motion</dt><dd>Turn off movement when the system asks. Keep the color change, so the state is still visible.</dd></div>
+          <div><dt>Leave the show to the Arcade</dt><dd>Looping artwork and big entrances belong in games.</dd></div>
+        </dl>
+      </section>
+
+      <section id="components" aria-labelledby="components-title">
+        <h2 class="section-title" id="components-title">Components</h2>
+        <p class="lead">Every product has these parts. They may look different, but they behave the same way.</p>
+        <label class="show-in" for="show-in" data-needs-js hidden>Show in <select id="show-in"><option value="mancave">ManCave Productions</option><option value="chainlens">ChainLens</option><option value="magic-money">Magic Money</option><option value="afterglow">AfterGlow</option><option value="arcade">ChainLens Arcade</option><option value="nexus">The Nexus</option><option value="nebula">Nebula</option><option value="margin">Margin</option><option value="pluto">Pluto</option></select></label>
+        <div class="stage skin" data-skin="mancave" data-follows-skin>
+          <div class="states">
+            <div><button type="button" class="kit-btn kit-btn--primary">Save</button><p>Main action</p></div>
+            <div><button type="button" class="kit-btn">Cancel</button><p>Other action</p></div>
+            <div><button type="button" class="kit-btn kit-btn--primary is-focus">Save</button><p>Keyboard focus</p></div>
+            <div><button type="button" class="kit-btn kit-btn--primary" disabled>Save</button><p>Unavailable</p></div>
+            <div><button type="button" class="kit-btn kit-btn--danger">Delete</button><p>Destructive</p></div>
+          </div>
+        </div>
+        <dl class="rules">
+          <div><dt>Button</dt><dd>One main action in each group, filled with the accent. Others are outlined or neutral. Name the result: Save theme, not OK. Destructive actions are red and sit apart from the safe choice.</dd></div>
+          <div><dt>Text field</dt><dd>A visible label above, a placeholder only as a hint, and errors below in words. Keep what the person typed when something fails.</dd></div>
+          <div><dt>Tabs and menus</dt><dd>Show the selected item with the accent and one more signal, such as a filled background or a 3px rule. Arrow keys move between tabs.</dd></div>
+          <div><dt>Switch</dt><dd>For settings that take effect at once. If there is a Save button, use a checkbox.</dd></div>
+          <div><dt>Card</dt><dd>A surface, a 1px border and one destination. The whole card may be clickable, with a clear name for screen readers.</dd></div>
+          <div><dt>Dialog</dt><dd>For decisions that must be made now. Focus moves in, Escape closes it, and focus goes back to where it came from. Anything else can be a panel.</dd></div>
+          <div><dt>Approval</dt><dd>For payments, signatures, file changes and commands. State what will happen, where and at what cost. Never preselect approve.</dd></div>
+          <div><dt>Message</dt><dd>A short toast confirms something that worked. An error stays until it is dealt with, and says how to fix it.</dd></div>
+          <div><dt>Loading</dt><dd>Keep the layout still and show real progress when it is known. Say what is loading if it takes more than a moment.</dd></div>
+          <div><dt>Empty screen</dt><dd>Say what will appear here and offer the first step.</dd></div>
+        </dl>
+      </section>
+
+      <section id="logos" aria-labelledby="logos-title">
+        <h2 class="section-title" id="logos-title">Logos and icons</h2>
+        <p class="lead">Every logo is original artwork. Our job is to give it the right background and leave it alone.</p>
+        <div class="logo-grid">
+          <figure><div class="logo-panel logo-panel--company"><img src="../../assets/mancave-trimmed-transparent.png" width="689" height="869" alt="ManCave Productions logo" loading="lazy" decoding="async"></div><figcaption><b>ManCave Productions</b><br>White or mist. On dark, place it on a white tile.</figcaption></figure>
+          <figure><div class="logo-panel logo-panel--chainlens-light"><img src="../../assets/logos/chainlens-wordmark.png" width="600" height="300" alt="ChainLens logo" loading="lazy" decoding="async"></div><figcaption><b>ChainLens</b><br>Black lettering on white or pale. Use the white version on dark.</figcaption></figure>
+          <figure><div class="logo-panel logo-panel--magic-money"><img src="../../assets/logos/magic-money-icon.svg" width="1000" height="1000" alt="Magic Money logo" loading="lazy" decoding="async"></div><figcaption><b>Magic Money</b><br>The icon works on dark. The full logo has white lettering and needs dark.</figcaption></figure>
+          <figure><div class="logo-panel logo-panel--afterglow"><img src="../../assets/logos/afterglow.png" width="3850" height="830" alt="AfterGlow logo" loading="lazy" decoding="async"></div><figcaption><b>AfterGlow</b><br>Pale violet or white. Never black.</figcaption></figure>
+          <figure><div class="logo-panel logo-panel--arcade"><img src="../../assets/logos/arcade/duo.png" width="763" height="900" alt="DUO logo" loading="lazy" decoding="async"></div><figcaption><b>ChainLens Arcade, DUO</b><br>Dark for DUO, Pool, Swarm and Clash. Pale for Poker and World.</figcaption></figure>
+          <figure><div class="logo-panel logo-panel--nexus"><img src="../../assets/logos/the-nexus.png" width="512" height="512" alt="The Nexus logo" loading="lazy" decoding="async"></div><figcaption><b>The Nexus</b><br>Dark, so the outer glow can fade out.</figcaption></figure>
+          <figure><div class="logo-panel logo-panel--nebula"><img src="../../assets/logos/nebula-wordmark.png" width="414" height="112" alt="Nebula logo" loading="lazy" decoding="async"></div><figcaption><b>Nebula</b><br>Dark, with nothing busy behind it.</figcaption></figure>
+          <figure><div class="logo-panel logo-panel--margin"><img src="../../assets/logos/margin/markdown-dark.png" width="128" height="128" alt="" loading="lazy" decoding="async"><img src="../../assets/logos/margin/pdf-dark.png" width="128" height="128" alt="" loading="lazy" decoding="async"><img src="../../assets/logos/margin/photoshoot-dark.png" width="128" height="128" alt="" loading="lazy" decoding="async"><img src="../../assets/logos/margin/e-books-dark.png" width="128" height="128" alt="" loading="lazy" decoding="async"><img src="../../assets/logos/margin/videoshoot-dark.png" width="128" height="128" alt="" loading="lazy" decoding="async"><img src="../../assets/logos/margin/word-dark.png" width="128" height="128" alt="" loading="lazy" decoding="async"></div><figcaption><b>Margin</b><br>White M on dark, black M on light. The label color names the app.</figcaption></figure>
+          <figure><div class="logo-panel logo-panel--pluto"><img src="../../assets/logos/pluto.webp" width="996" height="1000" alt="Pluto logo" loading="lazy" decoding="async"></div><figcaption><b>Pluto</b><br>Dark or light. The planet has its own edge.</figcaption></figure>
+        </div>
+        <dl class="rules">
+          <div><dt>Leave clear space</dt><dd>Keep half the width of the mark free on every side. A quarter is enough inside a header.</dd></div>
+          <div><dt>Don't change the artwork</dt><dd>No stretching, redrawing, cropping, new colors or added effects. The company site brightens its small header mark on black, and that is the only exception for the ManCave logo.</dd></div>
+          <div><dt>Keep the ManCave mark legible</dt><dd>At least 36px tall on phones and 44px on desktop, with the company name beside it.</dd></div>
+          <div><dt>Put the company first when it is speaking</dt><dd>On company pages the ManCave mark leads and the products are equal. Inside a product, that product leads.</dd></div>
+          <div><dt>Use line icons</dt><dd>Even strokes, round ends and one color taken from the text beside them. Pluto draws at 16px with a 1.6px stroke. Label any icon whose meaning isn't obvious.</dd></div>
+        </dl>
+        <div class="pairs">
+          <figure class="pair"><div class="pair__demo pair__demo--tile"><span><img src="../../assets/mancave-trimmed-transparent.png" width="689" height="869" alt="" loading="lazy" decoding="async"></span></div><figcaption><b>Do</b>Set the ManCave mark on a white tile when the page is dark.</figcaption></figure>
+          <figure class="pair"><div class="pair__demo pair__demo--tile"><img src="../../assets/mancave-trimmed-transparent.png" width="689" height="869" alt="" loading="lazy" decoding="async"></div><figcaption><b>Don't</b>Place the original blue straight on black. It fades into the background.</figcaption></figure>
+        </div>
+      </section>
+
+      <section id="accessibility" aria-labelledby="accessibility-title">
+        <h2 class="section-title" id="accessibility-title">Accessibility</h2>
+        <p class="lead">These are requirements for new work. Where an existing screen falls short, bring it up to this level the next time you change it.</p>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Minimum requirements">
+          <table class="docs-table">
+            <caption>Minimum requirements</caption>
+            <thead><tr><th scope="col">What</th><th scope="col">Requirement</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Body text and labels</th><td>4.5:1 contrast with the surface behind them</td></tr>
+              <tr><th scope="row">Large text, from 24px, or 18.66px bold</th><td>3:1 contrast</td></tr>
+              <tr><th scope="row">Control outlines, icons and focus rings</th><td>3:1 contrast with what is next to them</td></tr>
+              <tr><th scope="row">Touch targets and websites</th><td>44 by 44px</td></tr>
+              <tr><th scope="row">Dense desktop controls</th><td>32px tall, and never under 24 by 24px</td></tr>
+              <tr><th scope="row">Focus ring</th><td>At least 2px, in the accent text color, never removed</td></tr>
+              <tr><th scope="row">Text size</th><td>Works at 200% zoom with nothing lost</td></tr>
+              <tr><th scope="row">Narrow windows</th><td>Works at 320px wide without sideways scrolling</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3 class="item-title">Company contrast</h3>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Contrast between company colors">
+          <table class="docs-table">
+            <caption>Contrast between company colors</caption>
+            <thead><tr><th scope="col">Pair</th><th scope="col">Dark</th><th scope="col">Light</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Ink on paper</th><td class="num">19.26:1</td><td class="num">16.02:1</td></tr>
+              <tr><th scope="row">Muted on paper</th><td class="num">10.70:1</td><td class="num">6.42:1</td></tr>
+              <tr><th scope="row">Muted on mist</th><td class="num">9.54:1</td><td class="num">5.98:1</td></tr>
+              <tr><th scope="row">Blue on paper</th><td class="num">9.64:1</td><td class="num">9.65:1</td></tr>
+              <tr><th scope="row">Label on main button</th><td class="num">9.64:1</td><td class="num">9.65:1</td></tr>
+              <tr><th scope="row">Edge on paper</th><td class="num">5.46:1</td><td class="num">3.65:1</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <dl class="rules">
+          <div><dt>Never rely on color alone</dt><dd>Selected, failed and connected each need a word, an icon or a shape as well.</dd></div>
+          <div><dt>Make the keyboard enough</dt><dd>Everything a mouse can do, Tab, arrows, Enter and Escape can do. Anything that opens on hover also opens on focus.</dd></div>
+          <div><dt>Name every control</dt><dd>An icon button needs an accessible name that matches its tooltip.</dd></div>
+          <div><dt>Let system settings win</dt><dd>Honor reduced motion, high contrast and larger text.</dd></div>
+        </dl>
+      </section>
+
+      <section id="writing" aria-labelledby="writing-title">
+        <h2 class="section-title" id="writing-title">Writing</h2>
+        <p class="lead">Say what it does, in the words a person would use. Plain, exact and friendly.</p>
+        <div class="table-wrap" tabindex="0" role="region" aria-label="Wording examples">
+          <table class="docs-table docs-table--wide">
+            <caption>Wording examples</caption>
+            <thead><tr><th scope="col">Instead of</th><th scope="col">Write</th><th scope="col">Why</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Submit</th><td>Save theme</td><td>The button names the result.</td></tr>
+              <tr><th scope="row">Error: operation failed</th><td>The download stopped. Check your connection and try again.</td><td>It says what happened and what to do.</td></tr>
+              <tr><th scope="row">The most secure wallet</th><td>You hold your recovery phrase. The app keeps it encrypted.</td><td>A fact a person can use, not a claim.</td></tr>
+              <tr><th scope="row">Works offline</th><td>Chat runs on your PC. Web browsing and outside agents need a connection.</td><td>It includes the limits.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <dl class="rules">
+          <div><dt>Use sentence case</dt><dd>Capitals for names and the first word only. ChainLens menu labels and Arcade titles keep their own style.</dd></div>
+          <div><dt>Write names exactly</dt><dd>ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula, Margin and Pluto. "Magic Money Wallet" and "Gemma Nebula" are the full product names.</dd></div>
+          <div><dt>State limits beside the promise</dt><dd>If a feature is Windows only, or varies by network, say so in the same place.</dd></div>
+          <div><dt>Avoid superlatives</dt><dd>No best, first, number one or most secure. Call something free only when that is confirmed for that product.</dd></div>
+          <div><dt>Be careful with money</dt><dd>No advice, no promised returns and no guarantee of safety.</dd></div>
+        </dl>
+      </section>
+
+      <section id="products" aria-labelledby="products-title">
+        <h2 class="section-title" id="products-title">Products</h2>
+        <p class="lead">What makes each product itself, and what to protect when you work on it.</p>
+        <article class="product-ref">
+          <div class="logo-panel logo-panel--chainlens-light"><img src="../../assets/logos/chainlens-wordmark.png" width="600" height="300" alt="" loading="lazy" decoding="async"></div>
+          <div>
+            <h3 class="item-title">ChainLens</h3>
+            <p>A wide, calm search page on deep navy. Oversized corners and extra-wide Syne headings give it its voice.</p>
+            <ul><li>Search leads. The search field is the largest control on its page.</li><li>A tall left menu holds every section, with an outline icon beside each name.</li><li>Network colors identify a chain and nothing else.</li><li>Short menu and button labels are set in spaced capitals. That treatment belongs to ChainLens and stays there.</li></ul>
+            <div class="strip" aria-hidden="true"><svg><rect width="100%" height="100%" fill="#060b18"/></svg><svg><rect width="100%" height="100%" fill="#091023"/></svg><svg><rect width="100%" height="100%" fill="#11b0ff"/></svg><svg><rect width="100%" height="100%" fill="#65ccff"/></svg><svg><rect width="100%" height="100%" fill="#e8f4ff"/></svg></div>
+            <p class="caption">Ground #060b18, surface #091023, accent #11b0ff, accent text #65ccff, text #e8f4ff</p>
+          </div>
+        </article>
+        <article class="product-ref">
+          <div class="logo-panel logo-panel--magic-money"><img src="../../assets/logos/magic-money-icon.svg" width="1000" height="1000" alt="" loading="lazy" decoding="async"></div>
+          <div>
+            <h3 class="item-title">Magic Money</h3>
+            <p>Night-blue glass around one bright blue action. The same kit runs on desktop, in Chrome, on Android and on iOS.</p>
+            <ul><li>Money, network and address are always readable before the button that acts on them.</li><li>JetBrains Mono is for addresses, hashes and recovery words.</li><li>Cards are translucent over dark themes and solid over light ones.</li><li>Moonlight is the default theme, shared with ChainLens.</li></ul>
+            <div class="strip" aria-hidden="true"><svg><rect width="100%" height="100%" fill="#060b18"/></svg><svg><rect width="100%" height="100%" fill="#111c35"/></svg><svg><rect width="100%" height="100%" fill="#00aaff"/></svg><svg><rect width="100%" height="100%" fill="#7dd3fc"/></svg><svg><rect width="100%" height="100%" fill="#e8f4ff"/></svg></div>
+            <p class="caption">Ground #060b18, surface #111c35, accent #00aaff, accent text #7dd3fc, text #e8f4ff</p>
+          </div>
+        </article>
+        <article class="product-ref">
+          <div class="logo-panel logo-panel--afterglow"><img src="../../assets/logos/afterglow.png" width="3850" height="830" alt="" loading="lazy" decoding="async"></div>
+          <div>
+            <h3 class="item-title">AfterGlow</h3>
+            <p>A neutral gray studio, so the only strong color on screen is the artwork. Violet marks the active tool and the main action.</p>
+            <ul><li>The canvas takes the center, layers sit on the left and settings on the right.</li><li>Grays stay neutral so they do not tint how artwork looks.</li><li>The logo needs a pale or white field. Its black edge disappears on black.</li></ul>
+            <div class="strip" aria-hidden="true"><svg><rect width="100%" height="100%" fill="#111114"/></svg><svg><rect width="100%" height="100%" fill="#19191d"/></svg><svg><rect width="100%" height="100%" fill="#8b5cf6"/></svg><svg><rect width="100%" height="100%" fill="#a782ff"/></svg><svg><rect width="100%" height="100%" fill="#f4f3f6"/></svg></div>
+            <p class="caption">Ground #111114, surface #19191d, accent #8b5cf6, accent text #a782ff, text #f4f3f6</p>
+          </div>
+        </article>
+        <article class="product-ref">
+          <div class="logo-panel logo-panel--arcade"><img src="../../assets/logos/arcade/duo.png" width="763" height="900" alt="" loading="lazy" decoding="async"></div>
+          <div>
+            <h3 class="item-title">ChainLens Arcade</h3>
+            <p>The loudest member of the family. Cyan and pink light, slanted titles and moving artwork.</p>
+            <ul><li>The pair of accents, cyan #5ee0e6 and pink #ff9fdc, is the one approved two-color action.</li><li>Each game keeps its own logo and accent inside the shared card.</li><li>Controls are at least 44px tall, because many players are on phones.</li><li>There is no ChainLens Arcade logo. Set the name as text.</li></ul>
+            <div class="strip" aria-hidden="true"><svg><rect width="100%" height="100%" fill="#04050c"/></svg><svg><rect width="100%" height="100%" fill="#0b0f1f"/></svg><svg><rect width="100%" height="100%" fill="#5ee0e6"/></svg><svg><rect width="100%" height="100%" fill="#5ee0e6"/></svg><svg><rect width="100%" height="100%" fill="#f1f5f9"/></svg></div>
+            <p class="caption">Ground #04050c, surface #0b0f1f, accent #5ee0e6, accent text #5ee0e6, text #f1f5f9</p>
+          </div>
+        </article>
+        <article class="product-ref">
+          <div class="logo-panel logo-panel--nexus"><img src="../../assets/logos/the-nexus.png" width="512" height="512" alt="" loading="lazy" decoding="async"></div>
+          <div>
+            <h3 class="item-title">The Nexus</h3>
+            <p>A game library where the covers do the talking. Soft mint on blue-gray, with quiet chrome.</p>
+            <ul><li>Covers use a 3:4 frame and lead every view.</li><li>A 236px left menu holds views and stores.</li><li>Everything works from a controller, so the focus ring is always clear.</li><li>Text color is worked out from the background the person picks.</li></ul>
+            <div class="strip" aria-hidden="true"><svg><rect width="100%" height="100%" fill="#0c1018"/></svg><svg><rect width="100%" height="100%" fill="#171b22"/></svg><svg><rect width="100%" height="100%" fill="#9ae8d6"/></svg><svg><rect width="100%" height="100%" fill="#9ae8d6"/></svg><svg><rect width="100%" height="100%" fill="#ffffff"/></svg></div>
+            <p class="caption">Ground #0c1018, surface #171b22, accent #9ae8d6, accent text #9ae8d6, text #ffffff</p>
+          </div>
+        </article>
+        <article class="product-ref">
+          <div class="logo-panel logo-panel--nebula"><img src="../../assets/logos/nebula-wordmark.png" width="414" height="112" alt="" loading="lazy" decoding="async"></div>
+          <div>
+            <h3 class="item-title">Nebula</h3>
+            <p>A dense desktop workspace on near-black. Cobalt marks what is selected and what will run next.</p>
+            <ul><li>Chat stays in the middle. Panels dock around it and can be resized.</li><li>Anything that changes files or runs commands shows what it will do first.</li><li>Its background, surface and accent are passed on to Margin and Agent Office.</li></ul>
+            <div class="strip" aria-hidden="true"><svg><rect width="100%" height="100%" fill="#000005"/></svg><svg><rect width="100%" height="100%" fill="#000614"/></svg><svg><rect width="100%" height="100%" fill="#3678fd"/></svg><svg><rect width="100%" height="100%" fill="#6698fe"/></svg><svg><rect width="100%" height="100%" fill="#eef2ff"/></svg></div>
+            <p class="caption">Ground #000005, surface #000614, accent #3678fd, accent text #6698fe, text #eef2ff</p>
+          </div>
+        </article>
+        <article class="product-ref">
+          <div class="logo-panel logo-panel--margin"><img src="../../assets/logos/margin/markdown-dark.png" width="128" height="128" alt="" loading="lazy" decoding="async"><img src="../../assets/logos/margin/pdf-dark.png" width="128" height="128" alt="" loading="lazy" decoding="async"><img src="../../assets/logos/margin/photoshoot-dark.png" width="128" height="128" alt="" loading="lazy" decoding="async"><img src="../../assets/logos/margin/e-books-dark.png" width="128" height="128" alt="" loading="lazy" decoding="async"><img src="../../assets/logos/margin/videoshoot-dark.png" width="128" height="128" alt="" loading="lazy" decoding="async"><img src="../../assets/logos/margin/word-dark.png" width="128" height="128" alt="" loading="lazy" decoding="async"></div>
+          <div>
+            <h3 class="item-title">Margin</h3>
+            <p>Six apps with one header, one button and one mark. Only the accent changes. The sample above shows E-Books.</p>
+            <ul><li>The document fills the window, under a slim header with the mark, file name and actions.</li><li>E-Books is orange #fe7920, Photoshoot purple #5e18ea, Videoshoot green #15c877 and Word blue #1362ff.</li><li>Surfaces come from the Nebula theme. The app accent stays fixed.</li></ul>
+            <div class="strip" aria-hidden="true"><svg><rect width="100%" height="100%" fill="#111318"/></svg><svg><rect width="100%" height="100%" fill="#1a1d24"/></svg><svg><rect width="100%" height="100%" fill="#fe7920"/></svg><svg><rect width="100%" height="100%" fill="#fca76a"/></svg><svg><rect width="100%" height="100%" fill="#eef1f5"/></svg></div>
+            <p class="caption">Ground #111318, surface #1a1d24, accent #fe7920, accent text #fca76a, text #eef1f5</p>
+          </div>
+        </article>
+        <article class="product-ref">
+          <div class="logo-panel logo-panel--pluto"><img src="../../assets/logos/pluto.webp" width="996" height="1000" alt="" loading="lazy" decoding="async"></div>
+          <div>
+            <h3 class="item-title">Pluto</h3>
+            <p>A browser with no toolbar. Small islands of glass drop in over the page and leave again.</p>
+            <ul><li>Islands are 40px tall and sit 10px from the window edge.</li><li>Glass is tinted dark so labels stay readable over any website.</li><li>Lime marks what is active. On a lime button the label is navy #14203a.</li><li>Nothing moves the page. Controls float above it.</li></ul>
+            <div class="strip" aria-hidden="true"><svg><rect width="100%" height="100%" fill="#020204"/></svg><svg><rect width="100%" height="100%" fill="#0c152b"/></svg><svg><rect width="100%" height="100%" fill="#bdec89"/></svg><svg><rect width="100%" height="100%" fill="#bdec89"/></svg><svg><rect width="100%" height="100%" fill="#f1f4ff"/></svg></div>
+            <p class="caption">Ground #020204, surface #0c152b, accent #bdec89, accent text #bdec89, text #f1f4ff</p>
+          </div>
+        </article>
+      </section>
+
+      <section id="tokens" aria-labelledby="tokens-title">
+        <h2 class="section-title" id="tokens-title">Company tokens</h2>
+        <p class="lead">Use these on company pages. Names describe a job, so a component asks for <code>--action</code>, never for a hex value.</p>
+        <div class="code">
+          <div class="code__bar"><p role="status" data-copy-status></p><button type="button" class="btn btn--secondary" data-copy data-needs-js hidden>Copy tokens</button></div>
+          <pre tabindex="0" aria-label="Company CSS tokens"><code id="token-source">/* ManCave Productions, company layer */
+:root {
+  color-scheme: dark;
+  --blue: #8eaeff;        /* company blue, lifted for dark */
+  --paper: #000000;
+  --mist: #121212;
+  --ink: #f5f5f5;
+  --muted: #b9b9b9;
+  --rule: #383838;        /* decoration only */
+  --edge: #828282;        /* control outlines */
+  --action: var(--blue);
+  --action-hover: #b5caff;
+  --action-ink: #000000;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --blue: #0033b9;        /* company blue, as in the logo */
+  --paper: #ffffff;
+  --mist: #f5f7fa;
+  --ink: #182230;
+  --muted: #526071;
+  --rule: #dfe5ed;
+  --edge: #7a8799;
+  --action-hover: #00298f;
+  --action-ink: #ffffff;
+}</code></pre>
+        </div>
+        <dl class="rules">
+          <div><dt>Products keep their own tokens</dt><dd>Each app already has names for ground, surface, text, line and accent. Match the role, not the variable name.</dd></div>
+          <div><dt>Add a role before adding a color</dt><dd>If a new value has no job that can be named, it probably isn't needed.</dd></div>
+        </dl>
+      </section>
+
+      <section id="checklist" aria-labelledby="checklist-title">
+        <h2 class="section-title" id="checklist-title">Release checklist</h2>
+        <p class="lead">Run through this before a new screen ships. Ticks here are not saved.</p>
+        <ul class="checks">
+          <li><label for="check-0"><input type="checkbox" id="check-0"><span>There is one main action, and its label says what happens.</span></label></li>
+          <li><label for="check-1"><input type="checkbox" id="check-1"><span>Accent, status and network colors each keep to their own job.</span></label></li>
+          <li><label for="check-2"><input type="checkbox" id="check-2"><span>Text and controls meet the contrast minimums in every theme the product offers.</span></label></li>
+          <li><label for="check-3"><input type="checkbox" id="check-3"><span>A custom theme with a very light or very dark accent is still readable.</span></label></li>
+          <li><label for="check-4"><input type="checkbox" id="check-4"><span>Every control works by keyboard, with a visible focus ring.</span></label></li>
+          <li><label for="check-5"><input type="checkbox" id="check-5"><span>It works at 320px wide, at 200% zoom and with reduced motion.</span></label></li>
+          <li><label for="check-6"><input type="checkbox" id="check-6"><span>Loading, empty, error and success states are designed.</span></label></li>
+          <li><label for="check-7"><input type="checkbox" id="check-7"><span>Anything costly or permanent is shown clearly before it happens.</span></label></li>
+          <li><label for="check-8"><input type="checkbox" id="check-8"><span>Logos are original files on the right background.</span></label></li>
+          <li><label for="check-9"><input type="checkbox" id="check-9"><span>Limits and platforms are stated next to the feature.</span></label></li>
+        </ul>
+      </section>
+
+      <section id="sources" aria-labelledby="sources-title">
+        <h2 class="section-title" id="sources-title">References</h2>
+        <p class="lead">These public design systems helped shape how this guide is organized. The values and rules here are our own unless a line says otherwise.</p>
+        <dl class="rules">
+          <div><dt><a href="https://fluent2.microsoft.design/color">Fluent 2, color</a></dt><dd>Separating neutral, shared and brand color, and naming tokens by their purpose.</dd></div>
+          <div><dt><a href="https://developer.apple.com/design/human-interface-guidelines/layout">Apple Human Interface Guidelines, layout</a></dt><dd>Hierarchy, adapting to the window and keeping features the same at every size.</dd></div>
+          <div><dt><a href="https://m3.material.io/foundations/layout/canonical-examples/overview">Material 3, canonical layouts</a></dt><dd>Naming a small set of proven arrangements and choosing from them.</dd></div>
+          <div><dt><a href="https://www.w3.org/TR/WCAG22/">WCAG 2.2</a></dt><dd>The contrast ratios, zoom, reflow and 24px minimum target size.</dd></div>
+        </dl>
+      </section>
+      </div>
+    </div>
+  </main>
+
+  <!-- Shared with the home page. Keep the copies the same. -->
+  <section class="section section--mist section--ruled" aria-labelledby="community-title">
+    <div class="container community">
+      <div>
+        <h2 class="section-title" id="community-title">Community</h2>
+        <p>The ManCave Productions community is on Discord.</p>
+      </div>
+      <a class="btn btn--secondary" href="https://discord.gg/26uxjad8uT">Join the ManCave Productions Discord</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p class="caption">ManCave Productions is the parent company of ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula, Margin and Pluto.</p>
+      <a class="btn btn--secondary" href="./" aria-current="page">Docs</a>
+    </div>
+  </footer>
+</body>
+</html>

@@ -19,11 +19,17 @@ The site has eight products and eight views, including Home. ChainLens Arcade ap
 
 Home · ChainLens · Magic Money · AfterGlow · The Nexus · Nebula · Margin · Pluto
 
-### Footer line
+### Bottom section (the same on every view and docs page)
 
+**Community**
+The ManCave Productions community is on Discord.
+[BUTTON] "Join the ManCave Productions Discord" -> https://discord.gg/26uxjad8uT
+[NOTE FOR DEVELOPER] Outbound link only, no widget or embed. No claims about member numbers or what the community offers.
+
+**Footer line**
 ManCave Productions is the parent company of ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula, Margin and Pluto.
 
-[LINK] "Join the ManCave Productions Discord" -> https://discord.gg/26uxjad8uT
+[BUTTON] "Docs" -> docs/design/
 
 (No copyright year, address or other social links are included: none were provided.)
 
@@ -70,11 +76,6 @@ Free multiplayer games in your browser. Play with friends or bots.
 **Nebula**
 Turn local AI chat into useful project work. Gemma Nebula brings files, memory, browsing and reusable workflows into one Windows workspace.
 [BUTTON] "Explore Nebula" -> Nebula tab (#nebula)
-
-### Community
-The ManCave Productions community is on Discord.
-[LINK] "Join the ManCave Productions Discord" -> https://discord.gg/26uxjad8uT
-[NOTE FOR DEVELOPER] Outbound link only, no widget or embed. No claims about member numbers or what the community offers.
 
 ---
 
