@@ -446,7 +446,7 @@ a, button { transition: color 140ms ease, background-color 140ms ease, border-co
 .accent--mint { --action: var(--mint); }
 .accent--cyan { --action: var(--cyan); }
 .accent--ember { --action: var(--ember); }
-.accent--cyan .eyebrow, .accent--ember .eyebrow { color: var(--action); }
+.accent--cyan .eyebrow { color: var(--action); }
 
 .notes { margin: 0; padding: 0; list-style: none; max-width: 66ch; }
 .notes li { padding-block: 1rem; border-top: 1px solid var(--rule); }
@@ -486,10 +486,12 @@ a, button { transition: color 140ms ease, background-color 140ms ease, border-co
 .logo-panel--pluto {
   background: radial-gradient(ellipse at 30% 40%, #4a2a22 0, transparent 68%), var(--logo-panel-dark);
 }
-.nexus__brand, .pluto__brand {
+.nexus__brand {
   min-height: 0;
   --logo-h: clamp(10rem, 30vw, 22rem);
 }
+
+.pluto__brand img { width: min(100%, 31rem); margin-inline: auto; }
 
 .nexus__hero .display, .pluto__hero .display { text-wrap: balance; }
 @media (min-width: 1024px) {
