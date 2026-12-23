@@ -11,17 +11,17 @@ Blocks marked `[LINK]` or `[BUTTON]` are for the developer. Text outside those b
 
 **Approved by the user. Use it on Home.**
 
-> One company. Five products.
+> One company. Seven products.
 
-The current site has five projects and six views, including Home. Agent Office is built into Nebula and has no separate project entry.
+The site has seven products and seven views, including Home. ChainLens Arcade appears below ChainLens's features. Agent Office is built into Nebula and has no separate project entry.
 
 ### Navigation labels
 
-Home · ChainLens · Magic Money · AfterGlow · ChainLens Arcade · Nebula
+Home · ChainLens · Magic Money · AfterGlow · The Nexus · Nebula · Pluto
 
 ### Footer line
 
-ManCave Productions is the parent company of ChainLens, Magic Money, AfterGlow, ChainLens Arcade and Nebula.
+ManCave Productions is the parent company of ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula and Pluto.
 
 [LINK] "Join the ManCave Productions Discord" -> https://discord.gg/26uxjad8uT
 
@@ -32,19 +32,19 @@ ManCave Productions is the parent company of ChainLens, Magic Money, AfterGlow, 
 ## 1. HOME
 
 ### Page title
-ManCave Productions | ChainLens, Magic Money, AfterGlow, ChainLens Arcade and Nebula
+ManCave Productions | ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula and Pluto
 
 ### Meta description
-Explore ManCave Productions: ChainLens, Magic Money, AfterGlow, ChainLens Arcade and Gemma Nebula, a local-first AI workspace for Windows.
+Explore ManCave Productions: ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula and Pluto.
 
 ### Headline
 ManCave Productions
 
 ### Subheadline
-The company behind ChainLens, Magic Money, AfterGlow, ChainLens Arcade and Nebula.
+The company behind ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula and Pluto.
 
 ### Intro
-ManCave Productions is the parent company of five products. It sits above them in the same way Microsoft or Alphabet sits above its own products. Each product has its own page on this site.
+ManCave Productions is the parent company of seven products. It sits above them in the same way Microsoft or Alphabet sits above its own products.
 
 ManCave Productions also has a Discord community.
 
@@ -65,7 +65,7 @@ Create, curate, generate, publish and manage NFT collections in a local or priva
 **ChainLens Arcade**
 Free multiplayer games in your browser. Play with friends or bots.
 [NOTE FOR DEVELOPER] The game artwork in this entry carries the HTML labels "DUO" and "Swarm".
-[BUTTON] "Explore ChainLens Arcade" -> ChainLens Arcade tab
+[BUTTON] "Explore ChainLens Arcade" -> ChainLens Arcade section (#arcade)
 
 **Nebula**
 Turn local AI chat into useful project work. Gemma Nebula brings files, memory, browsing and reusable workflows into one Windows workspace.
@@ -84,7 +84,7 @@ The ManCave Productions community is on Discord.
 ChainLens | Search the web and explore onchain activity
 
 ### Meta description
-ChainLens lets you search the web and explore onchain activity in one place. Scan public addresses across 24 networks, follow markets and more, in your browser.
+Search the web, explore onchain activity across 24 networks, and play six free multiplayer games in your browser with ChainLens.
 
 ### Headline
 Search the web and explore onchain activity in one place.
@@ -117,11 +117,35 @@ Choose from colour themes and art themes.
 
 **Runs on:** the web.
 
-ChainLens shows information. Nothing on this page is financial advice.
-
 ### Links and buttons
 [LINK] https://www.chainlensnft.info
 [BUTTON] "Open ChainLens" -> https://www.chainlensnft.info
+
+### ChainLens Arcade
+
+Play six free multiplayer games with friends or bots in your browser. Guests can play without an account.
+
+**DUO**
+A free card game. Team up and share one hand, or go SOLO with classic rules. DUO teams run 2v2, 3v3, 4v4 and 2v2v2v2; SOLO takes 2 to 10 players.
+
+**Poker**
+Texas Hold'em and Blackjack with friends and bots, using free play chips.
+
+**Pool**
+3D 8-ball with friends and bots. Play solo head to head, or Duo in teams of two.
+
+**Swarm**
+Pick a hero and survive a growing horde. Co-op for 2 to 4 players.
+
+**Clash**
+A platform fighter. Rack up damage and launch your rivals off the stage. Free for all or 2v2.
+
+**World**
+An open-world adventure. Explore, fight monsters, loot, trade and quest with friends.
+
+[BUTTON] "Play ChainLens Arcade" -> https://duo.magicmoney.dev
+
+ChainLens shows information. Nothing on this page is financial advice.
 
 ---
 
@@ -219,49 +243,7 @@ Do not add "coming soon" or similar: that would be an invented claim.
 
 ---
 
-## 5. CHAINLENS ARCADE
-
-### Page title
-ChainLens Arcade | Free multiplayer games in your browser
-
-### Meta description
-ChainLens Arcade offers free multiplayer games in your browser: DUO, Poker, Pool, Swarm, Clash and World. Play with friends or bots. Guests can play without an account.
-
-### Headline
-Free multiplayer games in your browser.
-
-### Intro
-ChainLens Arcade has six games you can play with friends or bots, right in your browser. Guests can play without an account.
-
-### The games
-
-**DUO**
-A free card game. Team up and share one hand, or go SOLO with classic rules. DUO teams run 2v2, 3v3, 4v4 and 2v2v2v2; SOLO takes 2 to 10 players.
-
-**Poker**
-Texas Hold'em and Blackjack with friends and bots, using free play chips.
-
-**Pool**
-3D 8-ball with friends and bots. Play solo head to head, or Duo in teams of two.
-
-**Swarm**
-Pick a hero and survive a growing horde. Co-op for 2 to 4 players.
-
-**Clash**
-A platform fighter. Rack up damage and launch your rivals off the stage. Free for all or 2v2.
-
-**World**
-An open-world adventure. Explore, fight monsters, loot, trade and quest with friends.
-
-### Links and buttons
-[LINK] https://duo.magicmoney.dev
-[BUTTON] "Play ChainLens Arcade" -> https://duo.magicmoney.dev
-Note beside the button: ChainLens Arcade is the new name. The game site still shows its old name, "DUO Arcade", while the rename finishes.
-[NOTE FOR DEVELOPER] This is the only place on the site the old name appears: exactly once, directly beside this button, so visitors aren't surprised on arrival. Titles, meta descriptions and alt text use "ChainLens Arcade".
-
----
-
-## 6. NEBULA
+## 5. NEBULA
 
 Full name: Gemma Nebula. Public tab and short name: Nebula.
 
@@ -324,7 +306,60 @@ External providers can use account quota or paid credits and send selected task 
 
 Core chat and project memory run locally through Ollama. Image generation needs optional ComfyUI and its models. Web browsing, downloads and external agents need a connection; where your task runs depends on the tools and providers you choose.
 
-No public download or external CTA. Provider names identify configuration options, not endorsements or partnerships.
+### Links and buttons
+[BUTTON] "Download for Windows" -> https://github.com/M2AF/Nebula/releases/latest
+[BUTTON] "View on GitHub" -> https://github.com/M2AF/Nebula
+
+Provider names identify configuration options, not endorsements or partnerships.
+
+---
+
+## 6. PLUTO
+
+### Home product entry
+A web browser with no toolbar. The page fills the window, and the controls appear when you reach for them.
+[BUTTON] "Explore Pluto" -> #pluto
+
+### Page title
+Pluto | A web browser with no toolbar
+
+### Meta description
+Pluto is a web browser written in Rust. The page fills the window and the controls appear when you need them, with ad and tracker blocking built in.
+
+### Headline
+All page. No toolbar.
+
+### Intro
+Pluto gives the whole window to the page. Move the pointer to the top edge and your tabs, address and controls drop in as glass islands, then leave again.
+
+It is written in Rust. On Windows it is a single file with nothing to install.
+
+### Features
+
+**Magic Guard**
+Blocks ads and trackers, and warns you about known phishing sites. Switch it off everywhere or for a single site.
+
+**Saved passwords**
+Import logins from other browsers and password managers, and fill them in when you choose. They are encrypted by Windows for your account on that PC.
+
+**Extensions**
+Add extensions from the Chrome Web Store. Pluto tells you what an extension can reach before you add it. Manifest V3 extensions are supported.
+
+**Tabs that rest**
+Tabs you haven't looked at for a while go to sleep and give memory back to your PC. Open one and it wakes up.
+
+**Downloads in view**
+Follow progress, open a file, show it in its folder or cancel it, from one small list.
+
+**Updates inside the app**
+Pluto tells you when a new version is out. One click downloads it, and a second restarts Pluto with the same tabs.
+
+### For Windows, and Ubuntu from source
+The download is for Windows, and these features describe that version. An Ubuntu version with Magic Guard can be built from the source on GitHub. It does not have saved passwords, extensions or sleeping tabs.
+
+### Links and buttons
+[BUTTON] "Download for Windows" -> https://github.com/M2AF/Pluto/releases/latest
+[BUTTON] "View on GitHub" -> https://github.com/M2AF/Pluto
 
 ---
 

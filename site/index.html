@@ -4,10 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
-  <meta name="color-scheme" content="light">
-  <title>ManCave Productions | ChainLens, Magic Money, AfterGlow, ChainLens Arcade and Nebula</title>
-  <meta name="description" content="Explore ManCave Productions: ChainLens, Magic Money, AfterGlow, ChainLens Arcade and Gemma Nebula, a local-first AI workspace for Windows.">
+  <meta name="color-scheme" content="dark">
+  <title>ManCave Productions | ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula and Pluto</title>
+  <meta name="description" content="Explore ManCave Productions: ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula and Pluto.">
   <link rel="icon" type="image/png" href="assets/mancave-trimmed-transparent.png">
+  <script src="main.js"></script>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -27,8 +28,9 @@
           <li><a class="site-nav__item" href="#chainlens">ChainLens</a></li>
           <li><a class="site-nav__item" href="#magic-money">Magic Money</a></li>
           <li><a class="site-nav__item" href="#afterglow">AfterGlow</a></li>
-          <li><a class="site-nav__item" href="#arcade">ChainLens Arcade</a></li>
+          <li><a class="site-nav__item" href="#nexus">The Nexus</a></li>
           <li><a class="site-nav__item" href="#nebula">Nebula</a></li>
+          <li><a class="site-nav__item" href="#pluto">Pluto</a></li>
         </ul>
       </nav>
 
@@ -37,9 +39,14 @@
         <button class="site-nav__item" type="button" role="tab" id="tab-chainlens" aria-controls="chainlens" aria-selected="false" tabindex="-1">ChainLens</button>
         <button class="site-nav__item" type="button" role="tab" id="tab-magic-money" aria-controls="magic-money" aria-selected="false" tabindex="-1">Magic Money</button>
         <button class="site-nav__item" type="button" role="tab" id="tab-afterglow" aria-controls="afterglow" aria-selected="false" tabindex="-1">AfterGlow</button>
-        <button class="site-nav__item" type="button" role="tab" id="tab-arcade" aria-controls="arcade" aria-selected="false" tabindex="-1">ChainLens Arcade</button>
+        <button class="site-nav__item" type="button" role="tab" id="tab-nexus" aria-controls="nexus" aria-selected="false" tabindex="-1">The Nexus</button>
         <button class="site-nav__item" type="button" role="tab" id="tab-nebula" aria-controls="nebula" aria-selected="false" tabindex="-1">Nebula</button>
+        <button class="site-nav__item" type="button" role="tab" id="tab-pluto" aria-controls="pluto" aria-selected="false" tabindex="-1">Pluto</button>
       </div>
+      <button class="theme-toggle" type="button" data-theme-toggle hidden>
+        <span class="theme-toggle__sun" aria-hidden="true">☀︎</span>
+        <span class="theme-toggle__moon" aria-hidden="true">☾</span>
+      </button>
     </div>
   </header>
 
@@ -47,15 +54,15 @@
 
     <!-- HOME -->
     <section class="view" id="home" data-view
-      data-title="ManCave Productions | ChainLens, Magic Money, AfterGlow, ChainLens Arcade and Nebula"
-      data-description="Explore ManCave Productions: ChainLens, Magic Money, AfterGlow, ChainLens Arcade and Gemma Nebula, a local-first AI workspace for Windows.">
+      data-title="ManCave Productions | ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula and Pluto"
+      data-description="Explore ManCave Productions: ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula and Pluto.">
       <div class="home-hero">
         <div class="container">
           <div class="home-hero__copy">
             <h1 class="display">ManCave Productions</h1>
-            <p class="tagline">One company. Five products.</p>
-            <p class="lead">The company behind ChainLens, Magic Money, AfterGlow, ChainLens Arcade and Nebula.</p>
-            <p>ManCave Productions is the parent company of five products. It sits above them in the same way Microsoft or Alphabet sits above its own products. Each product has its own page on this site.</p>
+            <p class="tagline">One company. Seven products.</p>
+            <p class="lead">The company behind ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula and Pluto.</p>
+            <p>ManCave Productions is the parent company of seven products. It sits above them in the same way Microsoft or Alphabet sits above its own products.</p>
             <p>ManCave Productions also has a Discord community.</p>
           </div>
         </div>
@@ -81,15 +88,6 @@
               <h3 class="item-title">Magic Money Wallet</h3>
               <p>A self-custody, multi-chain crypto wallet, by ChainLens, for desktop, Chrome, Android and iOS.</p>
               <a class="btn btn--primary" href="#magic-money" data-view-link="magic-money">Explore Magic Money</a>
-            </article>
-
-            <article class="product-entry">
-              <div class="logo-panel logo-panel--afterglow product-entry__media">
-                <img src="assets/logos/afterglow.png" width="3850" height="830" alt="" loading="lazy" decoding="async">
-              </div>
-              <h3 class="item-title">AfterGlow</h3>
-              <p>Create, curate, generate, publish and manage NFT collections in a local or private hosted workspace.</p>
-              <a class="btn btn--primary" href="#afterglow" data-view-link="afterglow">Explore AfterGlow</a>
             </article>
 
             <article class="product-entry">
@@ -121,8 +119,27 @@
               </div>
               <h3 class="item-title">ChainLens Arcade</h3>
               <p>Free multiplayer games in your browser. Play with friends or bots.</p>
-              <a class="btn btn--primary" href="#arcade" data-view-link="arcade">Explore ChainLens Arcade</a>
+              <a class="btn btn--primary" href="#arcade" data-view-link="chainlens">Explore ChainLens Arcade</a>
             </article>
+
+            <article class="product-entry">
+              <div class="logo-panel logo-panel--afterglow product-entry__media">
+                <img src="assets/logos/afterglow.png" width="3850" height="830" alt="" loading="lazy" decoding="async">
+              </div>
+              <h3 class="item-title">AfterGlow</h3>
+              <p>Create, curate, generate, publish and manage NFT collections in a local or private hosted workspace.</p>
+              <a class="btn btn--primary" href="#afterglow" data-view-link="afterglow">Explore AfterGlow</a>
+            </article>
+
+            <article class="product-entry">
+              <div class="logo-panel logo-panel--nexus product-entry__media">
+                <img src="assets/logos/the-nexus.png" width="512" height="512" alt="" loading="lazy" decoding="async">
+              </div>
+              <h3 class="item-title">The Nexus</h3>
+              <p>Bring your PC games into one library, discover what to play next and launch from a desktop app for Windows and Linux.</p>
+              <a class="btn btn--primary" href="#nexus" data-view-link="nexus">Explore The Nexus</a>
+            </article>
+
             <article class="product-entry">
               <div class="logo-panel logo-panel--nebula product-entry__media">
                 <img src="assets/logos/nebula-wordmark.png" width="414" height="112" alt="" loading="lazy" decoding="async">
@@ -130,6 +147,15 @@
               <h3 class="item-title">Nebula</h3>
               <p>Turn local AI chat into useful project work. Gemma Nebula brings files, memory, browsing and reusable workflows into one Windows workspace.</p>
               <a class="btn btn--primary" href="#nebula" data-view-link="nebula">Explore Nebula</a>
+            </article>
+
+            <article class="product-entry">
+              <div class="logo-panel logo-panel--pluto product-entry__media">
+                <img src="assets/logos/pluto.webp" width="640" height="640" alt="" loading="lazy" decoding="async">
+              </div>
+              <h3 class="item-title">Pluto</h3>
+              <p>A web browser with no toolbar. The page fills the window, and the controls appear when you reach for them.</p>
+              <a class="btn btn--primary" href="#pluto" data-view-link="pluto">Explore Pluto</a>
             </article>
           </div>
         </div>
@@ -149,7 +175,7 @@
     <!-- CHAINLENS -->
     <section class="view" id="chainlens" data-view
       data-title="ChainLens | Search the web and explore onchain activity"
-      data-description="ChainLens lets you search the web and explore onchain activity in one place. Scan public addresses across 24 networks, follow markets and more, in your browser.">
+      data-description="Search the web, explore onchain activity across 24 networks, and play six free multiplayer games in your browser with ChainLens.">
       <div class="section">
         <div class="container">
           <div class="hero-brand hero-brand--chainlens">
@@ -210,7 +236,66 @@
         </div>
       </div>
 
-      <div class="section section--compact">
+      <section class="section accent--cyan" id="arcade" aria-labelledby="arcade-title">
+        <div class="container">
+          <div class="arcade__intro">
+            <div>
+              <h2 class="section-title arcade__title" id="arcade-title" tabindex="-1">
+                <span class="logo-inset"><img src="assets/logos/chainlens.png" width="1000" height="1000" alt="" loading="lazy" decoding="async"></span>
+                ChainLens Arcade
+              </h2>
+              <p class="lead">Play six free multiplayer games with friends or bots in your browser. Guests can play without an account.</p>
+            </div>
+            <a class="btn btn--primary" href="https://duo.magicmoney.dev">Play ChainLens Arcade</a>
+          </div>
+          <div class="game-grid">
+            <article class="game">
+              <div class="logo-panel logo-panel--arcade game__media">
+                <img src="assets/logos/arcade/duo.png" width="763" height="900" alt="DUO logo" loading="lazy" decoding="async">
+              </div>
+              <h3 class="item-title">DUO</h3>
+              <p>A free card game. Team up and share one hand, or go SOLO with classic rules. DUO teams run 2v2, 3v3, 4v4 and 2v2v2v2; SOLO takes 2 to 10 players.</p>
+            </article>
+            <article class="game">
+              <div class="logo-panel logo-panel--poker game__media">
+                <img src="assets/logos/arcade/poker.png" width="4166" height="4166" alt="Poker logo" loading="lazy" decoding="async">
+              </div>
+              <h3 class="item-title">Poker</h3>
+              <p>Texas Hold'em and Blackjack with friends and bots, using free play chips.</p>
+            </article>
+            <article class="game">
+              <div class="logo-panel logo-panel--arcade game__media">
+                <img src="assets/logos/arcade/pool.png" width="1536" height="1024" alt="Pool logo" loading="lazy" decoding="async">
+              </div>
+              <h3 class="item-title">Pool</h3>
+              <p>3D 8-ball with friends and bots. Play solo head to head, or Duo in teams of two.</p>
+            </article>
+            <article class="game">
+              <div class="logo-panel logo-panel--arcade game__media">
+                <img src="assets/logos/arcade/swarm.png" width="1000" height="325" alt="Swarm logo" loading="lazy" decoding="async">
+              </div>
+              <h3 class="item-title">Swarm</h3>
+              <p>Pick a hero and survive a growing horde. Co-op for 2 to 4 players.</p>
+            </article>
+            <article class="game">
+              <div class="logo-panel logo-panel--arcade game__media">
+                <img src="assets/logos/arcade/clash.png" width="2060" height="763" alt="Clash logo" loading="lazy" decoding="async">
+              </div>
+              <h3 class="item-title">Clash</h3>
+              <p>A platform fighter. Rack up damage and launch your rivals off the stage. Free for all or 2v2.</p>
+            </article>
+            <article class="game">
+              <div class="logo-panel logo-panel--world game__media">
+                <img src="assets/logos/arcade/world.png" width="1200" height="624" alt="World logo" loading="lazy" decoding="async">
+              </div>
+              <h3 class="item-title">World</h3>
+              <p>An open-world adventure. Explore, fight monsters, loot, trade and quest with friends.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <div class="section section--compact section--ruled">
         <div class="container">
           <p class="caption">ChainLens shows information. Nothing on this page is financial advice.</p>
         </div>
@@ -218,7 +303,7 @@
     </section>
 
     <!-- MAGIC MONEY -->
-    <section class="view surface-dark surface-dark--mint" id="magic-money" data-view
+    <section class="view accent--mint" id="magic-money" data-view
       data-title="Magic Money Wallet | Self-custody multi-chain crypto wallet"
       data-description="Magic Money Wallet is a self-custody, multi-chain crypto wallet by ChainLens. One seed phrase covers 24 default networks on desktop, Chrome, Android and iOS.">
       <div class="section">
@@ -351,81 +436,58 @@
       </div>
     </section>
 
-    <!-- CHAINLENS ARCADE -->
-    <section class="view surface-dark surface-dark--cyan" id="arcade" data-view
-      data-title="ChainLens Arcade | Free multiplayer games in your browser"
-      data-description="ChainLens Arcade offers free multiplayer games in your browser: DUO, Poker, Pool, Swarm, Clash and World. Play with friends or bots. Guests can play without an account.">
-      <div class="section">
-        <div class="container">
-          <div class="hero hero--stacked">
-            <div class="hero__copy">
-              <p class="arcade-name">
-                <span class="logo-inset"><img src="assets/logos/chainlens.png" width="1000" height="1000" alt="" loading="lazy" decoding="async"></span>
-                <span>ChainLens Arcade</span>
-              </p>
-              <h1 class="display">Free multiplayer games in your browser.</h1>
+    <!-- THE NEXUS -->
+    <section class="view accent--cyan" id="nexus" data-view
+      data-title="The Nexus | Your PC games in one launcher"
+      data-description="The Nexus is a Windows and Linux game launcher. Organize your game library, browse PC storefronts and launch games from one desktop app.">
+      <div class="section nexus__hero">
+        <div class="container hero">
+          <div class="hero__copy">
+            <p class="eyebrow">The Nexus</p>
+            <h1 class="display">All your installed games. One home.</h1>
+            <p class="lead">The Nexus brings your games together in one launcher for Windows and Linux. Find what you own, discover what to play next and launch straight from your library.</p>
+            <div class="actions">
+              <a class="btn btn--primary" href="https://github.com/M2AF/The-Nexus">Download on GitHub</a>
             </div>
-            <div class="hero__copy">
-              <p class="lead">ChainLens Arcade has six games you can play with friends or bots, right in your browser. Guests can play without an account.</p>
-              <div class="actions actions--with-note">
-                <a class="btn btn--primary" href="https://duo.magicmoney.dev">Play ChainLens Arcade</a>
-                <p class="caption action-note">ChainLens Arcade is the new name. The game site still shows its old name, "DUO Arcade", while the rename finishes.</p>
-              </div>
-            </div>
+          </div>
+          <div class="hero__media logo-panel logo-panel--hero nexus__brand">
+            <img src="assets/logos/the-nexus.png" width="512" height="512" alt="" decoding="async">
           </div>
         </div>
       </div>
 
       <div class="section section--ruled">
-        <div class="container">
-          <h2 class="section-title">The games</h2>
-          <div class="game-grid">
-            <article class="game">
-              <div class="logo-panel logo-panel--arcade game__media">
-                <img src="assets/logos/arcade/duo.png" width="763" height="900" alt="DUO logo" loading="lazy" decoding="async">
-              </div>
-              <h3 class="item-title">DUO</h3>
-              <p>A free card game. Team up and share one hand, or go SOLO with classic rules. DUO teams run 2v2, 3v3, 4v4 and 2v2v2v2; SOLO takes 2 to 10 players.</p>
-            </article>
-            <article class="game">
-              <div class="logo-panel logo-panel--poker game__media">
-                <img src="assets/logos/arcade/poker.png" width="4166" height="4166" alt="Poker logo" loading="lazy" decoding="async">
-              </div>
-              <h3 class="item-title">Poker</h3>
-              <p>Texas Hold'em and Blackjack with friends and bots, using free play chips.</p>
-            </article>
-            <article class="game">
-              <div class="logo-panel logo-panel--arcade game__media">
-                <img src="assets/logos/arcade/pool.png" width="1536" height="1024" alt="Pool logo" loading="lazy" decoding="async">
-              </div>
-              <h3 class="item-title">Pool</h3>
-              <p>3D 8-ball with friends and bots. Play solo head to head, or Duo in teams of two.</p>
-            </article>
-            <article class="game">
-              <div class="logo-panel logo-panel--arcade game__media">
-                <img src="assets/logos/arcade/swarm.png" width="1000" height="325" alt="Swarm logo" loading="lazy" decoding="async">
-              </div>
-              <h3 class="item-title">Swarm</h3>
-              <p>Pick a hero and survive a growing horde. Co-op for 2 to 4 players.</p>
-            </article>
-            <article class="game">
-              <div class="logo-panel logo-panel--arcade game__media">
-                <img src="assets/logos/arcade/clash.png" width="2060" height="763" alt="Clash logo" loading="lazy" decoding="async">
-              </div>
-              <h3 class="item-title">Clash</h3>
-              <p>A platform fighter. Rack up damage and launch your rivals off the stage. Free for all or 2v2.</p>
-            </article>
-            <article class="game">
-              <div class="logo-panel logo-panel--world game__media">
-                <img src="assets/logos/arcade/world.png" width="1200" height="624" alt="World logo" loading="lazy" decoding="async">
-              </div>
-              <h3 class="item-title">World</h3>
-              <p>An open-world adventure. Explore, fight monsters, loot, trade and quest with friends.</p>
-            </article>
+        <div class="container split">
+          <h2 class="section-title">Launcher features</h2>
+          <div class="feature-list">
+            <div class="feature">
+              <h3 class="item-title">One game library</h3>
+              <p>Scan for installed games, import owned titles and add games manually. Search and filter your library, mark favorites and jump back into recently played games.</p>
+            </div>
+            <div class="feature">
+              <h3 class="item-title">Discover across stores</h3>
+              <p>Browse new releases, deals and free-to-play games across supported PC storefronts, including Steam, GOG and the Xbox PC catalog. Open a listing in its store when you're ready.</p>
+            </div>
+            <div class="feature">
+              <h3 class="item-title">Friends and chat</h3>
+              <p>Connect supported accounts to see who's online or playing. Keep conversations and game activity close to your library.</p>
+            </div>
+            <div class="feature">
+              <h3 class="item-title">Controller navigation</h3>
+              <p>Browse the library, search and choose what to launch with a compatible gamepad.</p>
+            </div>
           </div>
         </div>
       </div>
+
+      <div class="section section--compact section--ruled">
+        <div class="container split">
+          <h2 class="item-title">Available for Windows and Linux</h2>
+          <p>Choose a Windows x64 installer or portable build, or a Linux x64 AppImage. Store integrations vary by operating system.</p>
+        </div>
+      </div>
     </section>
+
     <!-- NEBULA -->
     <section class="view nebula" id="nebula" data-view
       data-title="Nebula | Local-first AI workspace for Windows"
@@ -442,6 +504,10 @@
             <div class="hero__copy">
               <p class="lead">Chat, work with files and build on what you learned last time, in one place.</p>
               <p>Nebula runs Gemma 4 through Ollama on your PC. Choose a Fast model for everyday questions or a Smart model for more involved work, with your project folder and memory close at hand.</p>
+              <div class="actions">
+                <a class="btn btn--primary" href="https://github.com/M2AF/Nebula/releases/latest">Download for Windows</a>
+                <a class="btn btn--secondary" href="https://github.com/M2AF/Nebula">View on GitHub</a>
+              </div>
             </div>
           </div>
         </div>
@@ -500,15 +566,76 @@
         </div>
       </div>
     </section>
+
+    <!-- PLUTO -->
+    <section class="view accent--ember" id="pluto" data-view
+      data-title="Pluto | A web browser with no toolbar"
+      data-description="Pluto is a web browser written in Rust. The page fills the window and the controls appear when you need them, with ad and tracker blocking built in.">
+      <div class="section pluto__hero">
+        <div class="container hero">
+          <div class="hero__copy">
+            <p class="eyebrow">Pluto · Web browser</p>
+            <h1 class="display">All page. No toolbar.</h1>
+            <p class="lead">Pluto gives the whole window to the page. Move the pointer to the top edge and your tabs, address and controls drop in as glass islands, then leave again.</p>
+            <p>It is written in Rust. On Windows it is a single file with nothing to install.</p>
+            <div class="actions">
+              <a class="btn btn--primary" href="https://github.com/M2AF/Pluto/releases/latest">Download for Windows</a>
+              <a class="btn btn--secondary" href="https://github.com/M2AF/Pluto">View on GitHub</a>
+            </div>
+          </div>
+          <div class="hero__media logo-panel logo-panel--hero logo-panel--pluto pluto__brand">
+            <img src="assets/logos/pluto.webp" width="640" height="640" alt="" decoding="async">
+          </div>
+        </div>
+      </div>
+
+      <div class="section section--ruled">
+        <div class="container split">
+          <h2 class="section-title">Features</h2>
+          <div class="feature-list">
+            <div class="feature">
+              <h3 class="item-title">Magic Guard</h3>
+              <p>Blocks ads and trackers, and warns you about known phishing sites. Switch it off everywhere or for a single site.</p>
+            </div>
+            <div class="feature">
+              <h3 class="item-title">Saved passwords</h3>
+              <p>Import logins from other browsers and password managers, and fill them in when you choose. They are encrypted by Windows for your account on that PC.</p>
+            </div>
+            <div class="feature">
+              <h3 class="item-title">Extensions</h3>
+              <p>Add extensions from the Chrome Web Store. Pluto tells you what an extension can reach before you add it. Manifest V3 extensions are supported.</p>
+            </div>
+            <div class="feature">
+              <h3 class="item-title">Tabs that rest</h3>
+              <p>Tabs you haven't looked at for a while go to sleep and give memory back to your PC. Open one and it wakes up.</p>
+            </div>
+            <div class="feature">
+              <h3 class="item-title">Downloads in view</h3>
+              <p>Follow progress, open a file, show it in its folder or cancel it, from one small list.</p>
+            </div>
+            <div class="feature">
+              <h3 class="item-title">Updates inside the app</h3>
+              <p>Pluto tells you when a new version is out. One click downloads it, and a second restarts Pluto with the same tabs.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section section--compact section--ruled">
+        <div class="container split">
+          <h2 class="item-title">For Windows, and Ubuntu from source</h2>
+          <p>The download is for Windows, and these features describe that version. An Ubuntu version with Magic Guard can be built from the source on GitHub. It does not have saved passwords, extensions or sleeping tabs.</p>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="container site-footer__inner">
-      <p class="caption">ManCave Productions is the parent company of ChainLens, Magic Money, AfterGlow, ChainLens Arcade and Nebula.</p>
+      <p class="caption">ManCave Productions is the parent company of ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula and Pluto.</p>
       <p class="caption"><a href="https://discord.gg/26uxjad8uT">Join the ManCave Productions Discord</a></p>
     </div>
   </footer>
 
-  <script src="main.js"></script>
 </body>
 </html>

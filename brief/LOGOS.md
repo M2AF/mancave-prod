@@ -11,6 +11,7 @@ All of these are in `assets/logos/`. They are the user's real logos. Never redra
 | `magic-money.png` | Magic Money | Coin and wand mark with a white wordmark on a transparent background. The wordmark disappears on light backgrounds, so it needs a dark one. |
 | `magic-money-icon.svg` | Magic Money | Icon only. Use where the wordmark would be too small. |
 | `afterglow.png` | AfterGlow | Transparent logo. |
+| `site/assets/logos/pluto.webp` | Pluto | Transparent planet, 640 x 640, resized from `assets/pluto-logo.png` in the Pluto repository. |
 | `arcade/duo.png`, `poker.png`, `pool.png`, `swarm.png`, `clash.png`, `world.png` | The six games | Each game's own logo. Check each one on the final background. |
 
 There is no ChainLens Arcade logo. Set the name "ChainLens Arcade" as styled text, using the ChainLens mark and game logos beside it. Don't invent a logo for it.

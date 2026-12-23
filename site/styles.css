@@ -1,22 +1,26 @@
 /* ManCave Productions. Tokens and rules follow design/direction.md. */
 
 :root {
-  --blue: #0033b9;
-  --paper: #ffffff;
-  --mist: #f5f7fa;
-  --ink: #182230;
-  --muted: #526071;
-  --rule: #dfe5ed;
-  --edge: #7a8799;
-  --dark: #101827;
+  color-scheme: dark;
+  --blue: #8eaeff;
+  --paper: #000000;
+  --mist: #121212;
+  --ink: #f5f5f5;
+  --muted: #b9b9b9;
+  --rule: #383838;
+  --edge: #828282;
   --black: #000000;
+  --white: #ffffff;
+  --logo-panel-dark: #171717;
   --violet-pale: #f0edf8;
-  --violet: #534ade;
+  --violet: #c6b7f4;
   --gold: #deb766;
   --mint: #62fad3;
   --cyan: #5ce1e6;
-  --pink: #ffa7e4;
-  --amber: #ffce66;
+  --ember: #f4ab7a;
+  --action: var(--blue);
+  --action-hover: #b5caff;
+  --action-ink: var(--black);
 
   --font-heading: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
     "Segoe UI", sans-serif;
@@ -28,6 +32,23 @@
   --gutter: 1rem;
   --section-y: 3rem;
   --mark-h: 2.25rem;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --blue: #0033b9;
+  --paper: #ffffff;
+  --mist: #f5f7fa;
+  --ink: #182230;
+  --muted: #526071;
+  --rule: #dfe5ed;
+  --edge: #7a8799;
+  --violet: #534ade;
+  --mint: #00634f;
+  --cyan: #006473;
+  --ember: #96431a;
+  --action-hover: #00298f;
+  --action-ink: var(--white);
 }
 
 @media (min-width: 480px) { :root { --gutter: 1.5rem; } }
@@ -115,13 +136,9 @@ a, button { transition: color 140ms ease, background-color 140ms ease, border-co
 
 /* Focus */
 :focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
-.surface-dark :focus-visible,
-.surface-dark:focus-visible { outline-color: var(--amber); }
 .btn--primary:focus-visible { box-shadow: 0 0 0 2px var(--paper); }
-.surface-dark .btn--primary:focus-visible { box-shadow: 0 0 0 2px var(--dark); }
 /* Large focus targets keep the ring inside the viewport edges. */
 .view:focus-visible, main:focus-visible { outline-offset: -3px; }
-main:has(> .surface-dark:not([hidden])):focus-visible { outline-color: var(--amber); }
 @media (forced-colors: active) {
   :focus-visible { outline: 3px solid Highlight; }
 }
@@ -133,8 +150,8 @@ main:has(> .surface-dark:not([hidden])):focus-visible { outline-color: var(--amb
   z-index: 10;
   padding: .75rem 1rem;
   border-radius: 6px;
-  background: var(--blue);
-  color: var(--paper);
+  background: var(--action);
+  color: var(--action-ink);
   font-size: .9375rem;
   font-weight: 600;
   line-height: 1.4;
@@ -146,11 +163,10 @@ main:has(> .surface-dark:not([hidden])):focus-visible { outline-color: var(--amb
 /* Header and navigation */
 .site-header { background: var(--paper); border-bottom: 1px solid var(--rule); }
 .site-header__inner {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
-  justify-content: space-between;
-  gap: .5rem 2rem;
+  gap: .5rem 1rem;
   padding-block: .75rem 0;
 }
 .brand {
@@ -169,9 +185,10 @@ main:has(> .surface-dark:not([hidden])):focus-visible { outline-color: var(--amb
 }
 .brand:hover { color: var(--blue); }
 .brand__mark { height: var(--mark-h); width: auto; flex: none; }
+:root:not([data-theme="light"]) .brand__mark { filter: brightness(1.8); }
 
 /* Sits on the header's bottom edge so the selected rule meets the header rule. */
-.site-nav { flex: 0 1 auto; max-width: 100%; align-self: flex-end; }
+.site-nav { grid-area: 2 / 1 / auto / -1; align-self: end; }
 .site-nav__list {
   display: flex;
   flex-wrap: wrap;
@@ -204,8 +221,30 @@ main:has(> .surface-dark:not([hidden])):focus-visible { outline-color: var(--amb
   border-bottom-color: var(--blue);
   color: var(--blue);
 }
-@media (max-width: 767px) {
-  .site-nav { flex-basis: 100%; }
+.theme-toggle {
+  grid-area: 1 / 2;
+  justify-self: end;
+  display: grid;
+  place-items: center;
+  inline-size: 2.75rem;
+  block-size: 2.75rem;
+  margin-bottom: .5rem;
+  padding: 0;
+  border: 1px solid var(--edge);
+  border-radius: 6px;
+  background: var(--paper);
+  color: var(--ink);
+  cursor: pointer;
+  font: 1.5rem/1 "Segoe UI Symbol", "Apple Symbols", "Noto Sans Symbols 2", sans-serif;
+}
+.theme-toggle:hover { background: var(--mist); color: var(--blue); }
+.theme-toggle__moon,
+:root[data-theme="light"] .theme-toggle__sun { display: none; }
+:root[data-theme="light"] .theme-toggle__moon { display: block; }
+@media (min-width: 1024px) {
+  .site-header__inner { grid-template-columns: minmax(0, 1fr) auto auto; }
+  .site-nav { grid-area: 1 / 2; }
+  .theme-toggle { grid-area: 1 / 3; }
 }
 
 /* Buttons */
@@ -224,8 +263,8 @@ main:has(> .surface-dark:not([hidden])):focus-visible { outline-color: var(--amb
   text-align: center;
   text-decoration: none;
 }
-.btn--primary { background: var(--blue); color: var(--paper); }
-.btn--primary:hover { background: #00298f; color: var(--paper); }
+.btn--primary { background: var(--action); color: var(--action-ink); }
+.btn--primary:hover { background: var(--action-hover); }
 .btn--secondary { background: var(--paper); border-color: var(--edge); color: var(--blue); }
 .btn--secondary:hover { background: var(--mist); }
 
@@ -236,14 +275,12 @@ main:has(> .surface-dark:not([hidden])):focus-visible { outline-color: var(--amb
   gap: 1rem;
   margin-top: 2rem;
 }
-.actions--with-note { align-items: flex-start; }
-.action-note { flex: 1 1 16rem; margin: 0; }
 
 /* Sections */
 .section { padding-block: var(--section-y); }
 .section--compact { padding-block: 2rem; }
 .section--mist { background: var(--mist); }
-.section--ruled { border-top: 1px solid rgba(255, 255, 255, .16); }
+.section--ruled { border-top: 1px solid var(--rule); }
 
 .hero { display: grid; gap: 1.5rem; }
 .hero__copy .display:last-child { margin-bottom: 0; }
@@ -257,8 +294,13 @@ main:has(> .surface-dark:not([hidden])):focus-visible { outline-color: var(--amb
   grid-template: minmax(0, 1fr) / minmax(0, 1fr); overflow: hidden;
 }
 .hero-brand--chainlens { --brand-width: 32rem; --brand-frame: 4.8; }
+:root:not([data-theme="light"]) .hero-brand--chainlens img { filter: invert(1); }
 .hero-brand--magic-money { --brand-width: 31rem; --brand-frame: 5.4; }
 .hero-brand--magic-money img { width: 138%; max-width: none; justify-self: start; margin-inline-start: -17%; }
+:root[data-theme="light"] .hero-brand--magic-money {
+  border-radius: 4px;
+  background: var(--logo-panel-dark);
+}
 .hero-brand--nebula { --brand-width: 27rem; }
 
 .split { display: grid; gap: 0; }
@@ -300,7 +342,7 @@ main:has(> .surface-dark:not([hidden])):focus-visible { outline-color: var(--amb
   object-fit: contain;
 }
 .logo-panel--chainlens { background: var(--black); }
-.logo-panel--magic-money, .logo-panel--arcade { background: var(--dark); }
+.logo-panel--magic-money, .logo-panel--arcade { background: var(--logo-panel-dark); }
 .logo-panel--afterglow, .logo-panel--poker, .logo-panel--world { background: var(--violet-pale); }
 .logo-panel--hero { min-height: 16rem; --logo-h: 22rem; padding: 2rem; }
 @media (min-width: 1024px) { .logo-panel--hero { min-height: 28rem; } }
@@ -318,7 +360,7 @@ main:has(> .surface-dark:not([hidden])):focus-visible { outline-color: var(--amb
 .home-hero { background: var(--mist); padding-block: var(--section-y); }
 .home-hero__copy > p:not(.tagline):not(.lead) { max-width: 60ch; }
 @media (min-width: 1024px) {
-  .home-hero {
+  :root[data-theme="light"] .home-hero {
     background: var(--mist) url("assets/company-grid.svg") center / cover no-repeat;
   }
   .home-hero__copy { max-width: calc(50% - 1.5rem); }
@@ -364,14 +406,14 @@ main:has(> .surface-dark:not([hidden])):focus-visible { outline-color: var(--amb
   --logo-h: 4.5rem;
 }
 .preview-game figcaption {
-  color: var(--paper);
+  color: var(--white);
   font-size: .9375rem;
   font-weight: 600;
   line-height: 1.4;
 }
 /* Poker and World artwork is dark on transparent, so it keeps its usual pale backing. */
 .preview-game--pale { padding: .25rem; border-radius: 4px; background: var(--violet-pale); }
-.preview-game--pale figcaption { color: var(--ink); }
+.preview-game--pale figcaption { color: var(--black); }
 @media (min-width: 768px) {
   /* Fixed height matches the AfterGlow card beside it. */
   .product-entry__media--arcade {
@@ -400,34 +442,30 @@ main:has(> .surface-dark:not([hidden])):focus-visible { outline-color: var(--amb
 .view--afterglow .feature { border-top-color: var(--rule); }
 .view--afterglow .feature:first-child { border-top: 2px solid var(--gold); padding-top: calc(1rem - 1px); }
 
-/* Dark product surfaces */
-.surface-dark { background: var(--dark); color: var(--paper); }
-.surface-dark .eyebrow, .surface-dark .caption { color: var(--paper); }
-.surface-dark .feature { border-top-color: rgba(255, 255, 255, .16); }
-.surface-dark--mint { --accent: var(--mint); }
-.surface-dark--cyan { --accent: var(--cyan); }
-.surface-dark .eyebrow { color: var(--accent); }
-.surface-dark a:not(.btn) { color: var(--accent); }
-.surface-dark .btn--primary { background: var(--accent); color: var(--dark); }
-.surface-dark .btn--primary:hover { background: var(--paper); color: var(--dark); }
-.surface-dark .btn--secondary { background: transparent; border-color: var(--edge); color: var(--paper); }
-.surface-dark .btn--secondary:hover { background: rgba(255, 255, 255, .08); }
+/* Product accents */
+.accent--mint { --action: var(--mint); }
+.accent--cyan { --action: var(--cyan); }
+.accent--ember { --action: var(--ember); }
+.accent--cyan .eyebrow, .accent--ember .eyebrow { color: var(--action); }
 
 .notes { margin: 0; padding: 0; list-style: none; max-width: 66ch; }
-.notes li { padding-block: 1rem; border-top: 1px solid rgba(255, 255, 255, .16); }
+.notes li { padding-block: 1rem; border-top: 1px solid var(--rule); }
 .notes li:last-child { padding-bottom: 0; }
 
 /* Arcade */
-.arcade-name {
+.arcade__intro {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.25rem 2rem;
+  margin-bottom: 2rem;
+}
+.arcade__title {
   display: flex;
   align-items: center;
   gap: .75rem;
-  margin-bottom: 1.5rem;
-  font-family: var(--font-heading);
-  font-size: 1.5rem;
-  font-weight: 600;
-  line-height: 1.25;
-  letter-spacing: -.015em;
+  margin-bottom: 1rem;
 }
 .game-grid { display: grid; gap: 1.5rem; }
 .game { display: flex; flex-direction: column; min-width: 0; }
@@ -435,13 +473,33 @@ main:has(> .surface-dark:not([hidden])):focus-visible { outline-color: var(--amb
   height: 15rem;
   margin-bottom: 1.5rem;
   --logo-h: 12rem;
-  border: 1px solid rgba(255, 255, 255, .16);
+  border: 1px solid var(--rule);
 }
 @media (min-width: 768px) { .game-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem; } }
 @media (min-width: 1024px) { .game-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4rem 3rem; } }
 @media (min-width: 1024px) and (max-width: 1439px) { .product-index, .game-grid { row-gap: 3rem; } }
 
-/* Nebula: existing site grids and type, with its own space-inspired palette. */
+/* The Nexus and Pluto artwork */
+.logo-panel--nexus {
+  background: radial-gradient(ellipse at 70% 45%, #173655 0, transparent 68%), var(--logo-panel-dark);
+}
+.logo-panel--pluto {
+  background: radial-gradient(ellipse at 30% 40%, #4a2a22 0, transparent 68%), var(--logo-panel-dark);
+}
+.nexus__brand, .pluto__brand {
+  min-height: 0;
+  --logo-h: clamp(10rem, 30vw, 22rem);
+}
+
+.nexus__hero .display, .pluto__hero .display { text-wrap: balance; }
+@media (min-width: 1024px) {
+  .nexus__hero .hero > .hero__copy,
+  .nexus__hero .hero > .hero__media,
+  .pluto__hero .hero > .hero__copy,
+  .pluto__hero .hero > .hero__media { grid-column: span 6; }
+}
+
+/* Nebula */
 .logo-panel--nebula {
   background:
     radial-gradient(ellipse at 12% 18%, #6543a0 0, transparent 60%),
@@ -449,28 +507,9 @@ main:has(> .surface-dark:not([hidden])):focus-visible { outline-color: var(--amb
     #15162e;
 }
 .logo-panel--nebula img { width: min(100%, 32rem); }
-.nebula { background: #111426; color: #f5f2ff; }
-.nebula .eyebrow { color: #c6b7f4; }
-.nebula .feature { border-color: #615679; }
-.nebula .feature p, .nebula__office p:not(.eyebrow), .nebula__local p { color: #d5d5e7; }
-.nebula__hero {
-  background:
-    radial-gradient(ellipse at 96% 0, #38285b 0, transparent 65%),
-    radial-gradient(ellipse at 0 100%, #173640 0, transparent 60%);
-}
-.nebula__workflows { background: #181a30; }
-.nebula__office {
-  background:
-    radial-gradient(ellipse at 0 100%, #432351 0, transparent 65%),
-    #15182c;
-}
-.nebula__local { border-top: 1px solid #615679; }
-.nebula:focus-visible { outline-color: #9af1e0; }
-main:has(> .nebula:not([hidden])):focus-visible { outline-color: #9af1e0; }
-@media (forced-colors: active) {
-  .nebula:focus-visible,
-  main:has(> .nebula:not([hidden])):focus-visible { outline-color: Highlight; }
-}
+.nebula .eyebrow { color: var(--violet); }
+.nebula__workflows { background: var(--mist); }
+.nebula__local { border-top: 1px solid var(--rule); }
 
 /* Footer */
 .site-footer { background: var(--paper); border-top: 1px solid var(--rule); padding-block: 2rem; }

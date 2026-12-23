@@ -1,6 +1,47 @@
-// Turns the project views into tabs. Without this script every view stays visible in
-// page order and the header shows plain anchor links.
 (function () {
+  "use strict";
+
+  var root = document.documentElement;
+  var scheme = document.querySelector('meta[name="color-scheme"]');
+  var themeKey = "mancave-theme";
+  var theme = "dark";
+  try {
+    if (localStorage.getItem(themeKey) === "light") theme = "light";
+  } catch {
+    // Theme switching still works for this visit when storage is unavailable.
+  }
+
+  function applyTheme() {
+    root.dataset.theme = theme;
+    scheme.content = theme;
+  }
+
+  applyTheme();
+
+  document.addEventListener("DOMContentLoaded", function () {
+    var toggle = document.querySelector("[data-theme-toggle]");
+    function updateToggle() {
+      var label = theme === "dark" ? "Switch to light mode" : "Switch to dark mode";
+      toggle.setAttribute("aria-label", label);
+      toggle.title = label;
+    }
+    updateToggle();
+    toggle.hidden = false;
+    toggle.addEventListener("click", function () {
+      theme = theme === "dark" ? "light" : "dark";
+      applyTheme();
+      updateToggle();
+      try {
+        localStorage.setItem(themeKey, theme);
+      } catch {
+        // Keep the current theme even if it cannot be saved.
+      }
+    });
+  });
+})();
+
+// Without JavaScript, all views stay visible and the header uses anchor links.
+document.addEventListener("DOMContentLoaded", function () {
   "use strict";
 
   var tablist = document.querySelector("[data-tablist]");
@@ -16,7 +57,12 @@
 
   function viewFromHash() {
     var id = window.location.hash.slice(1);
+    if (id === "arcade") return "chainlens";
     return panelExists(id) ? id : null;
+  }
+
+  function scrollToArcade() {
+    document.getElementById("arcade").scrollIntoView();
   }
 
   function select(id) {
@@ -86,11 +132,17 @@
   // The header brand and the Home "Explore" buttons are links to a view.
   document.addEventListener("click", function (event) {
     var link = event.target.closest("[data-view-link]");
-    if (!link) return;
+    if (!link || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     var id = link.getAttribute("data-view-link");
     if (!panelExists(id)) return;
     event.preventDefault();
     select(id);
+    if (link.hash === "#arcade") {
+      updateUrl("arcade", false);
+      scrollToArcade();
+      document.getElementById("arcade-title").focus({ preventScroll: true });
+      return;
+    }
     updateUrl(id, false);
     window.scrollTo(0, 0);
     tabFor(id).focus({ preventScroll: true });
@@ -98,16 +150,21 @@
 
   // Back, forward and edited URLs. The skip link's #main is not a view, so it changes nothing.
   function syncFromUrl() {
+    var id = viewFromHash();
     if (!window.location.hash) select("home");
-    else if (viewFromHash()) select(viewFromHash());
+    else if (id) select(id);
+    if (window.location.hash === "#arcade") scrollToArcade();
   }
   window.addEventListener("popstate", syncFromUrl);
   window.addEventListener("hashchange", syncFromUrl);
 
   select(viewFromHash() || "home");
 
-  // A deep link would otherwise load scrolled past the header and tabs.
+  // Tab links start at the header. Arcade links go to the section itself.
   if (viewFromHash()) {
-    window.addEventListener("load", function () { window.scrollTo(0, 0); });
+    window.addEventListener("load", function () {
+      if (window.location.hash === "#arcade") scrollToArcade();
+      else if (viewFromHash()) window.scrollTo(0, 0);
+    });
   }
-})();
+});
