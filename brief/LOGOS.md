@@ -12,6 +12,7 @@ All of these are in `assets/logos/`. They are the user's real logos. Never redra
 | `magic-money-icon.svg` | Magic Money | Icon only. Use where the wordmark would be too small. |
 | `afterglow.png` | AfterGlow | Transparent logo. |
 | `site/assets/logos/pluto.webp` | Pluto | Planet with the PLUTO lettering, 996 x 1000. Ryan's artwork with its black background made transparent. No panel behind it in the hero. |
+| `site/assets/logos/margin/*.png` | Margin | The six 128 x 128 app marks from the Gemma Harness `Logos/` folder, artwork unchanged, for light backgrounds. The `-dark` copies have the black M and the label lettering made white, for dark backgrounds. |
 | `arcade/duo.png`, `poker.png`, `pool.png`, `swarm.png`, `clash.png`, `world.png` | The six games | Each game's own logo. Check each one on the final background. |
 
 There is no ChainLens Arcade logo. Set the name "ChainLens Arcade" as styled text, using the ChainLens mark and game logos beside it. Don't invent a logo for it.

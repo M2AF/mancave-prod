@@ -11,17 +11,17 @@ Blocks marked `[LINK]` or `[BUTTON]` are for the developer. Text outside those b
 
 **Approved by the user. Use it on Home.**
 
-> One company. Seven products.
+> One company. Eight products.
 
-The site has seven products and seven views, including Home. ChainLens Arcade appears below ChainLens's features. Agent Office is built into Nebula and has no separate project entry.
+The site has eight products and eight views, including Home. ChainLens Arcade appears below ChainLens's features. Agent Office is an optional Nebula add-on, described on the Nebula tab, with no project entry of its own. All six Margin apps share one tab.
 
 ### Navigation labels
 
-Home · ChainLens · Magic Money · AfterGlow · The Nexus · Nebula · Pluto
+Home · ChainLens · Magic Money · AfterGlow · The Nexus · Nebula · Margin · Pluto
 
 ### Footer line
 
-ManCave Productions is the parent company of ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula and Pluto.
+ManCave Productions is the parent company of ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula, Margin and Pluto.
 
 [LINK] "Join the ManCave Productions Discord" -> https://discord.gg/26uxjad8uT
 
@@ -32,19 +32,19 @@ ManCave Productions is the parent company of ChainLens, ChainLens Arcade, Magic 
 ## 1. HOME
 
 ### Page title
-ManCave Productions | ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula and Pluto
+ManCave Productions | ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula, Margin and Pluto
 
 ### Meta description
-Explore ManCave Productions: ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula and Pluto.
+Explore ManCave Productions: ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula, Margin and Pluto.
 
 ### Headline
 ManCave Productions
 
 ### Subheadline
-The company behind ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula and Pluto.
+The company behind ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula, Margin and Pluto.
 
 ### Intro
-ManCave Productions is the parent company of seven products. It sits above them in the same way Microsoft or Alphabet sits above its own products.
+ManCave Productions is the parent company of eight products. It sits above them in the same way Microsoft or Alphabet sits above its own products.
 
 ManCave Productions also has a Discord community.
 
@@ -255,7 +255,7 @@ Turn local AI chat into useful project work. Gemma Nebula brings files, memory, 
 Nebula | Local-first AI workspace for Windows
 
 ### Meta description
-Gemma Nebula brings local Gemma 4 chat, project memory, file tools, browsing and reusable workflows into one Windows desktop workspace, with built-in Agent Office coordination.
+Gemma Nebula brings local Gemma 4 chat, project memory, file tools, browsing and reusable workflows into one Windows desktop workspace, with add-ons such as Agent Office and Margin.
 
 ### Panel copy
 Gemma Nebula · Windows desktop workspace
@@ -292,13 +292,13 @@ Dictate a request and let Gemma transcribe it locally. Review the text in the me
 
 Connect optional local ComfyUI to generate images from a brief. Keep the conversation and the resulting images together while you refine an idea.
 
-Built into Nebula · Agent Office
+Agent Office · Nebula add-on
 
 #### Bring other agents into the project.
 
 Coordinate local Gemma and other agents with a task board, logs, reports and review branches.
 
-Agent Office is built into Nebula. When you want outside help, configure Claude or Codex, DeepSeek through its own integration, or Gemini Neon through OpenRouter. Review proposed changes on a branch before accepting them.
+Agent Office is an optional add-on. Install it in Nebula under Settings, Add-ons, or download the file here and choose Install app file on the same page. When you want outside help, configure Claude or Codex, DeepSeek through its own integration, or Gemini Neon through OpenRouter. Review proposed changes on a branch before accepting them.
 
 External providers can use account quota or paid credits and send selected task context off-device. They need their own setup.
 
@@ -309,12 +309,113 @@ Core chat and project memory run locally through Ollama. Image generation needs 
 ### Links and buttons
 [BUTTON] "Download for Windows" -> https://github.com/M2AF/Nebula/releases/latest
 [BUTTON] "View on GitHub" -> https://github.com/M2AF/Nebula
+[BUTTON] "Download the Agent Office add-on" -> https://github.com/M2AF/nebula-addons/releases/download/addons-2026.12.23/agent-office-1.0.4.nbaddon
 
 Provider names identify configuration options, not endorsements or partnerships.
 
 ---
 
-## 6. PLUTO
+## 6. MARGIN
+
+### Home product entry
+Six apps for Markdown, PDFs, photos, e-books, video and documents. Add them to Nebula, or install four of them on their own.
+[BUTTON] "Explore Margin" -> #margin
+
+### Page title
+Margin | Apps for Markdown, PDFs, photos, e-books, video and documents
+
+### Meta description
+Margin is a set of six apps for Markdown, PDFs, photos, e-books, video and documents. Install them in Nebula, or get four of them on their own for Windows.
+
+### Headline
+Margin: six apps for everyday files.
+
+### Intro
+Markdown, PDFs, photos, e-books, video and documents each get their own app.
+
+Every Margin app is an add-on for Nebula, where Gemma can work in it with you. Markdown, PDF, Photoshoot and E-Books also install on Windows by themselves, without Nebula.
+
+### Margin Markdown
+Write Markdown with the finished page beside it.
+
+- Write, Split and Read views that scroll together
+- Several documents open in tabs, with drafts kept after a restart
+- Outline, tables, find and copy as HTML
+
+[BUTTON] "Download for Windows" -> https://github.com/M2AF/nebula-addons/releases/download/addons-2026.12.23/Margin-Markdown-Setup-1.0.0.exe
+[BUTTON] "Nebula add-on" -> https://github.com/M2AF/nebula-addons/releases/download/addons-2026.12.23/margin-markdown-1.0.0.nbaddon
+
+### Margin PDF
+Read, edit, fill in and sign PDFs.
+
+- Change text and images, add comments, and reorder or combine pages
+- Fill in forms, and sign by hand or with a certificate
+- Make scanned English pages searchable, offline
+- Redact by removing the content, not covering it
+
+[BUTTON] "Download for Windows" -> https://github.com/M2AF/nebula-addons/releases/download/addons-2026.12.23/Margin-PDF-Setup-1.0.0.exe
+[BUTTON] "Nebula add-on" -> https://github.com/M2AF/nebula-addons/releases/download/addons-2026.12.23/margin-pdf-1.2.0.nbaddon
+
+### Margin Photoshoot
+Edit photos in layers, from quick fixes to brushes and blend modes.
+
+- Auto enhance, filters, crop, text and shapes
+- Smart colour swaps a colour and keeps the shading
+- Save layered projects, or export PNG, JPEG and WebP
+
+Removing backgrounds uses a tool you install through Nebula.
+
+[BUTTON] "Download for Windows" -> https://github.com/M2AF/nebula-addons/releases/download/addons-2026.12.23/Margin-Photoshoot-Setup-1.0.0.exe
+[BUTTON] "Nebula add-on" -> https://github.com/M2AF/nebula-addons/releases/download/addons-2026.12.23/margin-photoshoot-0.4.0.nbaddon
+
+### Margin E-Books
+Read the e-books you already have on your PC.
+
+- Opens EPUB, MOBI, AZW3, FB2 and CBZ files without copy protection
+- A library with covers that remembers your page
+- Read aloud, with each sentence highlighted
+
+Windows voices work straight away. The Kokoro voices are installed through Nebula.
+
+[BUTTON] "Download for Windows" -> https://github.com/M2AF/nebula-addons/releases/download/addons-2026.12.23/Margin-EBooks-Setup-1.0.0.exe
+[BUTTON] "Nebula add-on" -> https://github.com/M2AF/nebula-addons/releases/download/addons-2026.12.23/margin-ebooks-1.1.0.nbaddon
+
+### Margin Videoshoot
+Edit video on a timeline and export it as MP4.
+
+- Source and program monitors, effects, colour and an audio mixer
+- Captions, markers and multicam
+- Built on FilmCraft, an open-source video editor
+
+Available as a Nebula add-on.
+
+[BUTTON] "Nebula add-on" -> https://github.com/M2AF/nebula-addons/releases/download/addons-2026.12.23/margin-video-1.0.2.nbaddon
+
+### Margin Word
+Write documents with styles, tables, comments and tracked changes.
+
+- Opens Word, OpenDocument, RTF, HTML and Markdown files
+- Saves DOCX, ODT and RTF, and exports PDF
+- Built on WordCraft, an open-source word processor
+
+Available as a Nebula add-on.
+
+[BUTTON] "Nebula add-on" -> https://github.com/M2AF/nebula-addons/releases/download/addons-2026.12.23/margin-word-1.0.2.nbaddon
+
+### Two ways to install
+
+**On its own**
+Choose Download for Windows and run the installer. You don't need Nebula.
+
+**Inside Nebula**
+Open Settings, then Add-ons, and choose Download & install. If you downloaded the add-on here, choose Install app file instead. Close and reopen Nebula to finish.
+
+[BUTTON] "Explore Nebula" -> #nebula
+[BUTTON] "See the release on GitHub" -> https://github.com/M2AF/nebula-addons/releases/latest
+
+---
+
+## 7. PLUTO
 
 ### Home product entry
 A web browser with no toolbar. The page fills the window, and the controls appear when you reach for them.

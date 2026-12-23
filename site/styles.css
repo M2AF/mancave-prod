@@ -501,6 +501,31 @@ a, button { transition: color 140ms ease, background-color 140ms ease, border-co
   .pluto__hero .hero > .hero__media { grid-column: span 6; }
 }
 
+/* Margin: the M is black in the original artwork, so dark surfaces use a white-M copy. */
+.margin-apps { display: grid; gap: 3rem; }
+.margin-app { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; }
+.margin-mark { width: 5.5rem; height: 5.5rem; margin-bottom: 1.25rem; }
+:root[data-theme="light"] .margin-mark--on-dark,
+:root:not([data-theme="light"]) .margin-mark--on-light { display: none; }
+.margin-app__list { margin: 0 0 1rem; padding-left: 1.25rem; }
+.margin-app__list li + li { margin-top: .375rem; }
+.margin-app .caption { margin-bottom: 0; }
+.margin-app .actions { margin-top: auto; padding-top: 1.5rem; }
+.logo-panel--margin {
+  display: grid;
+  grid-template-columns: repeat(3, auto);
+  place-content: center;
+  gap: 1.25rem 2rem;
+  background: var(--logo-panel-dark);
+}
+.logo-panel--margin img { width: 4.5rem; height: 4.5rem; }
+@media (min-width: 768px) { .margin-apps { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3.5rem 2rem; } }
+@media (min-width: 1024px) {
+  .margin-apps { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4rem 3rem; }
+  .logo-panel--margin { gap: 1.75rem 2.5rem; }
+  .logo-panel--margin img { width: 5.5rem; height: 5.5rem; }
+}
+
 /* Nebula */
 .logo-panel--nebula {
   background:

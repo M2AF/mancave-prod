@@ -212,4 +212,4 @@ No original logo was edited. No changes were made to `site/`, `content/`, `HANDO
 
 ## Nebula within the shared shell
 
-Gemma Nebula is the fifth project; Nebula is its tab label. Home plus five projects make six views. Agent Office is built into Nebula, not a separate product or navigation entry. Keep existing system type, hero and feature grids. Use the original psychedelic wordmark on contained violet/teal dark fields, with scoped styles. The skip target `main` needs the same light cyan focus colour as the Nebula panel while it is visible, with system Highlight in forced colours.
+Gemma Nebula is the fifth project; Nebula is its tab label. Home plus five projects make six views. Agent Office is an optional Nebula add-on, not a separate product or navigation entry. Keep existing system type, hero and feature grids. Use the original psychedelic wordmark on contained violet/teal dark fields, with scoped styles. The skip target `main` needs the same light cyan focus colour as the Nebula panel while it is visible, with system Highlight in forced colours.

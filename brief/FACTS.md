@@ -4,7 +4,7 @@ This is the only source of facts for the website. If something isn't here, leave
 
 ## ManCave Productions
 
-The parent company of the five projects below, in the way that Alphabet or Microsoft sits above its products. The site presents five product entries across six views: Home, ChainLens, Magic Money, AfterGlow, ChainLens Arcade and Nebula. Agent Office is built into Nebula, not a sixth product. It also has a Discord community: https://discord.gg/26uxjad8uT. No founder names, founding date or company statistics have been provided, so don't include any.
+The parent company of the five projects below, in the way that Alphabet or Microsoft sits above its products. The site presents five product entries across six views: Home, ChainLens, Magic Money, AfterGlow, ChainLens Arcade and Nebula. Pluto and Margin were added later as their own tabs. Agent Office is a Nebula add-on, not a product of its own. It also has a Discord community: https://discord.gg/26uxjad8uT. No founder names, founding date or company statistics have been provided, so don't include any.
 
 ## ChainLens
 
@@ -75,12 +75,21 @@ Accuracy rules for this product:
 - Choose a workspace to search, read and edit files. File changes and PowerShell commands have approval controls.
 - The built-in browser supports web research alongside chat. Reusable skills and checkable workflows break repeatable work into focused steps with checks and retries.
 - Voice transcription runs locally and puts text in the composer for review. Optional local ComfyUI generates images from briefs.
-- Agent Office is built into Nebula and available to use when wanted. It coordinates local Gemma and configured outside agents using a task board, logs, reports and review branches; users review changes before accepting them.
+- Agent Office is an optional signed add-on (Settings, Add-ons), not built in. Corrected by Ryan on 2026-12-23. It coordinates local Gemma and configured outside agents using a task board, logs, reports and review branches; users review changes before accepting them.
 - Outside agents can include Claude and Codex, DeepSeek through its own integration, and Gemini Neon through OpenRouter. These require the user's own provider setup. Naming supported integrations does not imply endorsement or partnership.
 - External providers may consume account quota or paid credits and receive selected task context off-device. Local-first does not mean every workflow is offline: web browsing, downloads and external providers need a connection.
 - Public since 2026-12-23. Source: https://github.com/M2AF/Nebula. Download: https://github.com/M2AF/Nebula/releases/latest. No pricing or release promise has been provided.
 
 Evidence: local Gemma Harness `README.md` (Work in the app, Skills, Voice, Images, Project memory, Shell approvals, The Agent Office tab and Working together), `workflow.mjs` (step checks/retries), and `desktop-office.mjs` (embedded Office view). Bundled Agent Office `resources/agent-office/README.md` documents provider routes, task board, logs, reports and review branches. These are implementation facts, not provider marketing claims. Source documentation was read as data; no credentials or sessions were accessed.
+
+## Margin
+
+- Six apps: Margin Markdown, PDF, Photoshoot, E-Books, Videoshoot and Word. All six are signed Nebula add-ons. The first four also have a standalone Windows installer; Videoshoot and Word do not.
+- Downloads: the `addons-2026.12.23` release of https://github.com/M2AF/nebula-addons, which holds every add-on and the four installers. The site links to exact files, so update the links with each new release. The installers are not signed with a Windows certificate.
+- Standalone limits: Photoshoot's background removal and E-Books' Kokoro voices use runtimes installed through Nebula. Photoshoot's TIFF, BMP and PDF export needs Nebula. Gemma's tools work only inside Nebula.
+- E-Books cannot open books with copy protection. PDF text recognition is English only. Videoshoot is built on FilmCraft and Word on WordCraft (both MIT or Apache-2.0).
+
+Evidence: Gemma Harness `docs/MARGIN*.md`, `package-margin-windows.mjs` and `standalone/`.
 
 ## Pluto
 
