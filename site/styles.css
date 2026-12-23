@@ -356,16 +356,27 @@ a, button { transition: color 140ms ease, background-color 140ms ease, border-co
 }
 .logo-inset img { width: 2.5rem; height: 2.5rem; }
 
-/* Home */
-.home-hero { background: var(--mist); padding-block: var(--section-y); }
-.home-hero__copy > p:not(.tagline):not(.lead) { max-width: 60ch; }
-@media (min-width: 1024px) {
-  :root[data-theme="light"] .home-hero {
-    background: var(--mist) url("assets/company-grid.svg") center / cover no-repeat;
-  }
-  .home-hero__copy { max-width: calc(50% - 1.5rem); }
+/* Cover for Home and the docs: company blue beside white, in both themes. */
+.cover { display: grid; background: #0033b9; color: #fff; }
+.cover__copy { padding: 3rem var(--gutter); }
+.cover__copy .display { max-width: 11ch; }
+.cover__copy .tagline { color: #fff; }
+.cover__copy > p:not([class]) { max-width: 60ch; }
+.cover__copy .caption { margin-top: 2rem; color: #fff; }
+.cover__mark { display: grid; place-items: center; min-height: 20rem; padding: 3rem; background: #fff; }
+.cover__mark img { width: auto; height: min(18rem, 60vw); }
+.cover :focus-visible { outline-color: #fff; }
+.btn--on-blue { background: #fff; color: #0033b9; }
+.btn--on-blue:hover { background: #dbe5ff; }
+.btn--line-on-blue { border-color: #fff; color: #fff; }
+.btn--line-on-blue:hover { background: #00298f; }
+@media (min-width: 768px) {
+  .cover { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); min-height: min(42rem, 82vh); }
+  .cover__copy { align-self: center; padding-block: 4rem; padding-inline-start: max(var(--gutter), calc((100% * 12 / 7 - 1280px) / 2)); }
+  .cover__mark img { height: min(30rem, 56vh, 40vw); }
 }
 
+/* Home */
 .product-index { display: grid; gap: 1.5rem; }
 .product-entry { display: flex; flex-direction: column; align-items: flex-start; }
 .product-entry__media {

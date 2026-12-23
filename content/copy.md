@@ -52,6 +52,9 @@ The company behind ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexu
 ### Intro
 ManCave Productions is the parent company of eight products. It sits above them in the same way Microsoft or Alphabet sits above its own products.
 
+[BUTTON] "See our products" -> #products
+[BUTTON] "Read the docs" -> docs/design/
+
 ManCave Productions also has a Discord community.
 
 ### Our products (one line each)

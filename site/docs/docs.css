@@ -5,24 +5,6 @@ html { scroll-padding-top: 1.5rem; }
 button.btn { font-family: inherit; cursor: pointer; }
 .docs-body p code, .docs-body li code { white-space: nowrap; padding: .1em .35em; border-radius: 4px; background: var(--mist); }
 
-/* Cover: company blue beside white, in both themes. */
-.cover { display: grid; background: #0033b9; color: #fff; }
-.cover__copy { padding: 3rem var(--gutter); }
-.cover__copy .display { max-width: 11ch; }
-.cover__copy .caption { margin-top: 2rem; color: #fff; }
-.cover__mark { display: grid; place-items: center; min-height: 20rem; padding: 3rem; background: #fff; }
-.cover__mark img { width: auto; height: min(18rem, 60vw); }
-.cover :focus-visible { outline-color: #fff; }
-.btn--on-blue { background: #fff; color: #0033b9; }
-.btn--on-blue:hover { background: #dbe5ff; }
-.btn--line-on-blue { border-color: #fff; color: #fff; }
-.btn--line-on-blue:hover { background: #00298f; }
-@media (min-width: 768px) {
-  .cover { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); min-height: min(42rem, 82vh); }
-  .cover__copy { align-self: center; padding-block: 4rem; padding-inline-start: max(var(--gutter), calc((100vw - 1280px) / 2)); }
-  .cover__mark img { height: min(30rem, 56vh, 40vw); }
-}
-
 /* Page frame: contents beside the text */
 .docs-frame { display: grid; gap: 2rem; padding-block: var(--section-y); }
 .toc summary { min-height: 2.75rem; padding-block: .625rem; font-weight: 600; cursor: pointer; }
