@@ -115,15 +115,6 @@ a, button { transition: color 140ms ease, background-color 140ms ease, border-co
   line-height: 1.5;
 }
 .caption { font-size: .875rem; line-height: 1.5; color: var(--muted); }
-.eyebrow {
-  margin-bottom: 1rem;
-  font-family: var(--font-mono);
-  font-size: .75rem;
-  font-weight: 500;
-  line-height: 1.5;
-  letter-spacing: .04em;
-  color: var(--muted);
-}
 .tagline {
   margin-bottom: 1.5rem;
   font-family: var(--font-heading);
@@ -288,18 +279,18 @@ a, button { transition: color 140ms ease, background-color 140ms ease, border-co
 /* Wordmarks sit directly on the hero surface, above the copy. */
 .hero-brand { width: min(100%, var(--brand-width, 31rem)); margin-block-end: clamp(1.25rem, 3vw, 2.25rem); }
 .hero-brand img { display: block; width: 100%; height: auto; }
-.hero-brand--chainlens, .hero-brand--magic-money {
+.hero-brand--chainlens {
   /* Frame only transparent padding; keep the original artwork and aspect ratio. */
   aspect-ratio: var(--brand-frame); display: grid; place-items: center;
   grid-template: minmax(0, 1fr) / minmax(0, 1fr); overflow: hidden;
+  --brand-width: 32rem; --brand-frame: 4.8;
 }
-.hero-brand--chainlens { --brand-width: 32rem; --brand-frame: 4.8; }
 :root:not([data-theme="light"]) .hero-brand--chainlens img { filter: invert(1); }
-.hero-brand--magic-money { --brand-width: 31rem; --brand-frame: 5.4; }
-.hero-brand--magic-money img { width: 138%; max-width: none; justify-self: start; margin-inline-start: -17%; }
-:root[data-theme="light"] .hero-brand--magic-money {
-  border-radius: 4px;
-  background: var(--logo-panel-dark);
+.hero-brand--magic-money { --brand-width: 31rem; }
+:root[data-theme="light"] .hero-brand--magic-money img {
+  filter: drop-shadow(0 0 .8px rgba(0, 0, 0, .95))
+          drop-shadow(0 0 1.5px rgba(0, 0, 0, .9))
+          drop-shadow(0 0 3px rgba(0, 0, 0, .45));
 }
 .hero-brand--nebula { --brand-width: 27rem; }
 
@@ -449,7 +440,6 @@ a, button { transition: color 140ms ease, background-color 140ms ease, border-co
 .community .section-title { margin-bottom: .75rem; }
 
 /* AfterGlow: violet accents on white, sparse gold decoration. */
-.view--afterglow .eyebrow { color: var(--violet); }
 .view--afterglow .feature { border-top-color: var(--rule); }
 .view--afterglow .feature:first-child { border-top: 2px solid var(--gold); padding-top: calc(1rem - 1px); }
 
@@ -457,7 +447,6 @@ a, button { transition: color 140ms ease, background-color 140ms ease, border-co
 .accent--mint { --action: var(--mint); }
 .accent--cyan { --action: var(--cyan); }
 .accent--ember { --action: var(--ember); }
-.accent--cyan .eyebrow { color: var(--action); }
 
 .notes { margin: 0; padding: 0; list-style: none; max-width: 66ch; }
 .notes li { padding-block: 1rem; border-top: 1px solid var(--rule); }
@@ -545,7 +534,6 @@ a, button { transition: color 140ms ease, background-color 140ms ease, border-co
     #15162e;
 }
 .logo-panel--nebula img { width: min(100%, 32rem); }
-.nebula .eyebrow { color: var(--violet); }
 .nebula__workflows { background: var(--mist); }
 .nebula__local { border-top: 1px solid var(--rule); }
 
