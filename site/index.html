@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="color-scheme" content="dark">
-  <title>ManCave Productions | ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula, Margin and Pluto</title>
-  <meta name="description" content="Explore ManCave Productions: ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula, Margin and Pluto.">
+  <title>ManCave Productions | ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula, Margin, Pluto and Media Swarm</title>
+  <meta name="description" content="Explore ManCave Productions: ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula, Margin, Pluto and Media Swarm.">
   <link rel="icon" type="image/png" href="assets/mancave-trimmed-transparent.png">
   <script src="main.js"></script>
   <link rel="stylesheet" href="styles.css">
@@ -32,6 +32,7 @@
           <li><a class="site-nav__item" href="#nebula">Nebula</a></li>
           <li><a class="site-nav__item" href="#margin">Margin</a></li>
           <li><a class="site-nav__item" href="#pluto">Pluto</a></li>
+          <li><a class="site-nav__item" href="#media-swarm">Media Swarm</a></li>
         </ul>
       </nav>
 
@@ -44,6 +45,7 @@
         <button class="site-nav__item" type="button" role="tab" id="tab-nebula" aria-controls="nebula" aria-selected="false" tabindex="-1">Nebula</button>
         <button class="site-nav__item" type="button" role="tab" id="tab-margin" aria-controls="margin" aria-selected="false" tabindex="-1">Margin</button>
         <button class="site-nav__item" type="button" role="tab" id="tab-pluto" aria-controls="pluto" aria-selected="false" tabindex="-1">Pluto</button>
+        <button class="site-nav__item" type="button" role="tab" id="tab-media-swarm" aria-controls="media-swarm" aria-selected="false" tabindex="-1">Media Swarm</button>
       </div>
       <button class="theme-toggle" type="button" data-theme-toggle hidden>
         <span class="theme-toggle__sun" aria-hidden="true">☀︎</span>
@@ -56,14 +58,14 @@
 
     <!-- HOME -->
     <section class="view" id="home" data-view
-      data-title="ManCave Productions | ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula, Margin and Pluto"
-      data-description="Explore ManCave Productions: ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula, Margin and Pluto.">
+      data-title="ManCave Productions | ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula, Margin, Pluto and Media Swarm"
+      data-description="Explore ManCave Productions: ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula, Margin, Pluto and Media Swarm.">
       <div class="cover">
         <div class="cover__copy">
           <h1 class="display">ManCave Productions</h1>
-          <p class="tagline">One company. Eight products.</p>
-          <p class="lead">The company behind ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula, Margin and Pluto.</p>
-          <p>ManCave Productions is the parent company of eight products. It sits above them in the same way Microsoft or Alphabet sits above its own products.</p>
+          <p class="tagline">One company. Nine products.</p>
+          <p class="lead">The company behind ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula, Margin, Pluto and Media Swarm.</p>
+          <p>ManCave Productions is the parent company of nine products. It sits above them in the same way Microsoft or Alphabet sits above its own products.</p>
           <div class="actions">
             <a class="btn btn--on-blue" href="#products">See our products</a>
             <a class="btn btn--line-on-blue" href="docs/design/">Read the docs</a>
@@ -175,6 +177,15 @@
               <h3 class="item-title">Pluto</h3>
               <p>A web browser with no toolbar. The page fills the window, and the controls appear when you reach for them.</p>
               <a class="btn btn--primary" href="#pluto" data-view-link="pluto">Explore Pluto</a>
+            </article>
+
+            <article class="product-entry">
+              <div class="logo-panel logo-panel--media-swarm product-entry__media">
+                <img src="assets/logos/media-swarm.svg" width="700" height="700" alt="" loading="lazy" decoding="async">
+              </div>
+              <h3 class="item-title">Media Swarm</h3>
+              <p>A desktop media player for films, TV shows and music. Browse catalogs, stream or download torrents and add-ons, and keep your library organized.</p>
+              <a class="btn btn--primary" href="#media-swarm" data-view-link="media-swarm">Explore Media Swarm</a>
             </article>
           </div>
         </div>
@@ -776,6 +787,67 @@
         </div>
       </div>
     </section>
+
+    <!-- MEDIA SWARM -->
+    <section class="view accent--orchid" id="media-swarm" data-view
+      data-title="Media Swarm | Stream, download and organize your media"
+      data-description="Media Swarm is a desktop media player for films, TV shows and music. Browse catalogs, add Stremio add-ons and torrent sources, stream or download, and watch on your PC or TV.">
+      <div class="section media-swarm__hero">
+        <div class="container hero">
+          <div class="hero__copy">
+            <h1 class="display">Your films, shows and music. One player.</h1>
+            <p class="lead">Media Swarm brings discovery, torrent streaming and your local library into one quiet desktop app. Stream right away, or download to keep.</p>
+            <p>Install it on its own for Windows, or add it inside Nebula. Public release coming soon.</p>
+            <div class="actions">
+              <a class="btn btn--primary" href="https://discord.gg/26uxjad8uT">Follow release updates on Discord</a>
+              <a class="btn btn--secondary" href="#nebula" data-view-link="nebula">Explore Nebula</a>
+            </div>
+          </div>
+          <div class="hero__media logo-panel logo-panel--media-swarm logo-panel--hero media-swarm__brand">
+            <img src="assets/logos/media-swarm.svg" width="700" height="700" alt="Media Swarm" decoding="async">
+          </div>
+        </div>
+      </div>
+
+      <div class="section section--ruled">
+        <div class="container split">
+          <h2 class="section-title">Features</h2>
+          <div class="feature-list">
+            <div class="feature">
+              <h3 class="item-title">Discover and search</h3>
+              <p>Browse popular, new and featured films, TV shows and music by genre, or paste a magnet link directly. Pick a quality tier first, then choose the version you want.</p>
+            </div>
+            <div class="feature">
+              <h3 class="item-title">Sources and Stremio add-ons</h3>
+              <p>Connect Stremio-compatible add-ons, public torrent feeds and custom websites. Optional debrid support is built in, with API keys encrypted by Windows for your account.</p>
+            </div>
+            <div class="feature">
+              <h3 class="item-title">Stream or download</h3>
+              <p>Play starts streaming immediately and cleans up temporary files when you finish. Download saves straight into organized Movies, TV and Music folders with artwork and subtitles.</p>
+            </div>
+            <div class="feature">
+              <h3 class="item-title">Quiet, fast player</h3>
+              <p>Controls stay out of the way until you move the pointer. Switch audio language tracks, adjust subtitle timing, change playback speed, or jump to the next episode automatically.</p>
+            </div>
+            <div class="feature">
+              <h3 class="item-title">HDR and format support</h3>
+              <p>Built-in tone mapping keeps HDR video clear on standard displays, with warnings for unsupported Dolby Vision profiles and on-the-fly transcoding when a file needs it.</p>
+            </div>
+            <div class="feature">
+              <h3 class="item-title">Watch on your TV</h3>
+              <p>Cast directly to DLNA and smart TVs on your local network, or keep a watchlist and resume right where you left off on your PC.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section section--compact section--ruled">
+        <div class="container split">
+          <h2 class="item-title">Two ways to install — coming soon</h2>
+          <p>When Media Swarm launches, it will be available as a standalone Windows installer and as an add-on inside Nebula. Download links will be added here on release.</p>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Shared by every view and by the docs pages. Keep the copies the same. -->
@@ -791,7 +863,7 @@
 
   <footer class="site-footer">
     <div class="container site-footer__inner">
-      <p class="caption">ManCave Productions is the parent company of ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula, Margin and Pluto.</p>
+      <p class="caption">ManCave Productions is the parent company of ChainLens, ChainLens Arcade, Magic Money, AfterGlow, The Nexus, Nebula, Margin, Pluto and Media Swarm.</p>
       <a class="btn btn--secondary" href="docs/design/">Docs</a>
     </div>
   </footer>
