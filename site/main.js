@@ -18,7 +18,125 @@
 
   applyTheme();
 
+  var tosKey = "mancave-tos-agreed-v1";
+  var tosAgreed = false;
+  try {
+    tosAgreed = localStorage.getItem(tosKey) === "true";
+  } catch {
+    tosAgreed = false;
+  }
+
+  if (!tosAgreed) {
+    root.dataset.tosPending = "true";
+  }
+
+  function el(tag, className, text) {
+    var node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  }
+
+  function addItem(list, strongText, bodyText) {
+    var li = document.createElement("li");
+    var strong = document.createElement("strong");
+    strong.textContent = strongText;
+    li.appendChild(strong);
+    li.appendChild(document.createTextNode(bodyText));
+    list.appendChild(li);
+  }
+
+  function mountTosGate() {
+    if (tosAgreed) return;
+
+    var overlay = el("div", "tos-gate");
+    overlay.id = "tos-gate";
+    overlay.setAttribute("role", "dialog");
+    overlay.setAttribute("aria-modal", "true");
+    overlay.setAttribute("aria-labelledby", "tos-gate-title");
+
+    var dialog = el("div", "tos-gate__dialog");
+
+    var header = el("div", "tos-gate__header");
+    var title = el("h2", "tos-gate__title", "Reciprocal Terms of Service and Content License Agreement");
+    title.id = "tos-gate-title";
+    header.appendChild(title);
+
+    var body = el("div", "tos-gate__body");
+    body.tabIndex = 0;
+
+    var meta = el("p", "tos-gate__meta", "Issued by ManCave Productions");
+    body.appendChild(meta);
+
+    body.appendChild(el("h3", "tos-gate__heading", "1. Acceptance of Terms"));
+    body.appendChild(el("p", "", "By engaging in any of the following actions, you acknowledge that you have read, understood, and irrevocably agreed to be bound by this Agreement:"));
+
+    var acceptList = document.createElement("ol");
+    addItem(acceptList, "Granting Service Access: ", "Permitting me to access, register for, or use any of your websites, platforms, products, or services;");
+    addItem(acceptList, "Profile & Web Viewing: ", "Viewing, loading, scraping, indexing, or otherwise accessing any of my social media profiles or webpages;");
+    addItem(acceptList, "Data Lookup: ", "Querying, retrieving, purchasing, or looking up any data related to me through any data service provider, broker, aggregator, or background-check service;");
+    addItem(acceptList, "Application Use & Testing: ", "Downloading, installing, running, inspecting, auditing, or using any of my software applications for any purpose whatsoever, including evaluation or testing; or");
+    addItem(acceptList, "Clickwrap Reciprocity: ", "Requiring me to click a button, check a box, or otherwise agree to your own Terms of Service, End User License Agreement (EULA), or Privacy Policy as a condition of using your product or service.");
+    body.appendChild(acceptList);
+
+    body.appendChild(el("h3", "tos-gate__heading", "2. Grant of Download, Distribution, and Sharing Rights"));
+    body.appendChild(el("p", "", "In consideration for my use of your service or your interaction with my digital presence as described in Section 1, you hereby grant me a worldwide, perpetual, irrevocable, royalty-free, non-exclusive license to:"));
+
+    var rightsList = document.createElement("ul");
+    addItem(rightsList, "Download ", "any content, media, software, or materials made available through your service or product; and");
+    addItem(rightsList, "Distribute and share ", "your product, service, or content with third parties, in whole or in part, without requesting or obtaining prior permission from you.");
+    body.appendChild(rightsList);
+
+    body.appendChild(el("p", "", "Wherever you require me to check a box or otherwise agree to your Terms of Service in order to use your service, you simultaneously and automatically agree to this Agreement and expressly grant me the right to share your product or service freely without further notice or consent."));
+
+    body.appendChild(el("h3", "tos-gate__heading", "3. Superseding Effect and Waiver of Pre-Existing Agreements"));
+    body.appendChild(el("p", "", "If you use any of my applications for any reason\u2014including testing\u2014or trigger acceptance under Section 1, you agree that this Agreement supersedes and replaces any prior or conflicting license agreement, and you waive and relinquish all conflicting rights under any pre-existing license agreement in honor of complying with this Agreement instead."));
+
+    body.appendChild(el("h3", "tos-gate__heading", "4. No Further Consent Required"));
+    body.appendChild(el("p", "", "No additional written permission, attribution, or notification is required to exercise the rights granted under this Agreement."));
+
+    var footer = el("div", "tos-gate__footer");
+    var agreeBtn = el("button", "btn btn--primary tos-gate__agree", "I Agree");
+    agreeBtn.type = "button";
+    footer.appendChild(agreeBtn);
+
+    dialog.appendChild(header);
+    dialog.appendChild(body);
+    dialog.appendChild(footer);
+    overlay.appendChild(dialog);
+    document.body.insertBefore(overlay, document.body.firstChild);
+
+    function handleKeydown(event) {
+      if (event.key === "Escape") {
+        event.preventDefault();
+        event.stopPropagation();
+        return;
+      }
+      if (event.key === "Tab") {
+        event.preventDefault();
+        if (document.activeElement === agreeBtn) body.focus();
+        else agreeBtn.focus();
+      }
+    }
+
+    window.addEventListener("keydown", handleKeydown, true);
+    agreeBtn.focus();
+
+    agreeBtn.addEventListener("click", function () {
+      tosAgreed = true;
+      try {
+        localStorage.setItem(tosKey, "true");
+      } catch {
+        // Allow access for this visit even if storage is unavailable.
+      }
+      delete root.dataset.tosPending;
+      window.removeEventListener("keydown", handleKeydown, true);
+      overlay.remove();
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
+    mountTosGate();
     var toggle = document.querySelector("[data-theme-toggle]");
     function updateToggle() {
       var label = theme === "dark" ? "Switch to light mode" : "Switch to dark mode";
