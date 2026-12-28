@@ -336,7 +336,7 @@ a, button { transition: color 140ms ease, background-color 140ms ease, border-co
 }
 .logo-panel--chainlens { background: var(--black); }
 .logo-panel--magic-money, .logo-panel--arcade { background: var(--logo-panel-dark); }
-.logo-panel--afterglow, .logo-panel--poker, .logo-panel--world { background: var(--violet-pale); }
+.logo-panel--poker, .logo-panel--world { background: var(--violet-pale); }
 .logo-panel--hero { min-height: 16rem; --logo-h: 22rem; padding: 2rem; }
 @media (min-width: 1024px) { .logo-panel--hero { min-height: 28rem; } }
 
@@ -419,7 +419,7 @@ a, button { transition: color 140ms ease, background-color 140ms ease, border-co
 .preview-game--pale { padding: .25rem; border-radius: 4px; background: var(--violet-pale); }
 .preview-game--pale figcaption { color: var(--black); }
 @media (min-width: 768px) {
-  /* Fixed height matches the AfterGlow card beside it. */
+  /* Fixed height matches the card beside it. */
   .product-entry__media--arcade {
     grid-template-columns: repeat(3, minmax(0, 1fr));
     height: 14rem;
@@ -440,10 +440,6 @@ a, button { transition: color 140ms ease, background-color 140ms ease, border-co
   gap: 1.5rem 3rem;
 }
 .community .section-title { margin-bottom: .75rem; }
-
-/* AfterGlow: violet accents on white, sparse gold decoration. */
-.view--afterglow .feature { border-top-color: var(--rule); }
-.view--afterglow .feature:first-child { border-top: 2px solid var(--gold); padding-top: calc(1rem - 1px); }
 
 /* Product accents */
 .accent--mint { --action: var(--mint); }

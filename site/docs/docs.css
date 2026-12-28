@@ -92,11 +92,6 @@ button.btn { font-family: inherit; cursor: pointer; }
   --r: 12px; --r-card: 16px; --face: "Space Grotesk", system-ui, sans-serif; --weight: 600; --size: .875rem;
   --time: 180ms; --ease: cubic-bezier(.4, 0, .2, 1); --ring: 2px; --ring-offset: 1px; --shadow: 0 0 20px color-mix(in srgb, var(--accent) 18%, transparent);
 }
-.skin[data-skin="afterglow"] {
-  --ground: #111114; --surface: #19191d; --raised: #202026; --line: #2d2d34; --text: #f4f3f6; --dim: #97959f;
-  --accent: #8b5cf6; --accent-fill: linear-gradient(180deg, #9366f5, #7443de); --on: #fff; --accent-text: #a782ff; --selected: #28282f;
-  --r: 7px; --r-card: 8px; --face: Inter, system-ui, sans-serif; --weight: 600; --size: .8125rem; --time: 150ms; --ring: 2px; --ring-offset: 2px;
-}
 .skin[data-skin="arcade"] {
   --ground: #04050c; --surface: #0b0f1f; --raised: #202a41; --line: rgb(212 242 235 / .16); --text: #f1f5f9; --dim: #9aabc2;
   --accent: #5ee0e6; --accent-fill: linear-gradient(90deg, #5ee0e6, #ff9fdc); --on: #05060d; --accent-text: #5ee0e6; --selected: #283a53;

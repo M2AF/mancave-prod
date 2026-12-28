@@ -38,12 +38,11 @@ document.addEventListener("DOMContentLoaded", function () {
   }, { passive: true });
   markSection();
 
-  /* One interface, nine sets of values. Sample wording only. */
+  /* One interface, eight sets of values. Sample wording only. */
   var samples = {
     "mancave": ["Docs", ["Design", "Guides"], "Search the docs", "Color", "Remember my theme", "Open", "Copy link"],
     "chainlens": ["Scan a wallet", ["NFTs", "Tokens", "Activity"], "Public address", "Paste an address", "Hide spam", "Scan", "Clear"],
     "magic-money": ["Send", ["Tokens", "Collectibles"], "Recipient", "Address or name", "Privacy Mode", "Review", "Cancel"],
-    "afterglow": ["Generate", ["Layers", "Rules", "Canvas"], "Collection name", "Untitled collection", "Use rarity weights", "Generate", "Preview"],
     "arcade": ["Join a room", ["DUO", "Poker", "Pool"], "Room code", "Four letters", "Play with bots", "Join", "Create a room"],
     "nexus": ["Your library", ["Installed", "Owned", "Web"], "Search games", "Game title", "Open on startup", "Play", "Details"],
     "nebula": ["New chat", ["Fast", "Smart"], "Message", "Ask about this project", "Ask before running commands", "Send", "Add files"],
