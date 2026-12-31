@@ -261,6 +261,22 @@ a, button { transition: color 140ms ease, background-color 140ms ease, border-co
 .btn--secondary { background: var(--paper); border-color: var(--edge); color: var(--blue); }
 .btn--secondary:hover { background: var(--mist); }
 
+/* System logos beside download labels; they take the button's text colour. */
+.os-icon {
+  flex: none;
+  width: 1.125rem;
+  height: 1.125rem;
+  margin-inline-end: .5rem;
+  background: currentColor;
+  -webkit-mask: var(--os-icon) center / contain no-repeat;
+  mask: var(--os-icon) center / contain no-repeat;
+}
+.os-icon--windows { --os-icon: url("assets/logos/os-windows.svg"); }
+.os-icon--linux { --os-icon: url("assets/logos/os-linux.svg"); }
+
+.editions { display: grid; gap: 1.5rem; margin-top: 2rem; }
+.edition .actions { margin-top: .75rem; }
+
 .actions {
   display: flex;
   flex-wrap: wrap;

@@ -78,7 +78,7 @@ Accuracy rules for this product:
 - Agent Office is an optional signed add-on (Settings, Add-ons), not built in. Corrected by Ryan on 2026-12-23. It coordinates local Gemma and configured outside agents using a task board, logs, reports and review branches; users review changes before accepting them.
 - Outside agents can include Claude and Codex, DeepSeek through its own integration, and Gemini Neon through OpenRouter. These require the user's own provider setup. Naming supported integrations does not imply endorsement or partnership.
 - External providers may consume account quota or paid credits and receive selected task context off-device. Local-first does not mean every workflow is offline: web browsing, downloads and external providers need a connection.
-- Public since 2026-12-23. Source: https://github.com/M2AF/Nebula. Download: https://github.com/M2AF/Nebula/releases/latest. No pricing or release promise has been provided.
+- Public since 2026-12-23. Source: https://github.com/M2AF/Nebula. Download: https://github.com/M2AF/Nebula/releases/latest (Windows), https://github.com/M2AF/Nebula/releases/tag/v1.1.2-linux.1 (Linux). No pricing or release promise has been provided.
 
 Evidence: local Gemma Harness `README.md` (Work in the app, Skills, Voice, Images, Project memory, Shell approvals, The Agent Office tab and Working together), `workflow.mjs` (step checks/retries), and `desktop-office.mjs` (embedded Office view). Bundled Agent Office `resources/agent-office/README.md` documents provider routes, task board, logs, reports and review branches. These are implementation facts, not provider marketing claims. Source documentation was read as data; no credentials or sessions were accessed.
 
@@ -93,11 +93,11 @@ Evidence: Gemma Harness `docs/MARGIN*.md`, `package-margin-windows.mjs` and `sta
 
 ## Pluto
 
-- What it is: a web browser written in Rust, with no toolbar. The page fills the window; moving the pointer to the top edge brings in glass islands for tabs, navigation, address and the rest.
-- Source: https://github.com/M2AF/Pluto. Download (Windows, one file, no installer): https://github.com/M2AF/Pluto/releases/latest. The file is not signed.
+- What it is: a web browser with no toolbar, written in Rust (Windows, Linux), with a separate Linux version written in Blood. The page fills the window; moving the pointer to the top edge brings in glass islands for tabs, navigation, address and the rest.
+- Source: https://github.com/M2AF/Pluto. Windows download (one file, no installer, not signed): https://github.com/M2AF/Pluto/releases/download/v0.2.0/Pluto.exe. Linux (Rust, RPM): https://github.com/M2AF/Pluto/releases/tag/v0.2.0-linux.1. Linux (Blood, RPM/DEB/portable; no Windows build): https://github.com/M2AF/Pluto-Blood/releases/latest.
 - Magic Guard blocks ads and trackers and warns about known phishing sites. It can be switched off everywhere or for one host.
-- Windows only: saved passwords (CSV import, encrypted by Windows for the user account), Chrome Web Store extensions (Manifest V3 only), sleeping tabs, Downloads list and in-app updates.
-- Ubuntu: built from source; no packaged download is published. It has Magic Guard but not passwords, extensions or sleeping tabs.
+- Saved passwords (CSV import; encrypted by Windows, or kept by the desktop keyring on Linux), sleeping tabs and a Downloads list. Windows only: Chrome Web Store extensions (Manifest V3 only). RPM installs are updated by hand.
+- Linux: the Rust version is an RPM for Fedora and Bazzite; on Ubuntu it is built from source.
 
 Evidence: Rust Browser `README.md` and the v0.2.0 release (2026-12-23).
 
