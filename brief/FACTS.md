@@ -93,13 +93,15 @@ Evidence: Gemma Harness `docs/MARGIN*.md`, `package-margin-windows.mjs` and `sta
 
 ## Pluto
 
-- What it is: a web browser with no toolbar, written in Rust (Windows, Linux), with a separate Linux version written in Blood. The page fills the window; moving the pointer to the top edge brings in glass islands for tabs, navigation, address and the rest.
-- Source: https://github.com/M2AF/Pluto. Windows download (one file, no installer, not signed): https://github.com/M2AF/Pluto/releases/download/v0.2.0/Pluto.exe. Linux (Rust, RPM): https://github.com/M2AF/Pluto/releases/tag/v0.2.0-linux.1. Linux (Blood, RPM/DEB/portable; no Windows build): https://github.com/M2AF/Pluto-Blood/releases/latest.
+- What it is: a web browser with no toolbar, written in Rust (Windows, Linux), with a Blood rewrite also available for Windows and Linux. The page fills the window; moving the pointer to the top edge brings in glass islands for tabs, navigation, address and the rest.
+- Source: https://github.com/M2AF/Pluto (Rust) and https://github.com/M2AF/Pluto-Blood (Blood).
+- Rust downloads: Windows (one file, no installer, not signed): https://github.com/M2AF/Pluto/releases/download/v0.2.0/Pluto.exe. Linux (RPM): https://github.com/M2AF/Pluto/releases/tag/v0.2.0-linux.1.
+- Blood downloads: Windows (one file, no installer, not signed): https://github.com/M2AF/Pluto-Blood/releases/download/v0.2.0/Pluto-0.2.0-windows-x86_64-blood.exe. Linux (RPM/DEB/portable): https://github.com/M2AF/Pluto-Blood/releases/latest.
 - Magic Guard blocks ads and trackers and warns about known phishing sites. It can be switched off everywhere or for one host.
-- Saved passwords (CSV import; encrypted by Windows, or kept by the desktop keyring on Linux), sleeping tabs and a Downloads list. Windows only: Chrome Web Store extensions (Manifest V3 only). RPM installs are updated by hand.
+- Saved passwords (CSV import; encrypted by Windows, or kept by the desktop keyring on Linux), sleeping tabs and a Downloads list. Windows (Rust) only: Chrome Web Store extensions (Manifest V3 only). RPM installs are updated by hand.
 - Linux: the Rust version is an RPM for Fedora and Bazzite; on Ubuntu it is built from source.
 
-Evidence: Rust Browser `README.md` and the v0.2.0 release (2026-12-23).
+Evidence: Rust Browser `README.md`, `M2AF/Pluto-Blood` `v0.2.0` release (Windows & Linux Blood), and `M2AF/Pluto` `v0.2.0-blood.1` release.
 
 ## Words to use carefully
 
