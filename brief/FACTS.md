@@ -103,6 +103,19 @@ Evidence: Gemma Harness `docs/MARGIN*.md`, `package-margin-windows.mjs` and `sta
 
 Evidence: Rust Browser `README.md`, `M2AF/Pluto-Blood` `v0.2.0` release (Windows & Linux Blood), and `M2AF/Pluto` `v0.2.0-blood.1` release.
 
+## BloodSnip
+
+- What it is: a standalone native screen capture, markup, redaction, color picker, offline text recognition (OCR), scrolling capture and H.264 screen recording app written in Blood.
+- Source: https://github.com/M2AF/bloodsnip (original project by M2AF; standalone macOS and Windows desktop implementations contributed by The Emonad Foundation).
+- Release v1.0.0: https://github.com/M2AF/bloodsnip/releases/tag/v1.0.0
+  - Windows (x64): https://github.com/M2AF/bloodsnip/releases/download/v1.0.0/BloodSnip-windows-x64.exe
+  - macOS (Apple Silicon, macOS 15.2+, ad-hoc signed): https://github.com/M2AF/bloodsnip/releases/download/v1.0.0/BloodSnip-macos-arm64.zip
+  - Linux (x86_64): https://github.com/M2AF/bloodsnip/releases/download/v1.0.0/bloodsnip-linux-x86_64.tar.gz
+  - Linux (ARM64): https://github.com/M2AF/bloodsnip/releases/download/v1.0.0/bloodsnip-linux-arm64.tar.gz
+- Ten capture tools: area, window, full screen, freeform lasso, offline OCR text extraction, color picker, markup, video recording, scrolling capture and auto-redaction.
+- Includes markup annotations, opaque redaction before copying, floating pinned snips, recent snips history, countdown timer, window drop shadows, video trimming and GIF export.
+- Optional Linux runtime tools: ffmpeg for MP4 recording, trimming and GIF export; tesseract-ocr for offline OCR and auto-redaction.
+
 ## Words to use carefully
 
 - "Free" is confirmed for the Arcade games only. Don't call the other products free.

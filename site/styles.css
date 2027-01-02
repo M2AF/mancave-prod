@@ -19,6 +19,7 @@
   --cyan: #5ce1e6;
   --ember: #f4ab7a;
   --orchid: #c69cff;
+  --crimson: #ff7a7a;
   --action: var(--blue);
   --action-hover: #b5caff;
   --action-ink: var(--black);
@@ -49,6 +50,7 @@
   --cyan: #006473;
   --ember: #96431a;
   --orchid: #5f30b8;
+  --crimson: #b91c1c;
   --action-hover: #00298f;
   --action-ink: var(--white);
 }
@@ -272,6 +274,7 @@ a, button { transition: color 140ms ease, background-color 140ms ease, border-co
   mask: var(--os-icon) center / contain no-repeat;
 }
 .os-icon--windows { --os-icon: url("assets/logos/os-windows.svg"); }
+.os-icon--macos { --os-icon: url("assets/logos/os-macos.svg"); }
 .os-icon--linux { --os-icon: url("assets/logos/os-linux.svg"); }
 
 .editions { display: grid; gap: 1.5rem; margin-top: 2rem; }
@@ -462,6 +465,7 @@ a, button { transition: color 140ms ease, background-color 140ms ease, border-co
 .accent--cyan { --action: var(--cyan); }
 .accent--ember { --action: var(--ember); }
 .accent--orchid { --action: var(--orchid); }
+.accent--crimson { --action: var(--crimson); }
 
 .notes { margin: 0; padding: 0; list-style: none; max-width: 66ch; }
 .notes li { padding-block: 1rem; border-top: 1px solid var(--rule); }
@@ -504,22 +508,28 @@ a, button { transition: color 140ms ease, background-color 140ms ease, border-co
 .logo-panel--media-swarm {
   background: radial-gradient(ellipse at 55% 42%, #311c59 0, transparent 68%), var(--logo-panel-dark);
 }
+.logo-panel--bloodsnip {
+  background: radial-gradient(ellipse at 50% 45%, #4b181b 0, transparent 68%), var(--logo-panel-dark);
+}
 .nexus__brand,
-.media-swarm__brand {
+.media-swarm__brand,
+.bloodsnip__brand {
   min-height: 0;
   --logo-h: clamp(10rem, 30vw, 22rem);
 }
 
 .pluto__brand img { width: min(100%, 31rem); margin-inline: auto; }
 
-.nexus__hero .display, .pluto__hero .display, .media-swarm__hero .display { text-wrap: balance; }
+.nexus__hero .display, .pluto__hero .display, .media-swarm__hero .display, .bloodsnip__hero .display { text-wrap: balance; }
 @media (min-width: 1024px) {
   .nexus__hero .hero > .hero__copy,
   .nexus__hero .hero > .hero__media,
   .pluto__hero .hero > .hero__copy,
   .pluto__hero .hero > .hero__media,
   .media-swarm__hero .hero > .hero__copy,
-  .media-swarm__hero .hero > .hero__media { grid-column: span 6; }
+  .media-swarm__hero .hero > .hero__media,
+  .bloodsnip__hero .hero > .hero__copy,
+  .bloodsnip__hero .hero > .hero__media { grid-column: span 6; }
 }
 
 /* Margin: the M is black in the original artwork, so dark surfaces use a white-M copy. */

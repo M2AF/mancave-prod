@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'">
   <meta name="color-scheme" content="dark">
-  <title>ManCave Productions | ChainLens, ChainLens Arcade, Magic Money, The Nexus, Nebula, Margin, Pluto and Media Swarm</title>
-  <meta name="description" content="Explore ManCave Productions: ChainLens, ChainLens Arcade, Magic Money, The Nexus, Nebula, Margin, Pluto and Media Swarm.">
+  <title>ManCave Productions | ChainLens, ChainLens Arcade, Magic Money, The Nexus, Nebula, Margin, Pluto, Media Swarm and BloodSnip</title>
+  <meta name="description" content="Explore ManCave Productions: ChainLens, ChainLens Arcade, Magic Money, The Nexus, Nebula, Margin, Pluto, Media Swarm and BloodSnip.">
   <link rel="icon" type="image/png" href="assets/mancave-trimmed-transparent.png">
   <script src="main.js"></script>
   <link rel="stylesheet" href="styles.css">
@@ -32,6 +32,7 @@
           <li><a class="site-nav__item" href="#margin">Margin</a></li>
           <li><a class="site-nav__item" href="#pluto">Pluto</a></li>
           <li><a class="site-nav__item" href="#media-swarm">Media Swarm</a></li>
+          <li><a class="site-nav__item" href="#bloodsnip">BloodSnip</a></li>
         </ul>
       </nav>
 
@@ -44,6 +45,7 @@
         <button class="site-nav__item" type="button" role="tab" id="tab-margin" aria-controls="margin" aria-selected="false" tabindex="-1">Margin</button>
         <button class="site-nav__item" type="button" role="tab" id="tab-pluto" aria-controls="pluto" aria-selected="false" tabindex="-1">Pluto</button>
         <button class="site-nav__item" type="button" role="tab" id="tab-media-swarm" aria-controls="media-swarm" aria-selected="false" tabindex="-1">Media Swarm</button>
+        <button class="site-nav__item" type="button" role="tab" id="tab-bloodsnip" aria-controls="bloodsnip" aria-selected="false" tabindex="-1">BloodSnip</button>
       </div>
       <button class="theme-toggle" type="button" data-theme-toggle hidden>
         <span class="theme-toggle__sun" aria-hidden="true">☀︎</span>
@@ -56,14 +58,14 @@
 
     <!-- HOME -->
     <section class="view" id="home" data-view
-      data-title="ManCave Productions | ChainLens, ChainLens Arcade, Magic Money, The Nexus, Nebula, Margin, Pluto and Media Swarm"
-      data-description="Explore ManCave Productions: ChainLens, ChainLens Arcade, Magic Money, The Nexus, Nebula, Margin, Pluto and Media Swarm.">
+      data-title="ManCave Productions | ChainLens, ChainLens Arcade, Magic Money, The Nexus, Nebula, Margin, Pluto, Media Swarm and BloodSnip"
+      data-description="Explore ManCave Productions: ChainLens, ChainLens Arcade, Magic Money, The Nexus, Nebula, Margin, Pluto, Media Swarm and BloodSnip.">
       <div class="cover">
         <div class="cover__copy">
           <h1 class="display">ManCave Productions</h1>
-          <p class="tagline">One company. Eight products.</p>
-          <p class="lead">The company behind ChainLens, ChainLens Arcade, Magic Money, The Nexus, Nebula, Margin, Pluto and Media Swarm.</p>
-          <p>ManCave Productions is the parent company of eight products. It sits above them in the same way Microsoft or Alphabet sits above its own products.</p>
+          <p class="tagline">One company. Nine products.</p>
+          <p class="lead">The company behind ChainLens, ChainLens Arcade, Magic Money, The Nexus, Nebula, Margin, Pluto, Media Swarm and BloodSnip.</p>
+          <p>ManCave Productions is the parent company of nine products. It sits above them in the same way Microsoft or Alphabet sits above its own products.</p>
           <div class="actions">
             <a class="btn btn--on-blue" href="#products">See our products</a>
             <a class="btn btn--line-on-blue" href="docs/design/">Read the docs</a>
@@ -175,6 +177,15 @@
               <h3 class="item-title">Media Swarm</h3>
               <p>A desktop media player for films, TV shows and music. Browse catalogs, stream or download torrents and add-ons, and keep your library organized.</p>
               <a class="btn btn--primary" href="#media-swarm" data-view-link="media-swarm">Explore Media Swarm</a>
+            </article>
+
+            <article class="product-entry">
+              <div class="logo-panel logo-panel--bloodsnip product-entry__media">
+                <img src="assets/logos/bloodsnip.png" width="512" height="512" alt="" loading="lazy" decoding="async">
+              </div>
+              <h3 class="item-title">BloodSnip</h3>
+              <p>A standalone screen capture, markup, redaction, offline OCR and H.264 recording app written in Blood for Windows, macOS and Linux.</p>
+              <a class="btn btn--primary" href="#bloodsnip" data-view-link="bloodsnip">Explore BloodSnip</a>
             </article>
           </div>
         </div>
@@ -807,6 +818,78 @@
         </div>
       </div>
     </section>
+
+    <!-- BLOODSNIP -->
+    <section class="view accent--crimson" id="bloodsnip" data-view
+      data-title="BloodSnip | Native screen capture, markup, OCR and recording in Blood"
+      data-description="BloodSnip 1.0 is a standalone screen capture, markup, redaction, offline OCR, scrolling capture and H.264 recording app written in Blood for Windows, macOS and Linux.">
+      <div class="section bloodsnip__hero">
+        <div class="container hero">
+          <div class="hero__copy">
+            <h1 class="display">Capture, mark up and record. No bloat.</h1>
+            <p class="lead">BloodSnip brings area, window, screen, lasso and scrolling captures together with markup, opaque redaction, offline OCR, color picking and H.264 recording in one native app.</p>
+            <p>Written in Blood for Windows (x64), macOS (Apple Silicon) and Linux (x86_64 &amp; ARM64). Standalone binaries with no installer required.</p>
+            <div class="actions">
+              <a class="btn btn--primary" href="https://github.com/M2AF/bloodsnip/releases/download/v1.0.0/BloodSnip-windows-x64.exe"><span class="os-icon os-icon--windows" aria-hidden="true"></span>Download for Windows</a>
+              <a class="btn btn--primary" href="https://github.com/M2AF/bloodsnip/releases/download/v1.0.0/BloodSnip-macos-arm64.zip"><span class="os-icon os-icon--macos" aria-hidden="true"></span>Download for macOS</a>
+              <a class="btn btn--primary" href="https://github.com/M2AF/bloodsnip/releases/download/v1.0.0/bloodsnip-linux-x86_64.tar.gz"><span class="os-icon os-icon--linux" aria-hidden="true"></span>Download for Linux</a>
+              <a class="btn btn--secondary" href="https://github.com/M2AF/bloodsnip">View on GitHub</a>
+            </div>
+          </div>
+          <div class="hero__media logo-panel logo-panel--bloodsnip logo-panel--hero bloodsnip__brand">
+            <img src="assets/logos/bloodsnip.png" width="512" height="512" alt="BloodSnip" decoding="async">
+          </div>
+        </div>
+      </div>
+
+      <div class="section section--ruled">
+        <div class="container split">
+          <h2 class="section-title">Features</h2>
+          <div class="feature-list">
+            <div class="feature">
+              <h3 class="item-title">Ten capture tools</h3>
+              <p>Switch straight from the overlay dock between Area, Window, Screen, Lasso, Text OCR, Color Picker, Mark up, Video, Scroll and Redact using single-key shortcuts.</p>
+            </div>
+            <div class="feature">
+              <h3 class="item-title">Mark up and redact</h3>
+              <p>Draw arrows, boxes, ovals, pen strokes and highlights, or cover sensitive text with opaque redaction and pixelation before anything reaches your clipboard.</p>
+            </div>
+            <div class="feature">
+              <h3 class="item-title">Pin and recent snips</h3>
+              <p>Pin a capture on top of your windows as a floating reference while you work, and keep up to eight recent snips ready in memory.</p>
+            </div>
+            <div class="feature">
+              <h3 class="item-title">Scrolling capture</h3>
+              <p>Select a tall page or document region and let BloodSnip scroll and stitch it into a single continuous image.</p>
+            </div>
+            <div class="feature">
+              <h3 class="item-title">Record, trim and export GIF</h3>
+              <p>Record H.264 MP4 video with optional microphone and system audio, trim a copy right inside the app, or export directly as an animated GIF.</p>
+            </div>
+            <div class="feature">
+              <h3 class="item-title">Offline OCR and color picker</h3>
+              <p>Extract text offline using native Windows OCR, Apple Vision or Tesseract on Linux, and pick exact screen colors in HEX, RGB or HSL.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="section section--compact section--ruled">
+        <div class="container split">
+          <h2 class="item-title">BloodSnip v1.0.0 downloads</h2>
+          <div>
+            <p>Original project by M2AF, with standalone macOS and Windows desktop ports contributed by The Emonad Foundation. On Linux, optional runtime tools add recording, trimming and GIF export (<code>ffmpeg</code>) and offline OCR (<code>tesseract-ocr</code>).</p>
+            <div class="actions">
+              <a class="btn btn--primary" href="https://github.com/M2AF/bloodsnip/releases/download/v1.0.0/BloodSnip-windows-x64.exe"><span class="os-icon os-icon--windows" aria-hidden="true"></span>BloodSnip-windows-x64.exe</a>
+              <a class="btn btn--primary" href="https://github.com/M2AF/bloodsnip/releases/download/v1.0.0/BloodSnip-macos-arm64.zip"><span class="os-icon os-icon--macos" aria-hidden="true"></span>BloodSnip-macos-arm64.zip</a>
+              <a class="btn btn--primary" href="https://github.com/M2AF/bloodsnip/releases/download/v1.0.0/bloodsnip-linux-x86_64.tar.gz"><span class="os-icon os-icon--linux" aria-hidden="true"></span>Linux x86_64 (.tar.gz)</a>
+              <a class="btn btn--primary" href="https://github.com/M2AF/bloodsnip/releases/download/v1.0.0/bloodsnip-linux-arm64.tar.gz"><span class="os-icon os-icon--linux" aria-hidden="true"></span>Linux ARM64 (.tar.gz)</a>
+              <a class="btn btn--secondary" href="https://github.com/M2AF/bloodsnip/releases/tag/v1.0.0">Release notes on GitHub</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Shared by every view and by the docs pages. Keep the copies the same. -->
@@ -822,7 +905,7 @@
 
   <footer class="site-footer">
     <div class="container site-footer__inner">
-      <p class="caption">ManCave Productions is the parent company of ChainLens, ChainLens Arcade, Magic Money, The Nexus, Nebula, Margin, Pluto and Media Swarm.</p>
+      <p class="caption">ManCave Productions is the parent company of ChainLens, ChainLens Arcade, Magic Money, The Nexus, Nebula, Margin, Pluto, Media Swarm and BloodSnip.</p>
       <a class="btn btn--secondary" href="docs/design/">Docs</a>
     </div>
   </footer>
